@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title data-i18n="app.title">Isekaicremental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 data-i18n="app.name">Isekaicremental</h1>
+    <div id="run-info" class="muted"></div>
+    <div class="timer" data-i18n-title="hdr.timer.tip" title="Run time (only counts while you work on actions)"><span id="timer">0:00.0</span></div>
+    <div class="meters">
+      <div class="meter hp">
+        <span class="label" data-i18n="hdr.health">Health</span>
+        <div class="bar big-bar"><div id="health-fill" class="fill"></div><span id="health-text" class="bar-text"></span></div>
+      </div>
+      <div class="meter mp">
+        <span class="label" data-i18n="hdr.mana">Mana</span>
+        <div class="bar big-bar"><div id="mana-fill" class="fill"></div><span id="mana-text" class="bar-text"></span></div>
+      </div>
+      <div class="meter en">
+        <span class="label" data-i18n="hdr.energy">Energy</span>
+        <div class="bar big-bar"><div id="energy-fill" class="fill"></div><span id="energy-text" class="bar-text"></span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="col">
+      <div class="window">
+        <div class="window-title">
+          <span data-i18n="win.status">[Status]</span>
+          <div class="side-tabs">
+            <button class="side-tab" data-side="stats" data-i18n="side.stats">Stats</button>
+            <button class="side-tab" data-side="combat" data-i18n="side.combat">Combat</button>
+          </div>
+        </div>
+        <div class="window-body"><div id="stats"></div></div>
+      </div>
+      <div class="window">
+        <div class="window-title"><span data-i18n="win.inventory">[Inventory]</span></div>
+        <div class="window-body"><div id="inventory"></div></div>
+      </div>
+      <div class="window">
+        <div class="window-title"><span data-i18n="win.skills">[Skills]</span><span id="slot-count" class="title-meta"></span></div>
+        <div class="window-body"><div id="equipped"></div></div>
+      </div>
+    </section>
+
+    <section class="col">
+      <div id="run-view">
+        <div class="window">
+          <div class="window-title"><span id="scene-name"></span><span id="scene-progress" class="title-meta"></span></div>
+          <div class="window-body">
+            <p id="scene-text" class="scene-text"></p>
+            <div id="objectives" class="objectives hidden"></div>
+            <div id="sysquest" class="sysquest hidden"></div>
+            <div class="plan-bar">
+              <button id="auto-toggle" data-i18n-title="auto.key" title="Space">Auto: On</button>
+              <span id="plan-status" class="muted"></span>
+            </div>
+            <div id="actions"></div>
+          </div>
+        </div>
+        <button id="give-up" data-i18n="run.giveUp">Give up this run</button>
+      </div>
+    </section>
+
+    <section class="col col-log">
+      <div class="window fill">
+        <div class="window-title"><span data-i18n="win.log">[System Log]</span></div>
+        <div id="log-filters" class="log-filters"></div>
+        <div class="window-body"><div id="log"></div></div>
+      </div>
+      <div class="window records-window">
+        <div class="window-title"><span data-i18n="win.records">[Records]</span><span id="pb-meta" class="title-meta"></span></div>
+        <div class="window-body"><table id="splits" class="splits"></table></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <button id="menu-btn" data-i18n-title="key.esc" title="Esc">☰ <span data-i18n="menu.open">Menu</span></button>
+    <button id="save" data-i18n="hdr.save">Save</button>
+    <a id="discord-btn" class="discord-btn" href="https://discord.gg/STmDwnFBp" target="_blank" rel="noopener" data-i18n="hdr.discord">Join Discord</a>
+    <button id="speed-btn" class="hidden" data-i18n-title="hdr.speed.tip" title="Testing: speeds up the whole game">×1</button>
+    <span id="save-status" class="muted"></span>
+    <button id="version-btn" class="version-btn"></button>
+  </footer>
+
+  <!-- End of run screen: run summary + skill management between runs -->
+  <div id="end-screen" class="overlay hidden">
+    <div class="modal">
+      <div class="modal-head">
+        <span id="end-title" class="end-title"></span>
+      </div>
+      <div id="end-sub" class="end-sub"></div>
+      <div id="end-stats" class="stat-strip"></div>
+      <div id="end-gained" class="gained"></div>
+      <div id="end-merges" class="gained new-merges hidden"></div>
+      <div id="end-report" class="end-report"></div>
+
+      <div class="tabs">
+        <button class="tab" data-tab="equip" data-i18n="tab.equip">Equip</button>
+        <button class="tab" data-tab="workshop" data-i18n="tab.workshop">Workshop</button>
+        <button class="tab" data-tab="quests" data-i18n="tab.quests">Quests</button>
+        <button class="tab" data-tab="shop" data-i18n="tab.shop">Blessings</button>
+        <span id="end-currency" class="end-currency"></span>
+      </div>
+
+      <div id="tab-equip" class="modal-body">
+        <div class="modal-side">
+          <h2><span data-i18n="eq.equipped">Equipped</span> <span id="modal-slot-count" class="muted"></span></h2>
+          <div id="equip-slots" class="equip-slots"></div>
+          <h2 data-i18n="eq.nextRun">Next run</h2>
+          <div id="modal-build" class="stat-strip small"></div>
+          <h2 data-i18n="eq.loadouts">Loadouts</h2>
+          <div class="loadout-new">
+            <input type="text" id="loadout-name" data-i18n-placeholder="lo.namePh" placeholder="Name this setup" maxlength="30">
+            <button id="loadout-save" class="small" data-i18n="lo.saveCurrent">Save current</button>
+          </div>
+          <div id="loadout-msg" class="muted loadout-msg"></div>
+          <div id="loadout-list"></div>
+        </div>
+        <div class="modal-main">
+          <h2><span data-i18n="eq.inventory">Inventory</span> <span class="muted" data-i18n="eq.inventory.hint">click to equip / unequip</span></h2>
+          <div class="inv-filter" data-filter="inv"></div>
+          <div id="equip-inventory" class="icon-grid"></div>
+          <h2><span data-i18n="eq.tactics">Default tactics</span> <span class="muted" data-i18n="eq.tactics.hint">how abilities are used in fights (unless a fight has its own)</span></h2>
+          <div id="default-tactics"></div>
+        </div>
+      </div>
+
+      <div id="tab-workshop" class="modal-body hidden">
+        <div class="modal-side">
+          <h2 data-i18n="ws.motes">Motes</h2>
+          <div id="ws-motes" class="stat-strip small"></div>
+          <h2 data-i18n="ws.bulk">Bulk</h2>
+          <button id="recycle-dupes" class="wide-btn">Recycle all duplicates</button>
+        </div>
+        <div class="modal-main">
+          <h2><span data-i18n="eq.inventory">Inventory</span> <span class="muted" data-i18n="ws.inventory.hint">(right click to recycle)</span></h2>
+          <div class="inv-filter" data-filter="inv"></div>
+          <div id="ws-inventory" class="icon-grid"></div>
+          <h2 data-i18n="ws.craftMerge">Craft or merge</h2>
+          <div class="inv-filter" data-filter="craft"></div>
+          <div id="ws-craft"></div>
+        </div>
+      </div>
+
+      <div id="tab-quests" class="modal-body single hidden">
+        <div class="modal-main">
+          <h2><span data-i18n="qb.title">Quest board</span> <span class="muted" data-i18n="qb.hint">pick the quest for your next run</span></h2>
+          <div id="quest-list" class="quest-list"></div>
+        </div>
+      </div>
+
+      <div id="tab-shop" class="modal-body single hidden">
+        <div class="modal-main">
+          <h2><span data-i18n="tab.shop">Blessings</span> <span class="muted"><span data-i18n="shop.hint">permanent, bought with</span> <span id="shop-currency-name"></span></span></h2>
+          <div class="shop-bar"><button id="perk-refund" class="small"></button> <span class="muted" data-i18n="shop.refundHint">Refunds are free: try things out.</span>
+            <label class="check shop-hide-maxed"><input type="checkbox" id="perk-hide-maxed"> <span data-i18n="shop.hideMaxed">Hide maxed</span></label></div>
+          <div id="perk-list" class="perk-list"></div>
+        </div>
+      </div>
+
+      <div class="start-row">
+        <label id="auto-restart-label" class="auto-restart"><input type="checkbox" id="auto-restart"> <span data-i18n="end.autoRestart">Auto-start the next run</span></label>
+        <button id="start-run" class="big">Begin next run</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Menu -->
+  <div id="menu" class="overlay hidden">
+    <div class="modal menu-modal">
+      <div class="modal-head menu-head">
+        <span class="end-title" data-i18n="menu.title">[Menu]</span>
+        <button id="menu-close" class="small" data-i18n-title="key.esc" title="Esc" data-i18n="menu.close">Close</button>
+      </div>
+      <div class="tabs">
+        <button class="tab menu-tab" data-menu="settings" data-i18n="menu.settings">Settings</button>
+        <button class="tab menu-tab" data-menu="plans" data-i18n="menu.plans">Automation</button>
+        <button class="tab menu-tab" data-menu="codex" data-i18n="menu.codex">Codex</button>
+        <button class="tab menu-tab" data-menu="history" data-i18n="menu.history">Run history</button>
+        <button class="tab menu-tab" data-menu="changelog" data-i18n="menu.changelog">Changelog</button>
+        <button class="tab menu-tab" data-menu="credits" data-i18n="menu.credits">Credits</button>
+      </div>
+
+      <div id="menu-settings" class="menu-body">
+        <h2 data-i18n="set.save">Save</h2>
+        <p class="muted" data-i18n="set.saveHelp">Your progress is saved in this browser. Export it to keep a backup or move it to another computer.</p>
+        <div class="menu-row">
+          <button id="export-btn" data-i18n="set.export">Export (copy)</button>
+          <button id="download-btn" data-i18n="set.download">Download as file</button>
+          <span id="export-msg" class="muted"></span>
+        </div>
+        <textarea id="export-text" readonly data-i18n-placeholder="set.exportPh" placeholder="Your save string appears here."></textarea>
+
+        <h2 data-i18n="set.import">Import</h2>
+        <textarea id="import-text" data-i18n-placeholder="set.importPh" placeholder="Paste a save string here, or load a file."></textarea>
+        <div class="menu-row">
+          <button id="import-btn" data-i18n="set.importBtn">Import</button>
+          <label class="file-btn"><span data-i18n="set.loadFile">Load file</span><input type="file" id="import-file" accept=".txt"></label>
+          <span id="import-msg" class="import-msg"></span>
+        </div>
+
+        <div id="set-lang-box">
+        <h2 data-i18n="set.language">Language</h2>
+        <select id="set-lang"></select>
+        </div>
+
+        <h2 data-i18n="set.display">Display</h2>
+        <label class="check"><span data-i18n="set.uiScale">UI scale</span>
+          <select id="set-ui-scale">
+            <option value="0.7">70%</option><option value="0.75">75%</option><option value="0.8">80%</option><option value="0.85">85%</option>
+            <option value="0.9">90%</option><option value="1">100%</option><option value="1.1">110%</option><option value="1.25">125%</option>
+          </select></label>
+        <label class="check"><input type="checkbox" id="set-toasts"> <span data-i18n="set.toasts">Pop-up notifications</span></label>
+        <label class="check"><input type="checkbox" id="set-glow"> <span data-i18n="set.glow">Glow effects</span></label>
+        <label class="check"><input type="checkbox" id="set-confirm"> <span data-i18n="set.confirm">Confirm before starting a quest</span></label>
+
+        <h2 data-i18n="set.tutorial">Tutorial</h2>
+        <label class="check"><span data-i18n="set.tips">Tutorial tips</span>
+          <select id="set-tips">
+            <option value="all" data-i18n="set.tipsAll">all</option>
+            <option value="advanced" data-i18n="set.tipsAdvanced">advanced only</option>
+            <option value="off" data-i18n="set.tipsOff">off</option>
+          </select></label>
+        <button id="tips-reset" class="small" data-i18n="set.tipsReset">Show all tips again</button>
+        <p class="muted" data-i18n="set.tipsHelp">Tips point at a part of the screen the first time it matters. Advanced only skips the basics most loop games share.</p>
+
+        <h2 data-i18n="set.automation">Automation</h2>
+        <label class="check"><span data-i18n="set.autoRest">Rest before a fight when health is below</span>
+          <select id="set-auto-rest">
+            <option value="0" data-i18n="set.autoRestOff">never</option>
+            <option value="0.5">50%</option>
+            <option value="0.75">75%</option>
+            <option value="1" data-i18n="set.autoRestFull">full</option>
+          </select></label>
+        <p class="muted" data-i18n="set.autoRestHelp">When the plan is about to start a fight and the scene has a rest spot you can use, rest first. Resting costs energy as usual.</p>
+        <label class="check"><input type="checkbox" id="set-auto-skip-craft"> <span data-i18n="set.autoSkipCraft">Automation skips the crafting actions it can't fully complete</span></label>
+        <p class="muted" data-i18n="set.autoSkipCraftHelp">Crafting actions fetch their resources with the scene's gathering action if you can automate it. When there's nothing to fetch them with, automation pauses instead, unless this is on.</p>
+
+        <div id="backups" class="hidden">
+          <h2 data-i18n="set.backups">Save backups</h2>
+          <p class="muted" data-i18n="set.backupsHelp">Saves that couldn't be loaded are kept here instead of being lost.</p>
+          <div id="backup-list"></div>
+        </div>
+
+        <h2 data-i18n="set.danger">Danger zone</h2>
+        <button id="reset" class="danger" data-i18n="set.reset">Hard reset (erase everything)</button>
+      </div>
+
+      <div id="menu-codex" class="menu-body hidden">
+        <div id="codex-nav" class="codex-nav"></div>
+        <div id="codex-body"></div>
+      </div>
+
+      <div id="menu-history" class="menu-body hidden"></div>
+
+      <div id="menu-plans" class="menu-body hidden"></div>
+
+      <div id="menu-changelog" class="menu-body hidden"></div>
+      <div id="menu-credits" class="menu-body hidden"></div>
+    </div>
+  </div>
+
+  <!-- Quest completion window (over the end-of-run screen) -->
+  <div id="quest-complete" class="overlay hidden">
+    <div class="modal qc-modal">
+      <div class="modal-head"><span class="end-title" data-i18n="qc.title">[Quest Complete]</span></div>
+      <div id="qc-body"></div>
+      <div class="qc-buttons">
+        <label class="auto-restart"><input type="checkbox" id="qc-auto-restart"> <span data-i18n="end.autoRestart">Auto-start the next run</span></label>
+        <button id="qc-restart">Restart</button>
+        <button id="qc-pick" class="big" data-i18n="qc.pick">Choose your next quest</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation before starting a quest (js/ui/quest-ui.js) -->
+  <div id="start-confirm" class="overlay hidden">
+    <div class="modal qc-modal">
+      <div class="modal-head"><span class="end-title" data-i18n="sc.title">[Begin quest]</span></div>
+      <div id="sc-body"></div>
+      <div class="qc-buttons">
+        <span class="auto-restart muted" data-i18n="sc.settingsNote">You can disable this confirmation in the settings.</span>
+        <button id="sc-cancel" data-i18n="sc.cancel">Cancel</button>
+        <button id="sc-go" class="big" data-i18n="sc.go">Begin</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dialogue (visual-novel style), over everything. See js/ui/dialogue.js -->
+  <div id="dialogue" class="dialogue hidden">
+    <div id="dlg-box" class="dlg-box">
+      <div id="dlg-portrait" class="dlg-portrait"></div>
+      <div class="dlg-main">
+        <div class="dlg-head"><span id="dlg-name" class="dlg-name"></span>
+          <button id="dlg-skip" class="small" data-i18n="dlg.skip">Skip</button></div>
+        <div id="dlg-text" class="dlg-text"></div>
+        <div id="dlg-choices" class="dlg-choices"></div>
+        <div id="dlg-next" class="dlg-next hidden">▼</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="tooltip" class="tooltip hidden"></div>
+  <div id="toasts"></div>
+
+  <!-- Translations (see js/i18n.js): English first, then other languages -->
+  <script src="js/storage.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="lang/en.js"></script>
+  <script src="lang/zh.js"></script>
+
+  <!-- Balance numbers and game systems (edit these by hand) -->
+  <script src="data/config.js"></script>
+  <!-- Content: GENERATED by build.bat from the files in content/ (don't edit data/generated/) -->
+  <script src="data/generated/tables.js"></script>
+  <script src="data/motes.js"></script>
+  <script src="data/acts.js"></script>
+  <script src="data/generated/quests.js"></script>
+  <script src="data/progression.js"></script>
+  <script src="data/generated/dialogues.js"></script>
+  <script src="data/generated/changelog.js"></script>
+  <script src="data/generated/tips.js"></script>
+  <script src="data/renames.js"></script>
+  <script src="data/challenges.js"></script>
+  <script src="data/credits.js"></script>
+  <script src="data/generated/acts.js"></script>
+
+  <!-- Game code (order matters: main.js last) -->
+  <script src="js/helpers.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/quests.js"></script>
+  <script src="js/progression.js"></script>
+  <script src="js/rewards.js"></script>
+  <script src="js/challenges.js"></script>
+  <script src="js/training.js"></script>
+  <script src="js/build.js"></script>
+  <script src="js/damage.js"></script>
+  <script src="js/report.js"></script>
+  <script src="js/abilities.js"></script>
+  <script src="js/passives.js"></script>
+  <script src="js/enemies.js"></script>
+  <script src="js/combat.js"></script>
+  <script src="js/simulate.js"></script>
+  <script src="js/items.js"></script>
+  <script src="js/run.js"></script>
+  <script src="js/travel.js"></script>
+  <script src="js/workshop.js"></script>
+  <script src="js/automation.js"></script>
+  <script src="js/luck.js"></script>
+  <script src="js/food.js"></script>
+  <script src="js/deadline.js"></script>
+  <script src="js/ui/tooltip.js"></script>
+  <script src="js/ui/panels.js"></script>
+  <script src="js/ui/tactics.js"></script>
+  <script src="js/ui/action-tips.js"></script>
+  <script src="js/ui/records.js"></script>
+  <script src="js/ui/end-screen.js"></script>
+  <script src="js/ui/render.js"></script>
+  <script src="js/ui/plan-tab.js"></script>
+  <script src="js/ui/menu.js"></script>
+  <script src="js/ui/codex.js"></script>
+  <script src="js/ui/completion.js"></script>
+  <script src="js/ui/quest-ui.js"></script>
+  <script src="js/ui/dialogue.js"></script>
+  <script src="js/ui/inventory-tools.js"></script>
+  <script src="js/tips.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+<script defer src="https://static.itch.io/htmlgame.js" type="text/javascript"></script>

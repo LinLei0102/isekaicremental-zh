@@ -1,0 +1,5341 @@
+[
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "name"
+  ],
+  "en": "The Smithy and the Subway",
+  "zh": "铁匠铺与地铁"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "The Smithy",
+  "zh": "铁匠铺"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "A forge squeezed between a phone shop and a bubble tea place. Swords on every wall, all of them dusty. The smith is asleep on an anvil.",
+  "zh": "夹在手机店和奶茶店之间的打铁铺。四面墙上挂满剑，把把落灰。铁匠趴在铁砧上睡着了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Wake the smith",
+  "zh": "叫醒铁匠"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "He jumps up shouting \"WE'RE OPEN\", then sees it's just you.",
+  "zh": "他猛地跳起来大喊“开门啦”，然后发现只有你一个人。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "A customer? He has to sit down.",
+  "zh": "客人？他得先坐下来缓缓。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Hear the smith out",
+  "zh": "听铁匠说完"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Hunters buy magic gear from big guilds now. Nobody wants steel made by hand.",
+  "zh": "现在猎人都去大公会买魔法装备了。没人要手工打的钢。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "meet_smith",
+  "zh": "meet_smith"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "He'll make you armor at cost, if you do the work.",
+  "zh": "只要你肯搭把手，他按成本价给你打一套护甲。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Sweep the forge",
+  "zh": "打扫铁匠铺"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Twelve years of soot. You find three swords and a cat under it.",
+  "zh": "十二年的烟灰。灰底下翻出三把剑，还有一只猫。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith",
+  "zh": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Work the bellows",
+  "zh": "拉风箱"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "The fire has to be just right. It's never just right.",
+  "zh": "火候得刚刚好。从来就没刚刚好过。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith",
+  "zh": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Share the smith's lunch",
+  "zh": "和铁匠一起吃午饭"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Kimchi stew, enough for three. He hasn't had company for lunch in years.",
+  "zh": "泡菜汤，够三个人吃。他好些年没跟人一起吃午饭了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith",
+  "zh": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Go to the scrapyard",
+  "zh": "去废铁场"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "requires",
+   "0"
+  ],
+  "en": "sweep_forge",
+  "zh": "sweep_forge"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "The smith hands you a sack: \"Scrap iron. The yard down the road has plenty.\"",
+  "zh": "铁匠递给你一条麻袋：「废铁。沿路那家废品场多的是。」"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_scrapyard",
+  "zh": "go_scrapyard"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "The Scrapyard",
+  "zh": "废品场"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "Car doors, bed frames, a whole bus. The owner watches you from a deckchair.",
+  "zh": "车门、床架，还有一整辆公交车。老板窝在躺椅上盯着你。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Dig for scrap iron",
+  "zh": "翻找废铁"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Anything that isn't rusted through.",
+  "zh": "只要没锈穿就行。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Haggle with the yard owner",
+  "zh": "跟场主讨价还价"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "He wants money. You have a sausage. You both make it work.",
+  "zh": "他要钱，你有一根香肠。俩人居然谈成了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Fix the old vending machine",
+  "zh": "修好旧自动售货机"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Out of order since before you were born. One good kick, a bit of wiring, and it hands out energy drinks.",
+  "zh": "你出生前它就坏了。踹一脚、接几根线，它就吐能量饮料了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Haul the scrap back",
+  "zh": "把废铁搬回去"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "requiresItem",
+   "0"
+  ],
+  "en": "scrap_iron",
+  "zh": "scrap_iron"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "You drag the sack back to the smithy. It clanks the whole way.",
+  "zh": "你把麻袋拖回铁匠铺，一路哐当响。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "haul_scrap",
+  "zh": "haul_scrap"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "The Forge",
+  "zh": "锻炉"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "The fire's going, the anvil's clear, and the smith is pretending not to be excited.",
+  "zh": "炉火旺着，铁砧清空了，铁匠正装作自己一点也不激动。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Haul coal",
+  "zh": "搬煤"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "From the basement, one bucket at a time. The smith says it builds character.",
+  "zh": "从地下室一桶一桶拎上来。铁匠说这磨炼心性。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Learn to temper steel",
+  "zh": "学淬钢"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Heat, hammer, quench, repeat. Mostly repeat.",
+  "zh": "加热、捶打、淬火、重复。主要是重复。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The smith nods. That's the most praise you'll get.",
+  "zh": "铁匠点点头。这就是你能得到的最高评价了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Forge iron armor",
+  "zh": "锻造铁甲"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "temper_steel",
+  "zh": "temper_steel"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "Heavy, plain, and it fits. \"No armor, no entry\" isn't a problem any more.",
+  "zh": "又沉又素，但合身。「无甲不得入内」再也不是问题了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Forge an iron blade",
+  "zh": "锻造铁剑"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "temper_steel",
+  "zh": "temper_steel"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Reinforce the armor with shells",
+  "zh": "用甲壳加固护甲"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Centipede shell is lighter than steel and twice as hard. The smith wants to know where you got it.",
+  "zh": "蜈蚣甲比钢轻，硬度还翻倍。铁匠很想知道你从哪儿弄来的。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "requiresItem",
+   "0"
+  ],
+  "en": "iron_armor",
+  "zh": "iron_armor"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "successText"
+  ],
+  "en": "You tell him \"a desert\". He decides not to ask again.",
+  "zh": "你告诉他「沙漠」。他决定不再追问。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Hone the blade with shells",
+  "zh": "用甲壳开刃"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "5",
+   "desc"
+  ],
+  "en": "A shell edge on a steel blade. It cuts through armor like it's paper.",
+  "zh": "钢刃嵌上甲壳锋边，切护甲跟切纸似的。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "5",
+   "requiresItem",
+   "0"
+  ],
+  "en": "iron_blade",
+  "zh": "iron_blade"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "6",
+   "name"
+  ],
+  "en": "Walk to the subway station",
+  "zh": "走向地铁站"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "actions",
+   "6",
+   "requires",
+   "0"
+  ],
+  "en": "forge_iron_armor",
+  "zh": "forge_iron_armor"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "completeText"
+  ],
+  "en": "\"No armor, no entry\", they said. You have armor now.",
+  "zh": "他们说什么「没穿护甲，不许入内」。现在你有护甲了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "walk_station",
+  "zh": "walk_station"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "The Subway Station",
+  "zh": "地铁站"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "The gate opened on the platform of a subway station. Police tape, an evacuated crowd that won't leave, and a guard checking licences.",
+  "zh": "传送门开在地铁站台上。警戒线拉起来了，疏散的人群死活不肯走，还有个守卫在挨个查执照。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Raid the abandoned kiosk",
+  "zh": "搜刮废弃小卖部"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Everyone evacuated. They left the kimbap.",
+  "zh": "人都撤了，紫菜包饭留下了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Push through the evacuated crowd",
+  "zh": "挤过疏散人群"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Half of them are filming. The other half are filming each other filming.",
+  "zh": "一半人在拍，另一半在拍别人拍。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Talk your way past the guard",
+  "zh": "说动守卫放行"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "\"E-rank. With armor. Fine, go, it's your funeral.\"",
+  "zh": "「E级，还穿着甲。行吧，进去吧，出了事你自己负责。」"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "push_crowd",
+  "zh": "push_crowd"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence",
+  "zh": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Enter the subway gate",
+  "zh": "进入地铁传送门"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "talk_guard",
+  "zh": "talk_guard"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "You duck under the tape and step through the gate.",
+  "zh": "你从警戒线底下一钻，迈进了传送门。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "enter_subway_gate",
+  "zh": "enter_subway_gate"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "The Platform",
+  "zh": "站台"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "The same platform, but wrong: the tiles are cracked, the lights are green, and the timetable lists stations that don't exist.",
+  "zh": "还是那个站台，却哪儿都不对：瓷砖裂了，灯是绿的，时刻表上列着根本不存在的站名。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Clear the platform",
+  "zh": "清空站台"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Goblins. In the subway. Waiting for a train like everyone else.",
+  "zh": "哥布林。在地铁里。跟其他人一样乖乖等车。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "Subway Goblins",
+  "zh": "地铁哥布林"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Rusty Shiv",
+  "zh": "生锈短刀"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The last goblin falls onto the tracks. Mind the gap.",
+  "zh": "最后一只哥布林栽到轨道上。请注意站台间隙。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Search the lost and found",
+  "zh": "翻翻失物招领"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Umbrellas, a single glove, and something red and fizzy.",
+  "zh": "一堆雨伞、一只手套，还有个红彤彤冒泡的东西。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "fight_platform",
+  "zh": "fight_platform"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Walk the tracks",
+  "zh": "沿轨道前行"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_platform",
+  "zh": "fight_platform"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "You climb down onto the tracks.",
+  "zh": "你翻身下到轨道上。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "4",
+   "completeAny",
+   "0"
+  ],
+  "en": "walk_tracks",
+  "zh": "walk_tracks"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "name"
+  ],
+  "en": "The Tunnels",
+  "zh": "隧道"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "text"
+  ],
+  "en": "Dark tunnels that go further than any subway should. The rails hum, and the walls glitter with mana stone.",
+  "zh": "黑漆漆的隧道，长得远超任何地铁该有的长度。铁轨嗡嗡作响，岩壁上魔石闪闪发亮。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Mind the third rail",
+  "zh": "当心第三轨"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "It's still live. You'd rather you hadn't found out how.",
+  "zh": "还通着电。你宁愿没亲自试出来。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Old acquaintances",
+  "zh": "老熟人"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Rats. Of course it's rats. They seem to recognise you.",
+  "zh": "老鼠。果然是老鼠。它们好像还认得你。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Tunnel Rats",
+  "zh": "隧道鼠"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Filthy Bite",
+  "zh": "污秽撕咬"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail",
+  "zh": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Word gets around, even in a different world.",
+  "zh": "消息传得真快，换个世界也一样。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Mine a mana stone vein",
+  "zh": "开采魔力石矿脉"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The Association pays well for these. So does a certain healer.",
+  "zh": "协会收这个给钱很爽快。某位治疗师也是。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail",
+  "zh": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Forage glowing mushrooms",
+  "zh": "采发光蘑菇"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Some glow green, some glow purple. The purple ones taste like batteries.",
+  "zh": "有发绿光的，有发紫光的。紫的尝起来像电池。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail",
+  "zh": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "3",
+   "failText"
+  ],
+  "en": "Purple. You spit it out.",
+  "zh": "紫的。你一口吐了出来。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Find the maintenance room",
+  "zh": "找检修室"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Every tunnel has one, with a map on the wall.",
+  "zh": "每条隧道都有一间，墙上挂着地图。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "fight_tunnel_rats",
+  "zh": "fight_tunnel_rats"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "4",
+   "failText"
+  ],
+  "en": "A broom closet. A second broom closet.",
+  "zh": "扫帚间。还是扫帚间。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "4",
+   "successText"
+  ],
+  "en": "A map, a kettle, and a calendar from twelve years ago.",
+  "zh": "一张地图、一把水壶，还有十二年前的挂历。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Follow the map",
+  "zh": "按地图走"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "actions",
+   "5",
+   "requires",
+   "0"
+  ],
+  "en": "maintenance_room",
+  "zh": "maintenance_room"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "completeText"
+  ],
+  "en": "The map leads to a door marked \"END OF THE LINE\".",
+  "zh": "地图指向一扇写着「终点站」的门。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "5",
+   "completeAny",
+   "0"
+  ],
+  "en": "follow_map",
+  "zh": "follow_map"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "name"
+  ],
+  "en": "The End of the Line",
+  "zh": "终点站"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "text"
+  ],
+  "en": "A terminal station with a single carriage, and a conductor in it who hasn't been human for a while.",
+  "zh": "终点站只停着一节车厢，车里那位列车长已经好久没当人了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "The subway boss",
+  "zh": "地铁头目"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "He wants to see your ticket. You don't have one.",
+  "zh": "他要查你的车票。你没有。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "Gate Conductor",
+  "zh": "闸口列车长"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Ticket Punch",
+  "zh": "剪票夹击"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "1",
+   "name"
+  ],
+  "en": "Doors Closing",
+  "zh": "车门关闭"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Fare dodged. The Association will want to hear about this.",
+  "zh": "逃票成功。协会肯定想听听这事。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "completeText"
+  ],
+  "en": "\"Tickets... please...\" The conductor fades. The gate starts to close behind you.",
+  "zh": "「车票……请……」列车长渐渐消散，身后的闸门开始合拢。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "smithy_subway",
+   "scenes",
+   "6",
+   "completeAny",
+   "0"
+  ],
+  "en": "fight_conductor",
+  "zh": "fight_conductor"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "name"
+  ],
+  "en": "The Double Dungeon",
+  "zh": "双重副本"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "Hunter Association",
+  "zh": "猎人协会"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "Back at the Association, with armor this time. The receptionist almost recognises you.",
+  "zh": "这回穿着护甲回到协会。前台差点认出你来。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Ask about the double dungeon",
+  "zh": "打听双重地下城"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "A D-rank gate nobody wants: three parties went in, and they all came back... different.",
+  "zh": "没人愿意接的D级传送门：三支小队进去，出来时都……不太一样了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Read the incident reports",
+  "zh": "翻阅事故报告"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "\"Do not look at the statues.\" \"Do not NOT look at the statues.\" Very helpful.",
+  "zh": "「不要看雕像。」「不要不看雕像。」真是帮了大忙。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Recruit a nervous healer",
+  "zh": "招募紧张的治疗师"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "She's an E-rank too, and she wants paying up front. In mana stones.",
+  "zh": "她也是 E级，还要求先付钱，用魔力石结。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "ask_double",
+  "zh": "ask_double"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "auraName"
+  ],
+  "en": "The Healer",
+  "zh": "治疗者"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "She joins. She'll patch you up as you go.",
+  "zh": "她入队了，一路上会顺手给你补伤。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Recruit a veteran",
+  "zh": "招募老手"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "A C-rank with a shield the size of a door, who only came in to use the bathroom.",
+  "zh": "一位 C级，扛着门板大的盾，本来只是进来借个厕所。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "ask_double",
+  "zh": "ask_double"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "auraName"
+  ],
+  "en": "The Veteran",
+  "zh": "老兵"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "He joins \"for one dungeon, tops\". He'll take the hits meant for you.",
+  "zh": "他答应「最多跟这一个副本」。冲你来的攻击，他替你扛。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Eat at the hunters' canteen",
+  "zh": "在猎人食堂吃饭"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Hunters eat for free. E-ranks pay in mana stones.",
+  "zh": "猎人免费用餐，E级得拿魔石买单。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Ride the bus to the gate",
+  "zh": "坐大巴去传送门"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "requires",
+   "0"
+  ],
+  "en": "recruit_healer",
+  "zh": "recruit_healer"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "requires",
+   "1"
+  ],
+  "en": "recruit_veteran",
+  "zh": "recruit_veteran"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "The bus drops your party off at a gate in the middle of nowhere.",
+  "zh": "大巴把你们一队人撂在荒郊野岭的传送门口。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "ride_bus",
+  "zh": "ride_bus"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "The Dungeon Entrance",
+  "zh": "副本入口"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "A plain D-rank dungeon: a cave, some bats, nothing worth writing home about. Yet.",
+  "zh": "普普通通的D级地下城：一个山洞，几只蝙蝠，没什么值得写信报平安的。目前为止。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Clear the first room",
+  "zh": "清掉第一个房间"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Bats. A lot of them.",
+  "zh": "蝙蝠。一大堆。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "Cave Bats",
+  "zh": "洞穴蝙蝠"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Share the party's rations",
+  "zh": "分队伍的口粮"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Rice balls from the healer, jerky from the veteran.",
+  "zh": "治疗师带了饭团，老手带了肉干。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "recruit_healer",
+  "zh": "recruit_healer"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Argue about turning back",
+  "zh": "争论要不要折返"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The veteran wants to leave. The healer wants to leave. You want to see what's behind the door.",
+  "zh": "老手想撤，治疗师也想撤。你想看看门后面是什么。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_first_room",
+  "zh": "fight_first_room"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "Nobody leaves. Nobody's happy about it.",
+  "zh": "谁也没走。谁也不高兴。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Go deeper",
+  "zh": "继续深入"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "argue_turn_back",
+  "zh": "argue_turn_back"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "Behind the last cave, a door far too big for a D-rank dungeon.",
+  "zh": "最后一个山洞后面，立着一扇对D级地下城来说大得离谱的门。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_deeper",
+  "zh": "go_deeper"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "The Statue Hall",
+  "zh": "雕像厅"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "A temple hall lined with stone statues, all facing the door. All of them smiling. Every step in here feels heavier than it should.",
+  "zh": "神殿长廊两侧排满石像，全朝着门口，全都在笑。在这里每走一步，都比该有的分量更沉。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Read the rules carved on the wall",
+  "zh": "读墙上刻的规矩"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Rule 1: Worship god. Rule 2: Praise god. Rule 3: Prove your faith. The other rules are worn away.",
+  "zh": "第一条：敬神。第二条：赞神。第三条：证明你的信仰。其余条目都磨平了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Bow to the statues",
+  "zh": "向石像鞠躬"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You bow. The statues don't. One of them turns its head.",
+  "zh": "你鞠了一躬。石像没动。其中一尊转过了头。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "read_rules",
+  "zh": "read_rules"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Survive the moving statues",
+  "zh": "在会动的石像下活下来"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The moment you blink, they're closer.",
+  "zh": "你一眨眼，它们就近了一截。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "enemy",
+   "name"
+  ],
+  "en": "Moving Statues",
+  "zh": "活动石像"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "bow_statues",
+  "zh": "bow_statues"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The statues crumble. The smiling one at the back keeps smiling.",
+  "zh": "雕像碎成一地。后面那尊笑着的还在笑。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Find the hidden door",
+  "zh": "找暗门"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "The statues were all facing one wall. You check that wall.",
+  "zh": "石像全都朝着同一面墙。你去查那面墙。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "fight_statues",
+  "zh": "fight_statues"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "failText"
+  ],
+  "en": "Solid stone. Smiling, solid stone.",
+  "zh": "实心石头。还在笑的实心石头。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Through the hidden door",
+  "zh": "穿过暗门"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "hidden_door",
+  "zh": "hidden_door"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "completeText"
+  ],
+  "en": "The hidden door grinds open onto a smaller, older room.",
+  "zh": "暗门轰隆开启，露出更小、更陈旧的一间屋子。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "through_door",
+  "zh": "through_door"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "The Inner Temple",
+  "zh": "内殿"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "An altar piled with offerings, a stone puzzle, and a giant statue on a throne behind it, eyes closed.",
+  "zh": "供品堆满的祭坛、一道石制机关，后面王座上坐着一尊闭眼的巨像。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Take the altar's offerings",
+  "zh": "拿走祭坛上的供品"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Fruit, rice cakes, honey. A lot of it, and none of it is yours.",
+  "zh": "水果、米糕、蜂蜜，堆得不少，没一样是你的。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The statue on the throne opens its eyes. It saw that.",
+  "zh": "王座上的巨像睁开了眼。它看见了。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Solve the altar puzzle",
+  "zh": "解开祭坛谜题"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Three stone tablets, three slots, one right answer and a lot of wrong ones.",
+  "zh": "三块石板、三个凹槽，一个正确答案和一大堆错误答案。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "The room shakes. The statue doesn't open its eyes. Yet.",
+  "zh": "屋子晃了晃。巨像没睁眼。暂时没有。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Hold the line for the party",
+  "zh": "替队伍顶住"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The puzzle woke up every statue in the room. Your party needs time to get the door open.",
+  "zh": "机关惊醒了屋里所有石像。队友需要时间把门打开。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "enemy",
+   "name"
+  ],
+  "en": "Statue Swarm",
+  "zh": "石像群"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "altar_puzzle",
+  "zh": "altar_puzzle"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Face the statue",
+  "zh": "直面巨像"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "fight_hold_line",
+  "zh": "fight_hold_line"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "The statue on the throne opens its eyes.",
+  "zh": "王座上的巨像睁开了眼。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "face_statue",
+  "zh": "face_statue"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "The Statue of God",
+  "zh": "神像"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "The giant statue stands up off its throne. It's still smiling.",
+  "zh": "巨像从王座上站了起来。它还在笑。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "The statue boss",
+  "zh": "神像首领"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "It's taller than the room should allow, and its eyes are glowing.",
+  "zh": "它高得超出了这间屋子的容纳极限，双眼泛着光。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "The Smiling Statue",
+  "zh": "微笑神像"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Crushing Palm",
+  "zh": "碾压掌"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "1",
+   "name"
+  ],
+  "en": "Eye Beam",
+  "zh": "眼部射线"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Somewhere far away, a window opens above a hospital bed: [Player registration complete].",
+  "zh": "很远的地方，一张病床上方浮出一扇窗口：[玩家注册完成]。"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "double_dungeon",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "The smile cracks, then the rest of it. The dungeon starts to collapse.",
+  "zh": "笑容裂开，接着整尊像都裂了。副本开始崩塌。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "name"
+  ],
+  "en": "Sewer Entrance",
+  "zh": "下水道入口"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "text"
+  ],
+  "en": "A rusted grate in a back alley, locked with a padlock. Somewhere below, something squeaks.",
+  "zh": "后巷里一扇生锈的铁栅栏，挂着把挂锁。底下某处有东西吱吱叫。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Search around",
+  "zh": "四处搜寻"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "The hero must have left a key somewhere, you can see footprints leading to and from the entrance. Once you've found the spot, you'll remember it for good.",
+  "zh": "勇者肯定把钥匙落在附近了，入口来去的脚印还看得到。找到地方之后，你就再也不会忘。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Everything seems to lead to a suspiciously large rock a few meters away.",
+  "zh": "所有线索都指向几米外一块大得可疑的石头。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Lift the rock",
+  "zh": "搬开石头"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "It's a big rock, you wonder where did he even get it from.",
+  "zh": "石头真不小，真不知道他是从哪儿弄来的。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "1",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "key_under_rock",
+  "zh": "key_under_rock"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "A key, a worm, and a very offended beetle.",
+  "zh": "一把钥匙、一条虫子，还有一只被气得不轻的甲虫。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Climb inside",
+  "zh": "钻进去"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "actions",
+   "2",
+   "requiresItem",
+   "0"
+  ],
+  "en": "sewer_key",
+  "zh": "sewer_key"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "completeText"
+  ],
+  "en": "You unlock the grate and climb down into the dark.",
+  "zh": "你打开锁，顺着栅栏爬进黑暗里。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "sewer_entrance",
+   "completeAny",
+   "0"
+  ],
+  "en": "walk_inside",
+  "zh": "walk_inside"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "name"
+  ],
+  "en": "Upper Tunnels",
+  "zh": "上层通道"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "text"
+  ],
+  "en": "A narrow brick tunnel, half caved in.",
+  "zh": "窄窄的砖砌隧道，塌了一半。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Clear the rubble",
+  "zh": "清理碎石"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "A pile of trash and filth: you really wish you brought a shovel.",
+  "zh": "一堆垃圾和污物：你真后悔没带把铲子来。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The way is clear but turns out one man's trash pile was another rat's home and it's not happy about it.",
+  "zh": "路是通了，可偏偏甲之垃圾堆、乙之老鼠窝，人家对此很不高兴。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the rat",
+  "zh": "打老鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "A rat the size of a cat. Clearly annoyed by sudden eviction.",
+  "zh": "猫那么大的老鼠。对突如其来的拆迁明显很恼火。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Sewer Rat",
+  "zh": "下水道鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "clear_rubble",
+  "zh": "clear_rubble"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Advancement made! Monster Hunter.",
+  "zh": "进阶达成！怪物猎人。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Look for clues",
+  "zh": "寻找线索"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "You smell something else other than \"sewer smell\": some kind of chemicals?",
+  "zh": "除了「下水道味」，你还闻到点别的：是某种化学品？"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "Behind a loose brick you find a lever.",
+  "zh": "一块松动的砖后面，你摸到一根拉杆。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Go into the secret passage",
+  "zh": "进入暗道"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "So easy to find you can't believe it was there before at all.",
+  "zh": "好找得让人不敢相信它之前居然藏在这儿。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "look_for_clues",
+  "zh": "look_for_clues"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Go further in",
+  "zh": "继续往里走"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "fight_sewer_rat",
+  "zh": "fight_sewer_rat"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "completeText"
+  ],
+  "en": "You squeeze past the last of the rubble.",
+  "zh": "你侧身挤过最后一片碎石。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_upper",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_upper",
+  "zh": "go_upper"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "name"
+  ],
+  "en": "Lower Tunnels",
+  "zh": "下层通道"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "text"
+  ],
+  "en": "As you stumble through the dark you suddenly feel your boots filling with something, you don't wanna know what.",
+  "zh": "你在黑暗里跌跌撞撞地走着，忽然觉得靴子里灌满了某种……最好别知道是什么的东西。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Wade through the muck",
+  "zh": "蹚过污泥"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Disgusting.",
+  "zh": "恶心。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Your boots will never be the same. Neither will you.",
+  "zh": "你的靴子再也回不去了。你也是。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the plague rat",
+  "zh": "打疫病鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "This one's foaming something green at the mouth.",
+  "zh": "这只嘴角正冒着绿色泡沫。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Plague Rat",
+  "zh": "疫病鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Filthy Bite",
+  "zh": "污秽撕咬"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "wade_muck",
+  "zh": "wade_muck"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The plague rat sinks into the sludge.",
+  "zh": "瘟疫鼠沉进了污泥里。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Go further in",
+  "zh": "继续往里走"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_plague_rat",
+  "zh": "fight_plague_rat"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "completeText"
+  ],
+  "en": "You climb out of the sludge and onto a dry ledge.",
+  "zh": "你爬出污泥，翻上了一块干燥的岩台。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "tunnels_lower",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_lower",
+  "zh": "go_lower"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "name"
+  ],
+  "en": "Maintenance Gate",
+  "zh": "检修闸门"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "text"
+  ],
+  "en": "A rusted iron gate blocks the tunnel. There's a comically large lever next to it but the mechanism looks broken.",
+  "zh": "一扇锈铁闸门堵住了通道。旁边有根夸张得离谱的拉杆，可机关看着早就坏了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Look for gear",
+  "zh": "找装备"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "[Tip] Giant rat is beatable with right skill combinations: focus on armor and damage.",
+  "zh": "[提示] 巨鼠是可以靠技能搭配打赢的：堆护甲和伤害就行。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "After what feels like years of digging through trash you find a sturdy club, something that at least resembles a shield, and a potion you really will want to drink without the bottle touching your lips.",
+  "zh": "翻了不知多少年垃圾，你找出一根结实的棍子、一件勉强算盾的东西，还有一瓶你绝对想隔远点喝、别让瓶口沾到嘴的药水。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Collect the gear",
+  "zh": "收起装备"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "look_for_weapon",
+  "zh": "look_for_weapon"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "This better be worth it.",
+  "zh": "这可得值回票价啊。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Collect scrap",
+  "zh": "收集废料"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Gears, bolts, and springs: everything a mandatory gathering task needs.",
+  "zh": "齿轮、螺栓、弹簧：强制采集任务要的应有尽有。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "You pull something that should be useful from the muck.",
+  "zh": "你从污泥里拽出点看着应该有用的东西。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Fix the gate mechanism",
+  "zh": "修好闸门机关"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "It works, the gate seems surprised as well.",
+  "zh": "能动了，连闸门自己都显得挺意外。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Collect wood",
+  "zh": "收集木柴"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Driftwood: miraculously somewhat dry and not completely rotten.",
+  "zh": "浮木：奇迹般还算干，也没烂透。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "4",
+   "successText"
+  ],
+  "en": "You gather some wood.",
+  "zh": "你捡了些木柴。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Make a campfire",
+  "zh": "生起篝火"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "6",
+   "name"
+  ],
+  "en": "Go further in",
+  "zh": "继续往里走"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "actions",
+   "6",
+   "requires",
+   "0"
+  ],
+  "en": "fix_gate",
+  "zh": "fix_gate"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "completeText"
+  ],
+  "en": "The gate grinds open. You have a bad feeling about this.",
+  "zh": "闸门轰隆隆拉开。你总觉得不太妙。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "rest",
+   "needs",
+   "0"
+  ],
+  "en": "make_campfire",
+  "zh": "make_campfire"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "rest",
+   "name"
+  ],
+  "en": "Rest by the campfire",
+  "zh": "在篝火旁休息"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "rest",
+   "desc"
+  ],
+  "en": "Warm, dry, and almost cozy.",
+  "zh": "暖和、干燥，甚至有点惬意。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "maintenance_gate",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_gate",
+  "zh": "go_gate"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "name"
+  ],
+  "en": "The Rat Nest",
+  "zh": "鼠巢"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "text"
+  ],
+  "en": "A cavern of trash piled into a throne: on top of it sits a rat the size of a pony.",
+  "zh": "垃圾堆成的洞窟像座王座：上面坐着一只小马那么大的老鼠。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Fight the giant rat",
+  "zh": "打巨鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "The boss of the sewer, he makes all of the rules.",
+  "zh": "下水道的老大，这儿全归他定规矩。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Rat",
+  "zh": "巨鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Royal Bite",
+  "zh": "鼠王撕咬"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "rat_nest",
+   "completeText"
+  ],
+  "en": "The giant rat topples off its throne. The sewer goes quiet.",
+  "zh": "巨鼠从王座上翻落。下水道安静下来。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "name"
+  ],
+  "en": "Mad Scientist's Lab",
+  "zh": "疯狂科学家的实验室"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "text"
+  ],
+  "en": "Bubbling flasks, a chalkboard full of rat anatomy, and a man in a very stained lab coat.",
+  "zh": "咕嘟冒泡的烧瓶、写满老鼠解剖图的黑板，还有一个穿着满是污渍白大褂的男人。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Confront the Mad Scientist",
+  "zh": "对峙疯狂科学家"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "\"First they kick me out of the university and now you rat rights activists find my secret laboratory!\"",
+  "zh": "「先是把我从大学赶出去，现在你们这些鼠权分子又找上了我的秘密实验室！」"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "He grabs a syringe full of something glowing, whistles, and jabs it into the giant rat that has just lumbered in.",
+  "zh": "他抓起一支装满发光液体的注射器，吹了声口哨，一针扎进刚蹒跚走进来的巨鼠身上。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the juiced giant rat",
+  "zh": "打强化巨鼠"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You can see the muscles on it rapidly bulging: that can't be good.",
+  "zh": "你能看见它身上的肌肉正飞快鼓起来：这可不妙。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Rat (Juiced)",
+  "zh": "巨鼠（强化）"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Royal Bite",
+  "zh": "鼠王撕咬"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "enemy",
+   "passives",
+   "0",
+   "name"
+  ],
+  "en": "Juiced Up",
+  "zh": "强化改造"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "enemy",
+   "passives",
+   "1",
+   "name"
+  ],
+  "en": "Healed by the Mad Scientist",
+  "zh": "疯狂科学家的治疗"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "confront_scientist",
+  "zh": "confront_scientist"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The juiced rat keels over: the scientist drops his syringe.",
+  "zh": "强化巨鼠一头栽倒，科学家的注射器也脱了手。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Convince the Mad Scientist to stop",
+  "zh": "劝疯狂科学家收手"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "You make some very persuasive \"arguments\". Mostly with your fists, earlier.",
+  "zh": "你摆出了极有说服力的「论据」。多半是之前用拳头讲的。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_juiced_rat",
+  "zh": "fight_juiced_rat"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "\"Fine! FINE! I'll go back to teaching.\"",
+  "zh": "「行！行！我回去教书还不行吗！」"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "mad_lab",
+   "completeText"
+  ],
+  "en": "The lab goes quiet, apart from the bubbling.",
+  "zh": "除了烧瓶还在冒泡，实验室总算安静了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "name"
+  ],
+  "en": "Morning Shift",
+  "zh": "早班"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "text"
+  ],
+  "en": "The adventurers' guild before opening: quiet, smelling of old beer. The request board is a mess of pinned papers: half of them upside down.",
+  "zh": "开门前的冒险者公会：安静，飘着陈啤酒味。委托板上一团乱，钉着的纸有一半是倒着的。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Put on the uniform",
+  "zh": "换上制服"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "It's two sizes too small and has someone else's name tag. You are now \"Guild Girl\": that's a weird name.",
+  "zh": "小了两号，还别着别人的名牌。你现在是「公会女孩」：这名字可真怪。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Brew the office coffee",
+  "zh": "煮办公室咖啡"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "The machine is enchanted, temperamental and has a name: Gerald. You swear you heard it growl.",
+  "zh": "咖啡机被附了魔，脾气古怪，还有名字：杰拉尔德。你发誓听见它低吼了一声。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Gerald grumbles and produces coffee. Strong coffee.",
+  "zh": "杰拉尔德嘟囔着吐出咖啡。很浓的咖啡。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Sort the request board",
+  "zh": "整理委托板"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Goblins, more goblins, a lost cat, even more goblins.",
+  "zh": "哥布林、更多哥布林、走失的猫、还是哥布林。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Open the counter",
+  "zh": "开柜台"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "put_on_uniform",
+  "zh": "put_on_uniform"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "rest",
+   "name"
+  ],
+  "en": "Sit in the break room",
+  "zh": "在休息室坐会儿"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "rest",
+   "desc"
+  ],
+  "en": "A lumpy couch, a broken clock, and five minutes of peace.",
+  "zh": "坑坑洼洼的沙发、停了的钟，还有五分钟清净。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "completeText"
+  ],
+  "en": "You flip the sign to OPEN, the door bursts open almost immediately.",
+  "zh": "你把牌子翻到「营业中」，门几乎立刻就被撞开了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_morning",
+   "completeAny",
+   "0"
+  ],
+  "en": "open_counter",
+  "zh": "open_counter"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "name"
+  ],
+  "en": "Morning Rush",
+  "zh": "早高峰"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "text"
+  ],
+  "en": "A steady stream of adventurers starts flowing into the building.",
+  "zh": "冒险者开始络绎不绝地涌进大厅。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Process a request",
+  "zh": "受理委托"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Stamp, sign, file, smile. Next!",
+  "zh": "盖章、签字、归档、微笑。下一位！"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "You filed it under \"dragons\". It was goblins, it's always goblins.",
+  "zh": "你把它归进了「龙」那一栏。其实是哥布林，永远都是哥布林。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Handle a complaint",
+  "zh": "处理投诉"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "A knight in full armor wants to speak to the manager, there's no manager.",
+  "zh": "一位全身板甲的骑士要找经理，可这儿根本没有经理。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "He wants to speak to YOUR manager.",
+  "zh": "他要找的是「你的」经理。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "He leaves, satisfied and slightly confused about why.",
+  "zh": "他心满意足地走了，还有点纳闷自己为什么满意。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Find the lost sword",
+  "zh": "找丢失的剑"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Somebody \"left it right here\" yesterday.",
+  "zh": "有人昨天「就放在这儿」了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "Wrong sword: they all look the same.",
+  "zh": "拿错了：这些剑长得全一个样。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The sword tears up seeing its owner: what a heartfelt reunion.",
+  "zh": "剑看见主人当场就哭了：真是感人至深的重逢。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Take a lunch break",
+  "zh": "午休"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Bread, soup, and thirty minutes of not smiling.",
+  "zh": "面包、汤，外加三十分钟不用微笑。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "handle_complaint",
+  "zh": "handle_complaint"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "completeText"
+  ],
+  "en": "The queue finally runs dry. Lunch!",
+  "zh": "队伍终于排空了。开饭！"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_rush",
+   "completeAny",
+   "0"
+  ],
+  "en": "lunch_break",
+  "zh": "lunch_break"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "name"
+  ],
+  "en": "The Newbie",
+  "zh": "新人"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "text"
+  ],
+  "en": "After lunch, a young man walks in. Plain clothes, wooden sword, suspiciously calm.",
+  "zh": "午饭后，一个年轻人走了进来。布衣、木剑，镇定得可疑。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Explain the registration form",
+  "zh": "讲解登记表"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Name, age, class, relatives: he writes \"none\" under the last one, of course.",
+  "zh": "姓名、年龄、职业、亲属：最后一栏他理所当然地填了「无」。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Measure his stats",
+  "zh": "测定他的属性"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "The measuring orb is old and has to be hit in exactly the right spot to work.",
+  "zh": "测属性的水晶球年久失修，得敲在恰好合适的位置才灵。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "explain_form",
+  "zh": "explain_form"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "The orb says he's perfectly average. Hit it again.",
+  "zh": "水晶球说他平平无奇。再敲一次。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The orb glows, sparks and starts to smoke: every number is \"ERROR\". You'll remember where you hit it.",
+  "zh": "水晶球亮起、迸出火花、开始冒烟：每一项数值都是「ERROR」。你记住敲哪儿了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Hit the orb's sweet spot",
+  "zh": "敲准水晶球的点位"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Top left, a bit to the side, with the heel of your hand. It works on the first try now.",
+  "zh": "左上角，稍偏一点，用手掌根。现在你一次就中。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "explain_form",
+  "zh": "explain_form"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "2",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "orb_sweet_spot",
+  "zh": "orb_sweet_spot"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The orb glows, sparks and starts to smoke: every number is \"ERROR\".",
+  "zh": "晶球亮起、迸出火花、冒起烟来：每一项数值都是「ERROR」。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Act shocked",
+  "zh": "装作震惊"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Gasp, drop your quill, say \"Impossible!\": the story depends on it.",
+  "zh": "倒吸一口气、脱手掉笔、喊一句「不可能！」：剧情全靠这一下。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "3",
+   "requires",
+   "0",
+   "0"
+  ],
+  "en": "measure_stats",
+  "zh": "measure_stats"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "3",
+   "requires",
+   "0",
+   "1"
+  ],
+  "en": "hit_orb",
+  "zh": "hit_orb"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "3",
+   "failText"
+  ],
+  "en": "That gasp sounded like a hiccup, the whole guildhouse is looking at you weird.",
+  "zh": "那口气吸得像打了个嗝，整个公会都拿怪眼神看你。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "\"I-impossible! These numbers... who ARE you?\" Perfect. Someone in the back faints.",
+  "zh": "「不、不可能！这些数值……你到底是谁？」完美。后排有人晕了过去。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Hand him his license",
+  "zh": "把执照交给他"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "act_shocked",
+  "zh": "act_shocked"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "completeText"
+  ],
+  "en": "He walks out with his license. The whole guild is still staring at the door.",
+  "zh": "他拿着执照走了。整个公会还盯着那扇门发愣。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_newbie",
+   "completeAny",
+   "0"
+  ],
+  "en": "hand_license",
+  "zh": "hand_license"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "name"
+  ],
+  "en": "Afternoon Paperwork",
+  "zh": "下午的文书工作"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "text"
+  ],
+  "en": "Every request from the morning rush needs a report and a copy and a copy of the copy.",
+  "zh": "早高峰接的每一份委托都要写报告、留副本，再给副本留一份副本。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "File the morning's reports",
+  "zh": "归档上午的报告"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Three copies each, even fantasy worlds aren't safe from needless bureaucracy.",
+  "zh": "每份三份复印件，原来异世界也逃不过无谓的官僚流程。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Update the bounty board",
+  "zh": "更新悬赏板"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Someone grabbed every single goblin quest: the board is almost empty now.",
+  "zh": "有人把哥布林任务全包圆了：板子上现在几乎空了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Ask Gerald for a refill",
+  "zh": "找杰拉尔德续杯"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "As you get close the coffee machine starts hissing like a cat.",
+  "zh": "你一走近，咖啡机就像猫一样嘶嘶起来。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "Gerald hisses and produces hot water.",
+  "zh": "杰拉尔德嘶了一声，吐出热水。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "As you pat him on the dent on his left he purrs and produces some actual coffee.",
+  "zh": "你拍了拍它左侧的凹痕，它便呼噜着吐出了真正的咖啡。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Head to the tavern",
+  "zh": "去酒馆"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "update_bounties",
+  "zh": "update_bounties"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "completeText"
+  ],
+  "en": "The pile is gone. Just when you thought you could relax you hear something shatter in the tavern part.",
+  "zh": "文件山终于清完了。刚想松口气，就听见酒馆那头传来什么东西碎掉的声音。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_paperwork",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_tavern",
+  "zh": "go_tavern"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "name"
+  ],
+  "en": "Evening Bar Brawl",
+  "zh": "傍晚酒馆斗殴"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "text"
+  ],
+  "en": "The place looks like it's going to turn into an all out brawl any second.",
+  "zh": "看样子这儿随时会演变成一场全面混战。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Break up the first fight",
+  "zh": "劝开第一场架"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Step between two very large adventurers and say \"gentlemen\": you're going to get hit.",
+  "zh": "插到两个魁梧冒险者中间说句「各位绅士」：然后你就要挨揍了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "Someone's elbow finds your face. The fighting doesn't stop.",
+  "zh": "不知谁的胳膊肘正中你的脸。架还是没停。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The adventurers make up and go back to drinking together as if nothing happened.",
+  "zh": "两位冒险者和好了，像什么都没发生过一样继续对饮。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Collect the flying mugs",
+  "zh": "捡起飞来的酒杯"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "No wonder they use wood there instead of ceramic.",
+  "zh": "难怪这儿用木杯不用陶杯。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "break_up_fight",
+  "zh": "break_up_fight"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Calm the S-rank party",
+  "zh": "安抚 S 级小队"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The real problem: four legends who could level the building and are thinking about it.",
+  "zh": "真正的麻烦来了：四个能把这栋楼夷平、而且正在认真考虑的传说级人物。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "The mage's eye twitches: another chair disintegrates. Try again.",
+  "zh": "法师眼皮一跳：又一把椅子灰飞烟灭。再来一次。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "Crisis averted: the adventurers calm down.",
+  "zh": "危机解除：冒险者们冷静下来了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Close up for the night",
+  "zh": "打烊"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Lock the door, mop the floors, cry.",
+  "zh": "锁门、拖地、哭。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "calm_s_rank",
+  "zh": "calm_s_rank"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "The guild is closed. Somewhere, a former receptionist is getting eaten by a slime and having the time of her life.",
+  "zh": "公会打烊了。某处，一位前前台正被史莱姆吃掉，还玩得格外尽兴。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "completeText"
+  ],
+  "en": "Finally: peace.",
+  "zh": "终于：清净了。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "guild_brawl",
+   "completeAny",
+   "0"
+  ],
+  "en": "close_up",
+  "zh": "close_up"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "name"
+  ],
+  "en": "Academy Gates",
+  "zh": "学院大门"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "text"
+  ],
+  "en": "A castle full of towers that defy several laws of physics. A long queue of nervous applicants winds up to the registration desk.",
+  "zh": "一座塔楼多到违反好几条物理定律的城堡。紧张兮兮的考生排成长龙，一路蜿蜒到报名处。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Wait in the queue",
+  "zh": "排队等候"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Everyone around you is mumbling spell formulas.",
+  "zh": "周围人人都在念念有词地背咒语公式。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "0",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "registrars_name",
+  "zh": "registrars_name"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "You finally reach the front.",
+  "zh": "你终于排到了最前面。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Talk your way through registration",
+  "zh": "靠嘴皮子完成报名"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You're not on the list: you weren't even born on this world.",
+  "zh": "名单上没有你：你甚至不是这个世界出生的人。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "wait_queue",
+  "zh": "wait_queue"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "1",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "registrars_name",
+  "zh": "registrars_name"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "\"Name? ...That's not a name. Next!\"",
+  "zh": "「姓名？……这不算名字。下一位！」"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The registrar sighs and points you to the academy entrance. Her name tag says \"Marta\".",
+  "zh": "登记员叹了口气，指了指学院入口。她的名牌写着「玛尔塔」。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Wave to Marta",
+  "zh": "向玛尔塔挥手"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "You know the registrar's name. She's so surprised that she waves you past the whole queue.",
+  "zh": "你叫得出登记员的名字。她惊讶之下，直接挥手放你插了整条队伍。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "2",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "registrars_name",
+  "zh": "registrars_name"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Buy an energy drink",
+  "zh": "买一瓶能量饮料"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "The vending machine sells \"Elixir of Vigor\" in a can. Magic is wild.",
+  "zh": "自动售货机里卖的是罐装「活力灵药」。魔法可真野。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Enter the academy",
+  "zh": "进入学院"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "4",
+   "requires",
+   "0",
+   "0"
+  ],
+  "en": "register_exam",
+  "zh": "register_exam"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "actions",
+   "4",
+   "requires",
+   "0",
+   "1"
+  ],
+  "en": "greet_registrar",
+  "zh": "greet_registrar"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "completeText"
+  ],
+  "en": "You get a number and a name tag.",
+  "zh": "你领到了一个编号和一块名牌。"
+ },
+ {
+  "path": [
+   "content",
+   "scenes",
+   "academy_gates",
+   "completeAny",
+   "0"
+  ],
+  "en": "enter_academy",
+  "zh": "enter_academy"
+ }
+]

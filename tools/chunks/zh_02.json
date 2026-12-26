@@ -1,0 +1,3370 @@
+[
+ {
+  "path": [
+   "ui",
+   "fx.health"
+  ],
+  "en": "+{v} health",
+  "zh": "+{v} 生命"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damage"
+  ],
+  "en": "+{v} damage",
+  "zh": "+{v} 伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageType"
+  ],
+  "en": "attacks deal {type} damage",
+  "zh": "攻击造成 {type} 伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.attackSpeed"
+  ],
+  "en": "+{v} attack speed",
+  "zh": "+{v} 攻击速度"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.armor"
+  ],
+  "en": "+{v} armor",
+  "zh": "+{v} 护甲"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.ward"
+  ],
+  "en": "+{v} ward",
+  "zh": "+{v} 结界"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.dodge"
+  ],
+  "en": "+{v} dodge",
+  "zh": "+{v} 闪避"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.crit"
+  ],
+  "en": "+{v} crit chance",
+  "zh": "+{v} 暴击率"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.critMult"
+  ],
+  "en": "+{v} crit damage",
+  "zh": "+{v} 暴击伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.resist"
+  ],
+  "en": "+{v} {type} resistance",
+  "zh": "+{v} {type} 抗性"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.weakness"
+  ],
+  "en": "{v} weaker to {type}",
+  "zh": "受 {type} 伤害 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageBonus"
+  ],
+  "en": "+{v} {type} damage",
+  "zh": "+{v} {type} 伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageBonusAll"
+  ],
+  "en": "+{v} damage",
+  "zh": "+{v} 伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.penetration"
+  ],
+  "en": "ignores {v} {type} resistance",
+  "zh": "无视 {v} {type} 抗性"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.armorPen"
+  ],
+  "en": "ignores {v} armor",
+  "zh": "无视 {v} 护甲"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.wardPen"
+  ],
+  "en": "ignores {v} ward",
+  "zh": "无视 {v} 结界"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.regen"
+  ],
+  "en": "+{v}/s health regen",
+  "zh": "+{v}/s 生命再生"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.restBonus"
+  ],
+  "en": "+{v} resting",
+  "zh": "休息加成 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.mana"
+  ],
+  "en": "+{v} max mana",
+  "zh": "+{v} 魔力上限"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.manaRegen"
+  ],
+  "en": "+{v}/s mana regen",
+  "zh": "+{v}/s 魔力再生"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.stat"
+  ],
+  "en": "+{v} {stat}",
+  "zh": "+{v} {stat}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.energy"
+  ],
+  "en": "+{v} max energy",
+  "zh": "+{v} 精力上限"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.ability"
+  ],
+  "en": "Ability: {name} ({what})",
+  "zh": "技能：{name}（{what}）"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.passive"
+  ],
+  "en": "Passive: {name} ({what})",
+  "zh": "被动：{name}（{what}）"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.tagSpeed"
+  ],
+  "en": "+{v} {tag} speed",
+  "zh": "+{v} {tag} 速度"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.tagSuccess"
+  ],
+  "en": "+{v} {tag} success",
+  "zh": "+{v} {tag} 成功率"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.slots",
+   "one"
+  ],
+  "en": "+{n} skill slot",
+  "zh": "+{n} 技能栏位"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.slots",
+   "other"
+  ],
+  "en": "+{n} skill slots",
+  "zh": "+{n} 技能栏位"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.startItems"
+  ],
+  "en": "start each run with {list}",
+  "zh": "每轮开始时获得 {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.statusDuration"
+  ],
+  "en": "{v} {status} duration on you",
+  "zh": "你身上的 {status} 持续时间 {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageVs"
+  ],
+  "en": "+{v} damage vs {tag}",
+  "zh": "对 {tag} 伤害 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.foodMax"
+  ],
+  "en": "+{v} food carried (of each)",
+  "zh": "+{v} 携带食物上限（每种）"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.healthPct"
+  ],
+  "en": "+{v} health",
+  "zh": "+{v} 生命"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.foodEnergy"
+  ],
+  "en": "+{v} energy from food",
+  "zh": "从食物中获得的精力 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.dropChance"
+  ],
+  "en": "+{v} skill drop chance",
+  "zh": "+{v} 技能掉落率"
+ },
+ {
+  "path": [
+   "ui",
+   "item.autoHeal"
+  ],
+  "en": "Restores {n} health when below {v} in combat (used up)",
+  "zh": "战斗中生命低于 {v} 时恢复 {n} 点生命（用后消失）"
+ },
+ {
+  "path": [
+   "ui",
+   "item.label"
+  ],
+  "en": "Item",
+  "zh": "物品"
+ },
+ {
+  "path": [
+   "ui",
+   "item.lost"
+  ],
+  "en": "Lost when the run ends.",
+  "zh": "本轮结束时消失。"
+ },
+ {
+  "path": [
+   "ui",
+   "item.tier"
+  ],
+  "en": "tier {n}",
+  "zh": "阶位 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "item.inUse"
+  ],
+  "en": "In use. Its bonuses count.",
+  "zh": "已装备，加成生效。"
+ },
+ {
+  "path": [
+   "ui",
+   "item.spare"
+  ],
+  "en": "Not in use (another item of the same tier is). Click to use this one instead; the game remembers your pick.",
+  "zh": "未装备（正使用同阶位的另一件）。点击改用这一件；游戏会记住你的选择。"
+ },
+ {
+  "path": [
+   "ui",
+   "item.provides"
+  ],
+  "en": "counts as: {list}",
+  "zh": "视为：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "item.fromBlessing"
+  ],
+  "en": "You start every run with this (blessing).",
+  "zh": "每轮开始时自动携带（祝福）。"
+ },
+ {
+  "path": [
+   "ui",
+   "item.food"
+  ],
+  "en": "Food: +{n} energy when eaten",
+  "zh": "食物：食用后 +{n} 精力"
+ },
+ {
+  "path": [
+   "ui",
+   "item.onDeath"
+  ],
+  "en": "saves you once from dying: back to full health",
+  "zh": "免死一次：生命回满"
+ },
+ {
+  "path": [
+   "ui",
+   "inv.empty"
+  ],
+  "en": "Nothing yet. Items are lost when a run ends.",
+  "zh": "还没有东西。本轮结束时物品会消失。"
+ },
+ {
+  "path": [
+   "ui",
+   "skills.locked"
+  ],
+  "en": "Skills are locked in during a run.",
+  "zh": "技能在一轮内锁定。"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.clickUnequip"
+  ],
+  "en": "Click to unequip",
+  "zh": "点击卸下"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.empty"
+  ],
+  "en": "Empty",
+  "zh": "空"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.noSkills"
+  ],
+  "en": "No skills yet. Complete (or fail) actions during a run to learn some.",
+  "zh": "还没有技能。在一轮中完成（或失败）行动即可学会一些。"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.clickEquip"
+  ],
+  "en": "Click to equip",
+  "zh": "点击装备"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.full"
+  ],
+  "en": "All slots are full",
+  "zh": "所有栏位已满"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.owned"
+  ],
+  "en": "Owned: {n}",
+  "zh": "持有：{n}"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.dragHint"
+  ],
+  "en": "Drag onto another slot to swap, or onto your skills to unequip.",
+  "zh": "拖到其他栏位可交换，拖到技能列表可卸下。"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.defaultName"
+  ],
+  "en": "Loadout {n}",
+  "zh": "配装方案 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saved"
+  ],
+  "en": "Saved \"{name}\".",
+  "zh": "已保存「{name}」。"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equippedMissing"
+  ],
+  "en": "Equipped \"{name}\", but you don't own: {list}.",
+  "zh": "已装备「{name}」，但你尚未拥有：{list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equipped"
+  ],
+  "en": "Equipped \"{name}\".",
+  "zh": "已装备「{name}」。"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.deleted"
+  ],
+  "en": "Deleted \"{name}\".",
+  "zh": "已删除「{name}」。"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.none"
+  ],
+  "en": "No loadouts yet. Equip skills, name the setup and save it.",
+  "zh": "还没有配装方案。先装备技能，给这套搭配起个名字再保存。"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.empty"
+  ],
+  "en": "empty",
+  "zh": "空"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.owned"
+  ],
+  "en": "{n}/{total} owned",
+  "zh": "{n}/{total} 已拥有"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equip"
+  ],
+  "en": "Equip",
+  "zh": "装备"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equip.tip"
+  ],
+  "en": "Equip this loadout",
+  "zh": "装备这套配装方案"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saveOver"
+  ],
+  "en": "Save over",
+  "zh": "覆盖保存"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saveOver.tip"
+  ],
+  "en": "Replace it with what you have equipped now",
+  "zh": "用当前装备替换它"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.delete"
+  ],
+  "en": "Delete",
+  "zh": "删除"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.namePh"
+  ],
+  "en": "Name this setup",
+  "zh": "给这套搭配命名"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saveCurrent"
+  ],
+  "en": "Save current",
+  "zh": "保存当前"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.noMatch"
+  ],
+  "en": "No skills match the filter.",
+  "zh": "没有符合筛选条件的技能。"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.shown"
+  ],
+  "en": "{n} of {total} shown",
+  "zh": "显示 {n} / {total}"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.nothing"
+  ],
+  "en": "Nothing matches the filter.",
+  "zh": "没有符合筛选条件的内容。"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.search"
+  ],
+  "en": "Search name, tag or effect",
+  "zh": "搜索名称、标签或效果"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.search.tip"
+  ],
+  "en": "Matches names, tags (stealth, lockpicking…) and effects (DEX, armor…)",
+  "zh": "可匹配名称、标签（潜行、开锁……）和效果（敏捷、护甲……）"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.allRarities"
+  ],
+  "en": "All rarities",
+  "zh": "全部稀有度"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.allStats"
+  ],
+  "en": "All stats",
+  "zh": "所有属性"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.combat"
+  ],
+  "en": "Combat bonuses",
+  "zh": "战斗加成"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.affordable"
+  ],
+  "en": "Only what I can make",
+  "zh": "只显示我做得出的"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.clear"
+  ],
+  "en": "Clear",
+  "zh": "清除"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.unowned"
+  ],
+  "en": "Unowned",
+  "zh": "未拥有"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.unowned.tip"
+  ],
+  "en": "Only skills you have 0 copies of, including ones you haven't found or merged yet.",
+  "zh": "只显示持有 0 份的技能，包括尚未发现或尚未合成的技能。"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.allTags"
+  ],
+  "en": "All tags",
+  "zh": "全部标签"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.tag.tip"
+  ],
+  "en": "Skills that make actions with this tag faster or more likely to succeed (skills that boost all actions count too)",
+  "zh": "能加快带此标签的行动速度或提高其成功率的技能（提升所有行动的技能也算）"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.helpsWith"
+  ],
+  "en": "Helps with: {action}",
+  "zh": "有助于：{action}"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.helpsWith.off"
+  ],
+  "en": "Stop filtering for this action",
+  "zh": "取消对此行动的筛选"
+ },
+ {
+  "path": [
+   "ui",
+   "build.nrg"
+  ],
+  "en": "NRG",
+  "zh": "精力"
+ },
+ {
+  "path": [
+   "ui",
+   "build.hp"
+  ],
+  "en": "HP",
+  "zh": "生命"
+ },
+ {
+  "path": [
+   "ui",
+   "build.mp"
+  ],
+  "en": "MP",
+  "zh": "魔力"
+ },
+ {
+  "path": [
+   "ui",
+   "build.dmg"
+  ],
+  "en": "DMG",
+  "zh": "伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "build.atk"
+  ],
+  "en": "ATK",
+  "zh": "攻速"
+ },
+ {
+  "path": [
+   "ui",
+   "build.arm"
+  ],
+  "en": "ARM",
+  "zh": "护甲"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recycleDupes"
+  ],
+  "en": "Recycle all duplicates ({n})",
+  "zh": "回收全部重复技能（{n}）"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.noDupes"
+  ],
+  "en": "No duplicates to recycle",
+  "zh": "没有可回收的重复技能"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recycleDupesTitle"
+  ],
+  "en": "Recycle all duplicates",
+  "zh": "回收全部重复技能"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recycles"
+  ],
+  "en": "Recycles: {list}",
+  "zh": "回收：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.youGet"
+  ],
+  "en": "You get: {list}",
+  "zh": "获得：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.dupesNote"
+  ],
+  "en": "One copy of each skill is kept (your equipped copy, if any). Merged skills are broken all the way down to motes.",
+  "zh": "每种技能保留一份（若已装备，则保留装备中的那份）。合成技能会被一路拆解为微尘。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.noDupesTip"
+  ],
+  "en": "You have no extra copies of skills that can be recycled.",
+  "zh": "你没有多余的技能副本可供回收。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.noSkills"
+  ],
+  "en": "No skills yet.",
+  "zh": "还没有技能。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recyclesInto"
+  ],
+  "en": "Recycles into: {list}",
+  "zh": "可回收为：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.cantRecycle"
+  ],
+  "en": "Can't be recycled",
+  "zh": "无法回收"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.craftFrom"
+  ],
+  "en": "Craft from: {list}",
+  "zh": "制作材料：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.clickCraft"
+  ],
+  "en": "Click to craft",
+  "zh": "点击制作"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.notEnough"
+  ],
+  "en": "Not enough motes",
+  "zh": "微尘不足"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.unknown"
+  ],
+  "en": "Unknown",
+  "zh": "未知"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.mergeLine"
+  ],
+  "en": "Merge: {list}",
+  "zh": "合成：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.have"
+  ],
+  "en": "{name} (have {n})",
+  "zh": "{name}（持有 {n}）"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.clickMerge"
+  ],
+  "en": "Click to merge",
+  "zh": "点击合成"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.missing"
+  ],
+  "en": "Missing ingredients",
+  "zh": "缺少材料"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.discoverRecipes"
+  ],
+  "en": "Discover skills to unlock their recipes.",
+  "zh": "发现技能即可解锁对应配方。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.motes"
+  ],
+  "en": "Motes",
+  "zh": "微尘"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.bulk"
+  ],
+  "en": "Bulk",
+  "zh": "批量"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.inventory.hint"
+  ],
+  "en": "(right click to recycle)",
+  "zh": "（右键回收）"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.craftMerge"
+  ],
+  "en": "Craft or merge",
+  "zh": "制作或合成"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.dupesConfirm",
+   "one"
+  ],
+  "en": "Recycle {n} duplicate skill ({list}) into {into}?\n\nOne copy of each skill is kept.",
+  "zh": "将 {n} 份重复技能（{list}）回收为 {into}？\n\n每种技能会保留一份。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.dupesConfirm",
+   "other"
+  ],
+  "en": "Recycle {n} duplicate skills ({list}) into {into}?\n\nOne copy of each skill is kept.",
+  "zh": "将 {n} 份重复技能（{list}）回收为 {into}？\n\n每种技能会保留一份。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.alsoNeeds"
+  ],
+  "en": "Also needs: {list}",
+  "zh": "还需要：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.foundIn"
+  ],
+  "en": "Found in: {list}",
+  "zh": "出自：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.foundInMore"
+  ],
+  "en": ", and a quest you haven't started",
+  "zh": "，以及一个尚未开始的任务"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.foundInUnstarted"
+  ],
+  "en": "Found in a quest you haven't started.",
+  "zh": "出自一个你尚未开始的任务。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.notFound"
+  ],
+  "en": "Not found yet",
+  "zh": "尚未发现"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.unknownMerge"
+  ],
+  "en": "Unknown merge. It shows up once you've found every skill it needs ({n} still missing).",
+  "zh": "未知合成。集齐它所需的全部技能后才会出现（还缺 {n} 个）。"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.rightClickRecycle"
+  ],
+  "en": "Right-click to recycle one copy",
+  "zh": "右键回收一份"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.window"
+  ],
+  "en": "[Quest] {scene}",
+  "zh": "[任务] {scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.unlock"
+  ],
+  "en": "Clear {list} first.",
+  "zh": "先通关 {list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.locked"
+  ],
+  "en": "Locked",
+  "zh": "未解锁"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.cleared"
+  ],
+  "en": "Cleared {n}×",
+  "zh": "通关 {n}×"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.notCleared"
+  ],
+  "en": "Not cleared yet",
+  "zh": "尚未通关"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.best"
+  ],
+  "en": "Best {time}",
+  "zh": "最快 {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.rewardFirst"
+  ],
+  "en": "First clear: {what}",
+  "zh": "首次通关：{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.selected"
+  ],
+  "en": "Selected",
+  "zh": "已选中"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.select"
+  ],
+  "en": "Select",
+  "zh": "选择"
+ },
+ {
+  "path": [
+   "ui",
+   "qb.title"
+  ],
+  "en": "Quest board",
+  "zh": "任务板"
+ },
+ {
+  "path": [
+   "ui",
+   "qb.hint"
+  ],
+  "en": "pick the quest for your next run",
+  "zh": "为下一轮挑选任务"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.firstClear"
+  ],
+  "en": "first clear",
+  "zh": "首次通关"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.newRecord"
+  ],
+  "en": "new record",
+  "zh": "新纪录"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.unlockQuest"
+  ],
+  "en": "Quest: {name}",
+  "zh": "任务：{name}"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.unlockPerk"
+  ],
+  "en": "Blessing: {name}",
+  "zh": "祝福：{name}"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.firstReward"
+  ],
+  "en": "First clear reward",
+  "zh": "首次通关奖励"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.timesCleared"
+  ],
+  "en": "Times cleared",
+  "zh": "通关次数"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.unlocked"
+  ],
+  "en": "Unlocked",
+  "zh": "已解锁"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.title"
+  ],
+  "en": "[Quest Complete]",
+  "zh": "[任务完成]"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.pick"
+  ],
+  "en": "Choose your next quest",
+  "zh": "选择下一个任务"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.objectives"
+  ],
+  "en": "Side objectives completed",
+  "zh": "已完成支线目标"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.restart"
+  ],
+  "en": "Restart",
+  "zh": "重新开始"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.restartIn"
+  ],
+  "en": "Restart ({n})",
+  "zh": "重新开始（{n}）"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.challenges"
+  ],
+  "en": "Challenges cleared",
+  "zh": "已完成挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.challengesFailed"
+  ],
+  "en": "Challenges not met",
+  "zh": "未达成的挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.needs"
+  ],
+  "en": "needs {list}",
+  "zh": "需要 {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.notThrough"
+  ],
+  "en": "not cleared through \"{name}\"",
+  "zh": "未通过「{name}」完成"
+ },
+ {
+  "path": [
+   "ui",
+   "shop.hint"
+  ],
+  "en": "permanent, bought with",
+  "zh": "永久生效，消耗"
+ },
+ {
+  "path": [
+   "ui",
+   "shop.refund"
+  ],
+  "en": "Refund all · +{n} {icon}",
+  "zh": "全部返还 · +{n} {icon}"
+ },
+ {
+  "path": [
+   "ui",
+   "shop.refundHint"
+  ],
+  "en": "Refunds are free: try things out.",
+  "zh": "返还免费：尽管放心试。"
+ },
+ {
+  "path": [
+   "ui",
+   "shop.hideMaxed"
+  ],
+  "en": "Hide maxed",
+  "zh": "隐藏已满级"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.level"
+  ],
+  "en": "Level {n}/{max}",
+  "zh": "等级 {n}/{max}"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.now"
+  ],
+  "en": "Now: {what}",
+  "zh": "当前：{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.nothing"
+  ],
+  "en": "nothing",
+  "zh": "无"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.next"
+  ],
+  "en": "Next: {what}",
+  "zh": "下一级：{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.maxed"
+  ],
+  "en": "Maxed",
+  "zh": "已满级"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.buy"
+  ],
+  "en": "Buy · {n} {icon}",
+  "zh": "购买 · {n} {icon}"
+ },
+ {
+  "path": [
+   "ui",
+   "currency.amount"
+  ],
+  "en": "{n} {icon} {name}",
+  "zh": "{n} {icon} {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.collapse"
+  ],
+  "en": "{action} was too much. You collapse.",
+  "zh": "{action} 太勉强了，你撑不住倒下了。"
+ },
+ {
+  "path": [
+   "ui",
+   "end.energy"
+  ],
+  "en": "Your strength gives out. Everything fades...",
+  "zh": "力气耗尽了。眼前的一切渐渐淡去……"
+ },
+ {
+  "path": [
+   "ui",
+   "end.questComplete"
+  ],
+  "en": "Quest complete: {quest}.",
+  "zh": "任务完成：{quest}。"
+ },
+ {
+  "path": [
+   "ui",
+   "end.defeated"
+  ],
+  "en": "Defeated by the {foe}.",
+  "zh": "被 {foe} 击败。"
+ },
+ {
+  "path": [
+   "ui",
+   "end.begin"
+  ],
+  "en": "Begin: {quest}",
+  "zh": "开始：{quest}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.beginIn"
+  ],
+  "en": "Begin: {quest} ({n})",
+  "zh": "开始：{quest}（{n}）"
+ },
+ {
+  "path": [
+   "ui",
+   "end.betweenLoops"
+  ],
+  "en": "[Between loops]",
+  "zh": "[轮回间隙]"
+ },
+ {
+  "path": [
+   "ui",
+   "end.titleCleared"
+  ],
+  "en": "[Quest cleared · Loop {n}]",
+  "zh": "[任务通关 · 第 {n} 次轮回]"
+ },
+ {
+  "path": [
+   "ui",
+   "end.titleEnded"
+  ],
+  "en": "[Loop {n} terminated]",
+  "zh": "[第 {n} 次轮回终止]"
+ },
+ {
+  "path": [
+   "ui",
+   "end.scenesCleared"
+  ],
+  "en": "scenes reached: {n}/{total}",
+  "zh": "抵达场景：{n}/{total}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.skillsFound"
+  ],
+  "en": "Skills found: {list}",
+  "zh": "发现技能：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.noSkills"
+  ],
+  "en": "No skills found this run.",
+  "zh": "本轮没有发现任何技能。"
+ },
+ {
+  "path": [
+   "ui",
+   "end.howLost"
+  ],
+  "en": "How you lost to the {foe}",
+  "zh": "你是怎么输给 {foe} 的"
+ },
+ {
+  "path": [
+   "ui",
+   "end.energyWent"
+  ],
+  "en": "Where your energy went",
+  "zh": "精力都花在哪了"
+ },
+ {
+  "path": [
+   "ui",
+   "end.show"
+  ],
+  "en": "Show ▾",
+  "zh": "展开 ▾"
+ },
+ {
+  "path": [
+   "ui",
+   "end.hide"
+  ],
+  "en": "Hide ▴",
+  "zh": "收起 ▴"
+ },
+ {
+  "path": [
+   "ui",
+   "end.autoRestart"
+  ],
+  "en": "Auto-start the next run",
+  "zh": "自动开始下一轮"
+ },
+ {
+  "path": [
+   "ui",
+   "end.giveUp"
+  ],
+  "en": "You lie down and let the loop take you.",
+  "zh": "你索性躺下，任由轮回把你带走。"
+ },
+ {
+  "path": [
+   "ui",
+   "end.newMerges"
+  ],
+  "en": "New merge available: {list}",
+  "zh": "已有新合成可用：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.openMerges"
+  ],
+  "en": "Show in Workshop",
+  "zh": "在工坊中查看"
+ },
+ {
+  "path": [
+   "ui",
+   "end.energyWentClick"
+  ],
+  "en": "Where your energy went (click on an action to filter your inventory)",
+  "zh": "精力都花在哪了（点击某个行动可筛选背包）"
+ },
+ {
+  "path": [
+   "ui",
+   "report.reached"
+  ],
+  "en": "{quest}: {scene}",
+  "zh": "{quest}：{scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.nothing"
+  ],
+  "en": "Nothing.",
+  "zh": "什么都没有。"
+ },
+ {
+  "path": [
+   "ui",
+   "report.hits"
+  ],
+  "en": "{n} hits",
+  "zh": "命中 {n} 次"
+ },
+ {
+  "path": [
+   "ui",
+   "report.dodged"
+  ],
+  "en": "{n} dodged",
+  "zh": "被闪避 {n} 次"
+ },
+ {
+  "path": [
+   "ui",
+   "report.absorbed"
+  ],
+  "en": "{n} absorbed",
+  "zh": "被吸收 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.youDodged"
+  ],
+  "en": "dodged {n}",
+  "zh": "闪避 {n} 次"
+ },
+ {
+  "path": [
+   "ui",
+   "report.crits",
+   "one"
+  ],
+  "en": "{n} crit",
+  "zh": "{n} 次暴击"
+ },
+ {
+  "path": [
+   "ui",
+   "report.crits",
+   "other"
+  ],
+  "en": "{n} crits",
+  "zh": "{n} 次暴击"
+ },
+ {
+  "path": [
+   "ui",
+   "report.healed"
+  ],
+  "en": "healed {n}",
+  "zh": "治疗 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.shields"
+  ],
+  "en": "shields absorbed {n}",
+  "zh": "护盾吸收 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.stunned"
+  ],
+  "en": "stunned {n}×",
+  "zh": "眩晕 {n}×"
+ },
+ {
+  "path": [
+   "ui",
+   "report.wonAgainst"
+  ],
+  "en": "Won against the {foe}",
+  "zh": "战胜了 {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.lostTo"
+  ],
+  "en": "Lost to the {foe}",
+  "zh": "败给了 {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.foeLeft"
+  ],
+  "en": "they had {hp} health left",
+  "zh": "对方还剩 {hp} 生命"
+ },
+ {
+  "path": [
+   "ui",
+   "report.finishedBy"
+  ],
+  "en": "finished by {source}",
+  "zh": "终结者：{source}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.taken"
+  ],
+  "en": "Damage taken · {n}",
+  "zh": "承受伤害 · {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.dealt"
+  ],
+  "en": "Damage dealt · {n}",
+  "zh": "造成伤害 · {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.youLine"
+  ],
+  "en": "You: {what}",
+  "zh": "你：{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.energy"
+  ],
+  "en": "{n} energy",
+  "zh": "{n} 精力"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.empty"
+  ],
+  "en": "Finished runs will show up here.",
+  "zh": "已结束的轮次会显示在这里。"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.intro"
+  ],
+  "en": "Your last {n} runs. Click one for details.",
+  "zh": "最近 {n} 轮的记录。点击可查看详情。"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.run"
+  ],
+  "en": "Run",
+  "zh": "轮次"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.result"
+  ],
+  "en": "Result",
+  "zh": "结果"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.reached"
+  ],
+  "en": "Reached",
+  "zh": "抵达"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.time"
+  ],
+  "en": "Time",
+  "zh": "用时"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.skills"
+  ],
+  "en": "Skills",
+  "zh": "技能"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.when"
+  ],
+  "en": "When",
+  "zh": "时间"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.cleared"
+  ],
+  "en": "Cleared",
+  "zh": "已通关"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.equipped"
+  ],
+  "en": "Equipped",
+  "zh": "已装备"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.noSkills"
+  ],
+  "en": "No skills equipped.",
+  "zh": "未装备技能。"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.noDetails"
+  ],
+  "en": "No details for this run.",
+  "zh": "本轮没有详细记录。"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.skills"
+  ],
+  "en": "Skills: {list}",
+  "zh": "技能：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.found"
+  ],
+  "en": "Found: {list}",
+  "zh": "发现：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.scenes"
+  ],
+  "en": "Milestones",
+  "zh": "里程碑"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.best"
+  ],
+  "en": "best",
+  "zh": "最佳"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.howEnded"
+  ],
+  "en": "How it ended",
+  "zh": "结束方式"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.otherFights"
+  ],
+  "en": "Other fights",
+  "zh": "其他战斗"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.beat"
+  ],
+  "en": "Beat the {foe}",
+  "zh": "击败 {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.fought"
+  ],
+  "en": "Fought the {foe}",
+  "zh": "与 {foe} 交手"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.fightLine"
+  ],
+  "en": "{time} · took {taken} · dealt {dealt}",
+  "zh": "{time} · 承受 {taken} · 造成 {dealt}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.nothing"
+  ],
+  "en": "Nothing else to show.",
+  "zh": "没有更多可显示的内容。"
+ },
+ {
+  "path": [
+   "ui",
+   "when.now"
+  ],
+  "en": "just now",
+  "zh": "刚刚"
+ },
+ {
+  "path": [
+   "ui",
+   "when.min"
+  ],
+  "en": "{n} min ago",
+  "zh": "{n} 分钟前"
+ },
+ {
+  "path": [
+   "ui",
+   "when.hours"
+  ],
+  "en": "{n} h ago",
+  "zh": "{n} 小时前"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.enemies"
+  ],
+  "en": "Enemies",
+  "zh": "敌人"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.skills"
+  ],
+  "en": "Skills",
+  "zh": "技能"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.recipes"
+  ],
+  "en": "Recipes",
+  "zh": "配方"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.combat"
+  ],
+  "en": "Damage & statuses",
+  "zh": "伤害与状态"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.rules"
+  ],
+  "en": "Rules",
+  "zh": "规则"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.noEnemies"
+  ],
+  "en": "You haven't met any enemies yet.",
+  "zh": "你还没有遇到过任何敌人。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.moreToFind"
+  ],
+  "en": "{n} more to find",
+  "zh": "还有 {n} 个待发现"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.none"
+  ],
+  "en": "none",
+  "zh": "无"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.immune"
+  ],
+  "en": "immune",
+  "zh": "免疫"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.weak"
+  ],
+  "en": "weak +{v}",
+  "zh": "弱点 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.attacks"
+  ],
+  "en": "Attacks",
+  "zh": "攻击"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.record"
+  ],
+  "en": "Your record",
+  "zh": "你的纪录"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.winsLosses"
+  ],
+  "en": "Wins / losses",
+  "zh": "胜 / 负"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.fastest"
+  ],
+  "en": "Fastest win",
+  "zh": "最快获胜"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.killer"
+  ],
+  "en": "Most often finished by",
+  "zh": "最常终结你的"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.dealtToYou"
+  ],
+  "en": "Damage it has dealt to you",
+  "zh": "它对你造成的伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.allFights"
+  ],
+  "en": "(all fights)",
+  "zh": "（全部战斗）"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.failing"
+  ],
+  "en": "failing {action}",
+  "zh": "执行 {action} 失败"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.merging"
+  ],
+  "en": "merging {what}",
+  "zh": "合成 {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.twoSkills"
+  ],
+  "en": "some skills",
+  "zh": "若干技能"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.found"
+  ],
+  "en": "Found {n} of {total}. Hover a skill to see where it comes from.",
+  "zh": "已发现 {n} / {total}。将鼠标悬停在技能上可查看来源。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.comesFrom"
+  ],
+  "en": "Comes from",
+  "zh": "来源"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.notFound"
+  ],
+  "en": "Not found yet.",
+  "zh": "尚未发现。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.recipesNote"
+  ],
+  "en": "Any skill you've found can also be crafted from motes in the Workshop. A merge shows up in \"Craft or merge\" once you've found every skill it needs.",
+  "zh": "任何已发现的技能都能在工坊用微尘制作。集齐某个合成所需的全部技能后，它就会出现在「制作或合成」里。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.noRecipes"
+  ],
+  "en": "No merges exist yet.",
+  "zh": "目前还没有任何合成配方。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.damageTypes"
+  ],
+  "en": "Damage types",
+  "zh": "伤害类型"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.ignoresAll"
+  ],
+  "en": "ignores resistances, armor and ward (shields still block it)",
+  "zh": "无视抗性、护甲与结界（护盾仍可阻挡）"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.reducedThen"
+  ],
+  "en": "reduced by {type} resistance, then {flat}",
+  "zh": "先减免 {type} 抗性，再减免 {flat}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.reducedOnly"
+  ],
+  "en": "reduced by {type} resistance only",
+  "zh": "仅受 {type} 抗性减免"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.statuses"
+  ],
+  "en": "Status effects",
+  "zh": "状态效果"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.stacks"
+  ],
+  "en": "stacks",
+  "zh": "层数"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.statusNote"
+  ],
+  "en": "Status effects last seconds of fight time. Effects over time happen once per second; damage over time is reduced by resistance, not by armor or ward. A stun stops the attack bar from filling. Modifiers count once per stack.",
+  "zh": "状态效果按战斗时间以秒计。持续效果每秒触发一次；持续伤害受抗性减免，不受护甲或结界减免。眩晕会暂停攻击条的积攒。修正按每层计算一次。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.story"
+  ],
+  "en": "Story",
+  "zh": "剧情"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.storyEmpty"
+  ],
+  "en": "Nothing yet.",
+  "zh": "还没有内容。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.storyIntro"
+  ],
+  "en": "Conversations you have seen. Replay any of them.",
+  "zh": "你见过的对话，可任选一段重看。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.replay"
+  ],
+  "en": "Replay",
+  "zh": "重播"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.completion"
+  ],
+  "en": "Completion",
+  "zh": "完成度"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.plusMotes"
+  ],
+  "en": "+ {list}",
+  "zh": "+ {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.perSecond"
+  ],
+  "en": "{n}/s",
+  "zh": "{n}/s"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.manaRegen"
+  ],
+  "en": "{n} (+{regen}/s)",
+  "zh": "{n}（+{regen}/s）"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.tips"
+  ],
+  "en": "Tips",
+  "zh": "提示"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tipsIntro"
+  ],
+  "en": "Every tutorial tip you've come across, including ones you skipped or had turned off.",
+  "zh": "你遇到过的所有新手提示，包括跳过或关闭过的。"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tipsEmpty"
+  ],
+  "en": "No tips yet: they come up as you play.",
+  "zh": "还没有提示：玩着玩着就会出现。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.runs"
+  ],
+  "en": "Runs",
+  "zh": "轮次"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.runs.1"
+  ],
+  "en": "Each run starts from the first scene with full energy. Working on actions uses energy; at 0 the run ends.",
+  "zh": "每轮都从第一个场景开始，精力全满。执行行动会消耗精力；精力归零时本轮结束。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.runs.2"
+  ],
+  "en": "Skills are equipped between runs and locked during a run. Items you pick up are lost when the run ends.",
+  "zh": "技能在轮次之间装备，一轮开始后即锁定。途中捡到的物品会在本轮结束时消失。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.actions"
+  ],
+  "en": "Actions and stats",
+  "zh": "行动与属性"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.actions.1"
+  ],
+  "en": "Speed = (1 + {speed} × the action's weighted stats) × every speed bonus. Success = base chance × (1 + {success} per weighted stat point) × every success bonus, up to 100%.",
+  "zh": "速度 = (1 + {speed} × 该行动的加权属性) × 所有速度加成。成功率 = 基础概率 × (1 + 每点加权属性 {success}) × 所有成功率加成，上限 100%。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.actions.2"
+  ],
+  "en": "Failing an action resets its progress.",
+  "zh": "行动失败会重置其进度。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.drops"
+  ],
+  "en": "Drops",
+  "zh": "掉落"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.drops.1"
+  ],
+  "en": "Each time a skill drops, its future drop chance is divided: the second drop is at 1/2 the chance, the third at 1/3, and so on.",
+  "zh": "技能每掉落一次，之后的掉落概率就会除以递增数：第二次为 1/2，第三次为 1/3，以此类推。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.drops.2"
+  ],
+  "en": "Common skills always drop the first time on success.",
+  "zh": "普通技能在成功时必定首次掉落。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights"
+  ],
+  "en": "Fights",
+  "zh": "战斗"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.1"
+  ],
+  "en": "Losing a fight ends the run (failure drops still roll). Once a fight has started you can't rest in that scene.",
+  "zh": "战斗失败会结束本轮（失败掉落仍会判定）。一旦开打，就无法在该场景休息。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.2"
+  ],
+  "en": "Each full attack bar is a turn. On your turn, the first ability allowed by your tactics is used instead of a basic attack. Cooldowns count your turns.",
+  "zh": "攻击条每满一次算一回合。轮到你时，会按战术使用第一个可用的技能，而非普通攻击。冷却按你的回合数计算。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.3"
+  ],
+  "en": "An enemy's tactics, resistances and damage type are revealed after you fight it {n} times, win or lose.",
+  "zh": "无论胜负，与某敌人交手 {n} 次后即可看到其战术、抗性与伤害类型。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.4"
+  ],
+  "en": "Every hit: crit → damage bonuses and status effects → dodge → resistance minus penetration → armor (physical) or ward (elemental) minus penetration → on-hit passives → shield → health.",
+  "zh": "每次命中依次结算：暴击 → 伤害加成与状态效果 → 闪避 → 抗性减穿透 → 护甲（物理）或结界（元素）减穿透 → 命中触发的被动 → 护盾 → 生命。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.5"
+  ],
+  "en": "Resistances stack multiplicatively (two 50% sources make 75%). At 100% you, or an enemy, are immune and a hit deals 0. Negative resistance is a weakness.",
+  "zh": "抗性以乘法叠加（两个 50% 叠加为 75%）。达到 100% 时，你或敌人免疫该类型，命中造成 0 伤害。负抗性即为弱点。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.predictions"
+  ],
+  "en": "Predictions",
+  "zh": "战斗预测"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.predictions.1"
+  ],
+  "en": "Fight predictions simulate the fight {n} times with your current health, mana, energy and tactics. Abilities you click by hand aren't predicted.",
+  "zh": "战斗预测会用你当前的生命、魔力、精力与战术模拟 {n} 次战斗。手动点击的技能不计入预测。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.resting"
+  ],
+  "en": "Resting",
+  "zh": "休息"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.resting.1"
+  ],
+  "en": "Rest doubles your regeneration (more at special spots) and stops by itself once health and mana are full.",
+  "zh": "休息会让再生速度翻倍（特殊地点更多），生命与魔力回满后自动停止。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.objectives"
+  ],
+  "en": "Side objectives",
+  "zh": "支线目标"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.objectives.1"
+  ],
+  "en": "Quests can have optional side objectives with extra rewards. Some add new actions to the quest; some are hidden until you complete them.",
+  "zh": "任务可以带有额外的可选支线目标。有些会为任务新增行动，有些则在完成前处于隐藏状态。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.objectives.2"
+  ],
+  "en": "Each objective pays out once. Some only count if you also clear the quest in the same run.",
+  "zh": "每个目标只发一次奖励。有些目标要求你在同一轮内通关任务才算数。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.challenges"
+  ],
+  "en": "Challenges",
+  "zh": "挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.challenges.1"
+  ],
+  "en": "On the quest board, pick challenge levels for a quest you have cleared. They make the run harder.",
+  "zh": "在任务板上，可为你已通关的任务选择挑战等级，让本轮更难。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.challenges.2"
+  ],
+  "en": "Clearing a quest with a challenge level pays its Favor the first time, including any lower levels you skipped. Nothing pays twice.",
+  "zh": "首次以某挑战等级通关任务时发放对应恩惠，跳过的更低等级也会一并结算。任何奖励都不会重复发放。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.memories"
+  ],
+  "en": "Memories and kept progress",
+  "zh": "记忆与保留的进度"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.memories.1"
+  ],
+  "en": "Some actions teach you something you remember in every later loop. Knowing it can reveal new actions: shortcuts, secrets, other routes.",
+  "zh": "有些行动会让你记住某件事，此后每次轮回都记得。知道它就能解锁新行动：捷径、秘密或其他路线。"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.memories.2"
+  ],
+  "en": "Actions marked ⟳ keep their progress between loops. Finish them over several loops; once done, they stay done.",
+  "zh": "标有 ⟳ 的行动会在轮回之间保留进度。可以分几轮完成；一旦完成，便永久保持。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.rested"
+  ],
+  "en": "You feel rested.",
+  "zh": "感觉休息好了。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.succeed"
+  ],
+  "en": "You succeed: {action}.",
+  "zh": "成功：{action}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.fail"
+  ],
+  "en": "You fail: {action}. You try again.",
+  "zh": "失败：{action}。再试一次。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.sceneRecord"
+  ],
+  "en": "New record for {scene}: {time} ({diff}).",
+  "zh": "{scene} 新纪录：{time}（{diff}）。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.actComplete"
+  ],
+  "en": "{done} complete. {next}: {name}.",
+  "zh": "{done} 完成。{next}：{name}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.newScene"
+  ],
+  "en": "New scene: {scene}.",
+  "zh": "新场景：{scene}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.newSkill"
+  ],
+  "en": "You have acquired a new skill: [{skill}] ({rarity}).",
+  "zh": "获得了新技能：[{skill}]（{rarity}）。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.gotSkill"
+  ],
+  "en": "You have acquired the skill: [{skill}] ({rarity}).",
+  "zh": "获得了技能：[{skill}]（{rarity}）。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.runOver"
+  ],
+  "en": "Run {n} is over.",
+  "zh": "第 {n} 轮结束。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.runBegins"
+  ],
+  "en": "Run {n} begins.",
+  "zh": "第 {n} 轮开始。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.defeatFoe"
+  ],
+  "en": "You defeat the {foe}.",
+  "zh": "你击败了 {foe}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.tacticsLearned"
+  ],
+  "en": "You've learned how the {foe} fights. Hover the fight to see its tactics.",
+  "zh": "你已经摸清了 {foe} 的打法。将鼠标悬停在战斗上可查看其战术。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeWins"
+  ],
+  "en": "The {foe} beats you.",
+  "zh": "你被 {foe} 打败了。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeUses"
+  ],
+  "en": "{foe} uses {ability}: {what}.",
+  "zh": "{foe} 使用 {ability}：{what}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.youDodgeFoe"
+  ],
+  "en": "You dodge the {foe}'s attack.",
+  "zh": "你闪开了 {foe} 的攻击。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.passive"
+  ],
+  "en": "{name}! {what}.",
+  "zh": "{name}！{what}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.item"
+  ],
+  "en": "Item obtained: [{item}].",
+  "zh": "获得物品：[{item}]。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemUsed"
+  ],
+  "en": "{item} used: +{n} health.",
+  "zh": "使用了 {item}：+{n} 生命。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.dotFoe"
+  ],
+  "en": "{foe} takes {hit} from {status}.",
+  "zh": "{foe} 因 {status} 受到 {hit} 伤害。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.dotYou"
+  ],
+  "en": "You take {hit} from {status}.",
+  "zh": "你因 {status} 受到 {hit} 伤害。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.abilityUsed"
+  ],
+  "en": "You use {ability}: {what}.",
+  "zh": "你使用 {ability}：{what}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeDodges"
+  ],
+  "en": "The {foe} dodges your attack.",
+  "zh": "{foe} 闪开了你的攻击。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.questClear"
+  ],
+  "en": "Quest complete: {quest}.",
+  "zh": "任务完成：{quest}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.questFirstClear"
+  ],
+  "en": "Quest complete: {quest}. {reward} (first clear).",
+  "zh": "任务完成：{quest}。{reward}（首次通关）。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.merge"
+  ],
+  "en": "You merge {list}.",
+  "zh": "你合成了 {list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.recycle"
+  ],
+  "en": "You recycle {skill} into {into}.",
+  "zh": "你将 {skill} 回收为 {into}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.recycleDupes",
+   "one"
+  ],
+  "en": "You recycle {n} duplicate into {into}.",
+  "zh": "你将 {n} 份重复技能回收为 {into}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.recycleDupes",
+   "other"
+  ],
+  "en": "You recycle {n} duplicates into {into}.",
+  "zh": "你将 {n} 份重复技能回收为 {into}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.craft"
+  ],
+  "en": "You craft {skill} from {from}.",
+  "zh": "你用 {from} 制作了 {skill}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.autoPaused"
+  ],
+  "en": "Automation paused.",
+  "zh": "自动化已暂停。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.autoOn"
+  ],
+  "en": "Automation on.",
+  "zh": "自动化已开启。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.filteredEmpty"
+  ],
+  "en": "Nothing to show with these filters.",
+  "zh": "当前筛选下没有内容可显示。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.sysPrefix"
+  ],
+  "en": "[System]",
+  "zh": "[系统]"
+ },
+ {
+  "path": [
+   "ui",
+   "log.objectiveDone"
+  ],
+  "en": "Side objective complete: {name}.",
+  "zh": "支线目标完成：{name}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.featureUnlocked"
+  ],
+  "en": "New system unlocked: {name}.",
+  "zh": "解锁新系统：{name}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.restored"
+  ],
+  "en": "You catch your second wind: {what}.",
+  "zh": "你缓过一口气：{what}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.challengeClear"
+  ],
+  "en": "Challenge cleared: {name}.",
+  "zh": "挑战完成：{name}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.setClear"
+  ],
+  "en": "Challenge preset cleared: {name}.",
+  "zh": "挑战预设完成：{name}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.learned"
+  ],
+  "en": "Memory gained: {name}. You will remember this in every loop.",
+  "zh": "获得记忆：{name}。此后每次轮回你都会记得。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemWorse"
+  ],
+  "en": "{item}: you already have something better ({other}), so you leave it.",
+  "zh": "{item}：你已有更好的 {other}，便没有换上。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemReplaces"
+  ],
+  "en": "{item} replaces {other}.",
+  "zh": "{item} 替换了 {other}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemSidegrade"
+  ],
+  "en": "{item} is an alternative to {other}. Click either in your Inventory to choose which one you use.",
+  "zh": "{item} 是 {other} 的备选。在背包中点击任意一件即可选择使用哪一件。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.autoPausedStart"
+  ],
+  "en": "New quest: automation is paused for this run. Check your plan, then press Space (or Auto) to resume.",
+  "zh": "新任务：本轮自动化已暂停。检查你的方案，然后按空格键（或点「自动化」）继续。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.loadFailed"
+  ],
+  "en": "Your save couldn't be loaded, so a new game was started. The old save was kept: Menu → Settings → Save backups.",
+  "zh": "存档无法读取，已开启新游戏。旧存档仍保留着：菜单 → 设置 → 存档备份。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.runReset"
+  ],
+  "en": "The run in progress couldn't be restored, so you're back between runs. The rest of your progress is fine.",
+  "zh": "进行中的轮次无法恢复，你已回到轮回间隙。其余进度一切正常。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.trainLoop"
+  ],
+  "en": "{what} until the end of this loop ({action}).",
+  "zh": "{what}，直至本轮轮回结束（{action}）。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.trainStep"
+  ],
+  "en": "Trained: {action}. {what} {where}.",
+  "zh": "训练：{action}。{what} {where}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.backTo"
+  ],
+  "en": "Back in {scene}.",
+  "zh": "回到 {scene}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.drainYou"
+  ],
+  "en": "{status} drains {n} of your {res}.",
+  "zh": "{status} 消耗了你 {n} 点 {res}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.passiveEnds"
+  ],
+  "en": "{name} wears off.",
+  "zh": "{name} 效果消退。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foePassive"
+  ],
+  "en": "{foe}: {name}! {what}",
+  "zh": "{foe}：{name}！{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foePassiveEnds"
+  ],
+  "en": "{foe}: {name} wears off.",
+  "zh": "{foe}：{name} 效果消退。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.drainFoe"
+  ],
+  "en": "{status} drains {n} {res} from {foe}.",
+  "zh": "{status} 从 {foe} 身上消耗了 {n} 点 {res}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.obsolete"
+  ],
+  "en": "You won't need this any more: {list}.",
+  "zh": "以后用不上了：{list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.youHit"
+  ],
+  "en": "You hit the {foe}: {hit}.",
+  "zh": "你击中 {foe}：{hit}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeHits"
+  ],
+  "en": "The {foe} hits you: {hit}.",
+  "zh": "{foe} 击中你：{hit}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.paused"
+  ],
+  "en": "Paused. Press Space to carry on.",
+  "zh": "已暂停。按空格键继续。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.resumed"
+  ],
+  "en": "Resumed.",
+  "zh": "已继续。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.youAbility"
+  ],
+  "en": "You {ability} the {foe}: {what}.",
+  "zh": "你对 {foe} 施放 {ability}：{what}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.objectiveFailed"
+  ],
+  "en": "Side objective failed: {name}. {why}",
+  "zh": "支线目标失败：{name}。{why}"
+ },
+ {
+  "path": [
+   "ui",
+   "log.held"
+  ],
+  "en": "{action}: 99% done. Click it to finish.",
+  "zh": "{action}：已完成 99%。点一下即可收尾。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.newMerge"
+  ],
+  "en": "New merge available: {list}. Find it in Workshop → Craft or merge.",
+  "zh": "已有新合成可用：{list}。前往工坊 → 制作或合成查看。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.needsMore"
+  ],
+  "en": "{action}: out of materials, needs {list}.",
+  "zh": "{action}：材料不足，还需要 {list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.gathering"
+  ],
+  "en": "{action}: out of {item}, doing {gather} first.",
+  "zh": "{action}：{item} 用完了，先去 {gather}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.cantStart"
+  ],
+  "en": "Can't start {action}: missing {list}.",
+  "zh": "无法开始 {action}：缺少 {list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.ate"
+  ],
+  "en": "Ate {item}: +{n} energy.",
+  "zh": "吃下 {item}：+{n} 精力。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foodBreak"
+  ],
+  "en": "Out of {item}: {gather} first.",
+  "zh": "{item} 用完了：先 {gather}。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.topUp"
+  ],
+  "en": "Topping up on food before {action}.",
+  "zh": "在 {action} 之前先补点食物。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.gameError"
+  ],
+  "en": "Something went wrong ({msg}). The game keeps going, but please report this.",
+  "zh": "出了点问题（{msg}）。游戏会继续运行，但请反馈一下这个错误。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.penalty"
+  ],
+  "en": "Daily quest failed. Moving you to the penalty zone. (Trip {n})",
+  "zh": "每日任务失败，正在将你送往惩罚区。（第 {n} 次）"
+ },
+ {
+  "path": [
+   "ui",
+   "log.penaltyBack"
+  ],
+  "en": "Penalty complete. Returning you to where you were.",
+  "zh": "惩罚结束，已将你送回原处。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.deadlineStopped"
+  ],
+  "en": "Midnight. The daily quest can no longer be completed today.",
+  "zh": "午夜了，今天的每日任务已无法完成。"
+ },
+ {
+  "path": [
+   "ui",
+   "log.savedFromDeath"
+  ],
+  "en": "{item} kicks in just before you drop: back to full health.",
+  "zh": "{item} 在你倒下前一刻生效：生命回满。"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.system"
+  ],
+  "en": "System",
+  "zh": "系统"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.combat"
+  ],
+  "en": "Combat",
+  "zh": "战斗"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.drops"
+  ],
+  "en": "Drops",
+  "zh": "掉落"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.lore"
+  ],
+  "en": "Lore",
+  "zh": "设定"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.warning"
+  ],
+  "en": "Warnings",
+  "zh": "警告"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.all"
+  ],
+  "en": "All",
+  "zh": "全部"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.actComplete"
+  ],
+  "en": "{act} complete",
+  "zh": "{act} 完成"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.newSkill"
+  ],
+  "en": "New skill",
+  "zh": "新技能"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.gotSkill"
+  ],
+  "en": "Skill acquired",
+  "zh": "已获得技能"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.item"
+  ],
+  "en": "Item obtained",
+  "zh": "获得物品"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.blessing"
+  ],
+  "en": "Blessing",
+  "zh": "祝福"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.blessingLevel"
+  ],
+  "en": "{name} → level {n}",
+  "zh": "{name} → 等级 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.objective"
+  ],
+  "en": "Side objective complete",
+  "zh": "支线目标完成"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.memory"
+  ],
+  "en": "New memory",
+  "zh": "新记忆"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.loadFailed"
+  ],
+  "en": "Save problem",
+  "zh": "存档异常"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.loadFailedText"
+  ],
+  "en": "Your save could not be loaded. A backup was kept in Menu → Settings.",
+  "zh": "存档无法读取。备份保留在菜单 → 设置中。"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.trained"
+  ],
+  "en": "Training milestone",
+  "zh": "训练里程碑"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.close"
+  ],
+  "en": "Close",
+  "zh": "关闭"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.updated"
+  ],
+  "en": "Updated to version {v}",
+  "zh": "已更新至版本 {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.updatedText"
+  ],
+  "en": "See what's new in Menu → Changelog.",
+  "zh": "前往菜单 → 更新日志查看新内容。"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.newMerge"
+  ],
+  "en": "New merge available",
+  "zh": "已有新合成可用"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.penalty"
+  ],
+  "en": "Penalty zone",
+  "zh": "惩罚区"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.penaltyBody"
+  ],
+  "en": "You missed the deadline: trip {n}.",
+  "zh": "你错过了期限：第 {n} 次惩罚。"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.savedFromDeath"
+  ],
+  "en": "Saved from death",
+  "zh": "免于一死"
+ },
+ {
+  "path": [
+   "ui",
+   "part.heals"
+  ],
+  "en": "heals {n}",
+  "zh": "治疗 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.shield"
+  ],
+  "en": "{n} shield",
+  "zh": "{n} 护盾"
+ },
+ {
+  "path": [
+   "ui",
+   "part.youDodge"
+  ],
+  "en": "you dodge",
+  "zh": "你闪避"
+ },
+ {
+  "path": [
+   "ui",
+   "part.scaling"
+  ],
+  "en": " + {k}×{stat}",
+  "zh": " + {k}×{stat}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.plusHealth"
+  ],
+  "en": "+{n} health",
+  "zh": "+{n} 生命"
+ },
+ {
+  "path": [
+   "ui",
+   "part.healingOverTime"
+  ],
+  "en": "healing {v}/s for {s}s",
+  "zh": "每秒回复 {v}，持续 {s} 秒"
+ },
+ {
+  "path": [
+   "ui",
+   "part.blocked"
+  ],
+  "en": "blocked {n}",
+  "zh": "格挡 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.hitBack"
+  ],
+  "en": "{hit} back",
+  "zh": "反击 {hit}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.statusOnTarget"
+  ],
+  "en": "{status} on target",
+  "zh": "目标陷入 {status}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.statusImmune"
+  ],
+  "en": "{status} (immune)",
+  "zh": "{status}（免疫）"
+ },
+ {
+  "path": [
+   "ui",
+   "part.plusMana"
+  ],
+  "en": "+{n} mana",
+  "zh": "+{n} 魔力"
+ },
+ {
+  "path": [
+   "ui",
+   "part.plusEnergy"
+  ],
+  "en": "+{n} energy",
+  "zh": "+{n} 精力"
+ },
+ {
+  "path": [
+   "ui",
+   "part.passiveHit"
+  ],
+  "en": "{hit}",
+  "zh": "{hit}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.statusOnYou"
+  ],
+  "en": "{status} on you",
+  "zh": "你陷入 {status}"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.dodged"
+  ],
+  "en": "dodged",
+  "zh": "闪避"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.immune"
+  ],
+  "en": "no effect (immune to {type})",
+  "zh": "无效（免疫 {type}）"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.damage"
+  ],
+  "en": "{n} damage",
+  "zh": "{n} 伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.typedDamage"
+  ],
+  "en": "{n} {type} damage",
+  "zh": "{n} {type} 伤害"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.crit"
+  ],
+  "en": " (crit!)",
+  "zh": " (暴击！)"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.absorbed"
+  ],
+  "en": " ({n} absorbed)",
+  "zh": " (吸收 {n})"
+ },
+ {
+  "path": [
+   "ui",
+   "unit.you"
+  ],
+  "en": "You",
+  "zh": "你"
+ },
+ {
+  "path": [
+   "ui",
+   "unit.perSec"
+  ],
+  "en": "{v}/s",
+  "zh": "{v}/s"
+ },
+ {
+  "path": [
+   "ui",
+   "list.sep"
+  ],
+  "en": ", ",
+  "zh": "，"
+ },
+ {
+  "path": [
+   "ui",
+   "list.times"
+  ],
+  "en": "{n}× {name}",
+  "zh": "{n}× {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "list.and"
+  ],
+  "en": " and ",
+  "zh": " 和 "
+ },
+ {
+  "path": [
+   "ui",
+   "list.or"
+  ],
+  "en": " or ",
+  "zh": " 或 "
+ }
+]

@@ -1,0 +1,2897 @@
+[
+ {
+  "path": [
+   "ui",
+   "app.title"
+  ],
+  "en": "Isekaicremental"
+ },
+ {
+  "path": [
+   "ui",
+   "app.name"
+  ],
+  "en": "Isekaicremental"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.saved"
+  ],
+  "en": "Saved."
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.run"
+  ],
+  "en": "Run {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.betweenRuns"
+  ],
+  "en": "Between runs"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.timer.tip"
+  ],
+  "en": "Run time (only counts while you work on actions)"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.health"
+  ],
+  "en": "Health"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.mana"
+  ],
+  "en": "Mana"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.energy"
+  ],
+  "en": "Energy"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.save"
+  ],
+  "en": "Save"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.speed.tip"
+  ],
+  "en": "Testing: speeds up the whole game (×1 / ×10)"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.versionTip"
+  ],
+  "en": "Version {v}: click to see what changed"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.notSaved"
+  ],
+  "en": "Not saved!"
+ },
+ {
+  "path": [
+   "ui",
+   "hdr.discord"
+  ],
+  "en": "Join Discord"
+ },
+ {
+  "path": [
+   "ui",
+   "win.status"
+  ],
+  "en": "[Status]"
+ },
+ {
+  "path": [
+   "ui",
+   "win.inventory"
+  ],
+  "en": "[Inventory]"
+ },
+ {
+  "path": [
+   "ui",
+   "win.skills"
+  ],
+  "en": "[Skills]"
+ },
+ {
+  "path": [
+   "ui",
+   "win.log"
+  ],
+  "en": "[System Log]"
+ },
+ {
+  "path": [
+   "ui",
+   "win.records"
+  ],
+  "en": "[Records]"
+ },
+ {
+  "path": [
+   "ui",
+   "side.stats"
+  ],
+  "en": "Stats"
+ },
+ {
+  "path": [
+   "ui",
+   "side.combat"
+  ],
+  "en": "Combat"
+ },
+ {
+  "path": [
+   "ui",
+   "tab.equip"
+  ],
+  "en": "Equip"
+ },
+ {
+  "path": [
+   "ui",
+   "tab.workshop"
+  ],
+  "en": "Workshop"
+ },
+ {
+  "path": [
+   "ui",
+   "tab.quests"
+  ],
+  "en": "Quests"
+ },
+ {
+  "path": [
+   "ui",
+   "tab.shop"
+  ],
+  "en": "Blessings"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.equipped"
+  ],
+  "en": "Equipped"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.nextRun"
+  ],
+  "en": "Next run"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.loadouts"
+  ],
+  "en": "Loadouts"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.inventory"
+  ],
+  "en": "Inventory"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.inventory.hint"
+  ],
+  "en": "click to equip / unequip"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.tactics"
+  ],
+  "en": "Default tactics"
+ },
+ {
+  "path": [
+   "ui",
+   "eq.tactics.hint"
+  ],
+  "en": "how abilities are used in fights (unless a fight has its own)"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.importBad"
+  ],
+  "en": "That doesn't look like a valid save."
+ },
+ {
+  "path": [
+   "ui",
+   "menu.importConfirm"
+  ],
+  "en": "Replace your current progress with this save?"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.resetConfirm"
+  ],
+  "en": "Erase ALL progress? This cannot be undone."
+ },
+ {
+  "path": [
+   "ui",
+   "menu.copyFallback"
+  ],
+  "en": "Select the text above and copy it (Ctrl+C)."
+ },
+ {
+  "path": [
+   "ui",
+   "menu.copied"
+  ],
+  "en": "Copied to clipboard."
+ },
+ {
+  "path": [
+   "ui",
+   "menu.open"
+  ],
+  "en": "Menu"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.title"
+  ],
+  "en": "[Menu]"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.close"
+  ],
+  "en": "Close"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.settings"
+  ],
+  "en": "Settings"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.codex"
+  ],
+  "en": "Codex"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.history"
+  ],
+  "en": "Run history"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.plans"
+  ],
+  "en": "Automation"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.changelog"
+  ],
+  "en": "Changelog"
+ },
+ {
+  "path": [
+   "ui",
+   "menu.importFull"
+  ],
+  "en": "Couldn't import: your browser's storage is full. Free up space first (see the warning about saving)."
+ },
+ {
+  "path": [
+   "ui",
+   "menu.credits"
+  ],
+  "en": "Credits"
+ },
+ {
+  "path": [
+   "ui",
+   "set.save"
+  ],
+  "en": "Save"
+ },
+ {
+  "path": [
+   "ui",
+   "set.saveHelp"
+  ],
+  "en": "Your progress is saved in this browser. Export it to keep a backup or move it to another computer."
+ },
+ {
+  "path": [
+   "ui",
+   "set.export"
+  ],
+  "en": "Export (copy)"
+ },
+ {
+  "path": [
+   "ui",
+   "set.download"
+  ],
+  "en": "Download as file"
+ },
+ {
+  "path": [
+   "ui",
+   "set.exportPh"
+  ],
+  "en": "Your save string appears here."
+ },
+ {
+  "path": [
+   "ui",
+   "set.import"
+  ],
+  "en": "Import"
+ },
+ {
+  "path": [
+   "ui",
+   "set.importPh"
+  ],
+  "en": "Paste a save string here, or load a file."
+ },
+ {
+  "path": [
+   "ui",
+   "set.importBtn"
+  ],
+  "en": "Import"
+ },
+ {
+  "path": [
+   "ui",
+   "set.loadFile"
+  ],
+  "en": "Load file"
+ },
+ {
+  "path": [
+   "ui",
+   "set.display"
+  ],
+  "en": "Display"
+ },
+ {
+  "path": [
+   "ui",
+   "set.language"
+  ],
+  "en": "Language"
+ },
+ {
+  "path": [
+   "ui",
+   "set.toasts"
+  ],
+  "en": "Pop-up notifications"
+ },
+ {
+  "path": [
+   "ui",
+   "set.glow"
+  ],
+  "en": "Glow effects"
+ },
+ {
+  "path": [
+   "ui",
+   "set.danger"
+  ],
+  "en": "Danger zone"
+ },
+ {
+  "path": [
+   "ui",
+   "set.reset"
+  ],
+  "en": "Hard reset (erase everything)"
+ },
+ {
+  "path": [
+   "ui",
+   "set.confirm"
+  ],
+  "en": "Confirm before starting a quest"
+ },
+ {
+  "path": [
+   "ui",
+   "set.backups"
+  ],
+  "en": "Save backups"
+ },
+ {
+  "path": [
+   "ui",
+   "set.backupsHelp"
+  ],
+  "en": "Saves that couldn't be loaded are kept here instead of being lost."
+ },
+ {
+  "path": [
+   "ui",
+   "set.backupRestore"
+  ],
+  "en": "Restore"
+ },
+ {
+  "path": [
+   "ui",
+   "set.backupDownload"
+  ],
+  "en": "Download"
+ },
+ {
+  "path": [
+   "ui",
+   "set.backupDeleteConfirm"
+  ],
+  "en": "Delete this backup for good?"
+ },
+ {
+  "path": [
+   "ui",
+   "set.automation"
+  ],
+  "en": "Automation"
+ },
+ {
+  "path": [
+   "ui",
+   "set.autoRest"
+  ],
+  "en": "Rest before a fight when health is below"
+ },
+ {
+  "path": [
+   "ui",
+   "set.autoRestOff"
+  ],
+  "en": "never"
+ },
+ {
+  "path": [
+   "ui",
+   "set.autoRestFull"
+  ],
+  "en": "full"
+ },
+ {
+  "path": [
+   "ui",
+   "set.autoRestHelp"
+  ],
+  "en": "When the plan is about to start a fight and the scene has a rest spot you can use, rest first. Resting costs energy as usual."
+ },
+ {
+  "path": [
+   "ui",
+   "set.uiScale"
+  ],
+  "en": "UI scale"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tutorial"
+  ],
+  "en": "Tutorial"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tips"
+  ],
+  "en": "Tutorial tips"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tipsAll"
+  ],
+  "en": "all"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tipsAdvanced"
+  ],
+  "en": "advanced only"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tipsOff"
+  ],
+  "en": "off"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tipsReset"
+  ],
+  "en": "Show all tips again"
+ },
+ {
+  "path": [
+   "ui",
+   "set.tipsHelp"
+  ],
+  "en": "Tips point at a part of the screen the first time it matters. Advanced only skips the basics most loop games share."
+ },
+ {
+  "path": [
+   "ui",
+   "set.autoSkipCraft"
+  ],
+  "en": "Automation skips the crafting actions it can't fully complete"
+ },
+ {
+  "path": [
+   "ui",
+   "set.autoSkipCraftHelp"
+  ],
+  "en": "Crafting actions fetch their resources with the scene's gathering action if you can automate it. When there's nothing to fetch them with, automation pauses instead, unless this is on."
+ },
+ {
+  "path": [
+   "ui",
+   "key.esc"
+  ],
+  "en": "Esc"
+ },
+ {
+  "path": [
+   "ui",
+   "run.giveUp"
+  ],
+  "en": "Give up this run"
+ },
+ {
+  "path": [
+   "ui",
+   "auto.on"
+  ],
+  "en": "Auto: On"
+ },
+ {
+  "path": [
+   "ui",
+   "auto.off"
+  ],
+  "en": "Auto: Off"
+ },
+ {
+  "path": [
+   "ui",
+   "auto.key"
+  ],
+  "en": "Space"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.label"
+  ],
+  "en": "Auto plan"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.earlier"
+  ],
+  "en": "Earlier in the plan (or drag the card)"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.later"
+  ],
+  "en": "Later in the plan"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.skip"
+  ],
+  "en": "Skip"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.skip.tip"
+  ],
+  "en": "Automation ignores this action"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.do"
+  ],
+  "en": "Do"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.do.tip"
+  ],
+  "en": "Automation does this action"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.fewer"
+  ],
+  "en": "Fewer repeats"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.more"
+  ],
+  "en": "More repeats"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.infinite"
+  ],
+  "en": "Repeat until energy runs out"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.done"
+  ],
+  "en": "{n} done"
+ },
+ {
+  "path": [
+   "ui",
+   "plan.paused"
+  ],
+  "en": "Automation is paused. Click an action to work on it."
+ },
+ {
+  "path": [
+   "ui",
+   "plan.following"
+  ],
+  "en": "Following the plan, top to bottom."
+ },
+ {
+  "path": [
+   "ui",
+   "plan.yourPick"
+  ],
+  "en": "Working on your pick; the plan takes over after it."
+ },
+ {
+  "path": [
+   "ui",
+   "plan.empty"
+  ],
+  "en": "Nothing in this scene's plan yet. Set actions to Do (or a repeat count) below."
+ },
+ {
+  "path": [
+   "ui",
+   "plan.finished"
+  ],
+  "en": "Plan finished for this scene. Add an action to the plan or pick one."
+ },
+ {
+  "path": [
+   "ui",
+   "action.success"
+  ],
+  "en": "{v} success"
+ },
+ {
+  "path": [
+   "ui",
+   "action.done"
+  ],
+  "en": "done"
+ },
+ {
+  "path": [
+   "ui",
+   "action.endsScene"
+  ],
+  "en": "⇥ Ends scene"
+ },
+ {
+  "path": [
+   "ui",
+   "action.repeatable"
+  ],
+  "en": "repeatable"
+ },
+ {
+  "path": [
+   "ui",
+   "action.hpDrain"
+  ],
+  "en": "−{v} health/s"
+ },
+ {
+  "path": [
+   "ui",
+   "action.manaDrain"
+  ],
+  "en": "−{v} mana/s"
+ },
+ {
+  "path": [
+   "ui",
+   "action.objective"
+  ],
+  "en": "◇ Side objective"
+ },
+ {
+  "path": [
+   "ui",
+   "action.locked"
+  ],
+  "en": "locked"
+ },
+ {
+  "path": [
+   "ui",
+   "action.requires"
+  ],
+  "en": "Requires {list} first."
+ },
+ {
+  "path": [
+   "ui",
+   "action.reqCount"
+  ],
+  "en": "{name} ({have}/{n})"
+ },
+ {
+  "path": [
+   "ui",
+   "action.keeps"
+  ],
+  "en": "⟳ Keeps progress ({v})"
+ },
+ {
+  "path": [
+   "ui",
+   "action.memory"
+  ],
+  "en": "◈ Reveals a memory"
+ },
+ {
+  "path": [
+   "ui",
+   "action.doneForGood"
+  ],
+  "en": "done for good"
+ },
+ {
+  "path": [
+   "ui",
+   "action.keepsDone"
+  ],
+  "en": "⟳ Finished in an earlier loop"
+ },
+ {
+  "path": [
+   "ui",
+   "action.reqItem"
+  ],
+  "en": "{item}"
+ },
+ {
+  "path": [
+   "ui",
+   "action.explore"
+  ],
+  "en": "explore"
+ },
+ {
+  "path": [
+   "ui",
+   "action.restore.energy"
+  ],
+  "en": "+{v} energy"
+ },
+ {
+  "path": [
+   "ui",
+   "action.restore.health"
+  ],
+  "en": "+{v} health"
+ },
+ {
+  "path": [
+   "ui",
+   "action.restore.mana"
+  ],
+  "en": "+{v} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "action.reqMemory"
+  ],
+  "en": "the memory \"{name}\""
+ },
+ {
+  "path": [
+   "ui",
+   "action.new"
+  ],
+  "en": "NEW"
+ },
+ {
+  "path": [
+   "ui",
+   "action.needsMore"
+  ],
+  "en": "(needs {list})"
+ },
+ {
+  "path": [
+   "ui",
+   "action.moreItem"
+  ],
+  "en": "{n} more {item}"
+ },
+ {
+  "path": [
+   "ui",
+   "action.reqItemCount"
+  ],
+  "en": "{item} ({n})"
+ },
+ {
+  "path": [
+   "ui",
+   "action.requiresResources"
+  ],
+  "en": "Requires {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "action.optional"
+  ],
+  "en": "Optional"
+ },
+ {
+  "path": [
+   "ui",
+   "action.usesLeft"
+  ],
+  "en": "{n}/{max} uses left"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.won"
+  ],
+  "en": "won"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.label"
+  ],
+  "en": "combat"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.summary"
+  ],
+  "en": "{foe}: {hp} HP · hits for {dmg} every {every}"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.armor"
+  ],
+  "en": "{n} armor"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.yourAttack"
+  ],
+  "en": "Your attack"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.theirAttack"
+  ],
+  "en": "Their attack"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.codexLink"
+  ],
+  "en": "Open the {foe}'s Codex page"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.ward"
+  ],
+  "en": "{n} ward"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.abilities"
+  ],
+  "en": "Abilities"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.castTip"
+  ],
+  "en": "Click to use it on your next turn instead of attacking (ignores tactics). Click again to cancel."
+ },
+ {
+  "path": [
+   "ui",
+   "fight.castStart"
+  ],
+  "en": "Start the fight to use it by hand."
+ },
+ {
+  "path": [
+   "ui",
+   "fight.tactics"
+  ],
+  "en": "Tactics for this fight"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.tacticDefault"
+  ],
+  "en": "Default"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.tacticCustom"
+  ],
+  "en": "Custom"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.usingDefault"
+  ],
+  "en": "Using the default tactic (edit it on the end-of-run screen), or switch to Custom for this fight only."
+ },
+ {
+  "path": [
+   "ui",
+   "fight.passives"
+  ],
+  "en": "Passives"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.foeMana"
+  ],
+  "en": "Its mana"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.theirStatus"
+  ],
+  "en": "Their status"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.yourStatus"
+  ],
+  "en": "Your status"
+ },
+ {
+  "path": [
+   "ui",
+   "fight.yourMana"
+  ],
+  "en": "Your mana"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.name"
+  ],
+  "en": "Rest"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.desc"
+  ],
+  "en": "Catch your breath. Stops by itself when you are fully healed."
+ },
+ {
+  "path": [
+   "ui",
+   "rest.tags"
+  ],
+  "en": "Heals {hp}/s · mana {mp}/s · until full"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.resting"
+  ],
+  "en": "Resting"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.spot"
+  ],
+  "en": "This spot"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.heals"
+  ],
+  "en": "Heals"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.mana"
+  ],
+  "en": "Restores mana"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.tip"
+  ],
+  "en": "Goes on until health and mana are full, or until you stop it. Uses {n} energy/s."
+ },
+ {
+  "path": [
+   "ui",
+   "rest.toFull"
+  ],
+  "en": "{time} to full"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.leftToFull"
+  ],
+  "en": "{time} left to full"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.baseHeal"
+  ],
+  "en": "{v} of max per second"
+ },
+ {
+  "path": [
+   "ui",
+   "rest.untilFull"
+  ],
+  "en": "Until full"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.noMana"
+  ],
+  "en": "Out of mana"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.restFight"
+  ],
+  "en": "Can't rest during a fight"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.full"
+  ],
+  "en": "Health and mana full"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.travelFight"
+  ],
+  "en": "You can't leave in the middle of a fight."
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.itemFull"
+  ],
+  "en": "Can't carry more {item} ({n}/{n})"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.needsItem"
+  ],
+  "en": "Waiting for more {item}"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.foodFight"
+  ],
+  "en": "Can't gather food during a fight"
+ },
+ {
+  "path": [
+   "ui",
+   "blocked.usedUp"
+  ],
+  "en": "Used up for this loop ({n}/{n})"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.endsScene"
+  ],
+  "en": "Finishing this ends the scene."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.endsRun"
+  ],
+  "en": "Finishing this ends the scene (and the run)."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.endsScene.more"
+  ],
+  "en": "Do anything else you want here first."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.repeatable"
+  ],
+  "en": "Repeatable"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.time"
+  ],
+  "en": "Time"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.stats"
+  ],
+  "en": "Stats"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.speedTotal"
+  ],
+  "en": "Speed ×{x}"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.successChance"
+  ],
+  "en": "Success chance"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.perPoint"
+  ],
+  "en": "+{v} per point"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.failed"
+  ],
+  "en": "Failed {n}× this run"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.failEach"
+  ],
+  "en": "+{v} each"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.chance"
+  ],
+  "en": "Chance"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.chanceCapped"
+  ],
+  "en": "Chance (capped at 100%)"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.cost"
+  ],
+  "en": "~{time}, ~{n} energy"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.costHealth"
+  ],
+  "en": "−{n} health before regen"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.costMana"
+  ],
+  "en": "−{n} mana before regen"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.expectedCost"
+  ],
+  "en": "Expected cost"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.attempts"
+  ],
+  "en": "avg. {n} attempts"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.drain"
+  ],
+  "en": "uses {n} energy/s"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.fight"
+  ],
+  "en": "Fight"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.hitsYouFor"
+  ],
+  "en": "Hits you for"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.every"
+  ],
+  "en": "{what} every {every}"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.hitFor"
+  ],
+  "en": "Hit for"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.fightRules"
+  ],
+  "en": "Losing ends the run. Once the fight has started you can't rest in this scene."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.releaseShift"
+  ],
+  "en": "Release Shift for the short view"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.shiftFoot"
+  ],
+  "en": "Hold Shift for details · click the {foe}'s name for its Codex page"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.persistent"
+  ],
+  "en": "Progress is kept between loops ({v} done). Once finished, it stays done and its skills always drop."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.teaches"
+  ],
+  "en": "Teaches you something you will remember in every loop."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.knowsAlready"
+  ],
+  "en": "You already remember: {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.travel"
+  ],
+  "en": "Takes you to {scene}. Never fails; everything you did here stays done."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.goto"
+  ],
+  "en": "Finishing this takes you to {scene}."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.oneWay"
+  ],
+  "en": "One way: there is no path back from there."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.explore"
+  ],
+  "en": "First trip: {time} to explore. Once the route is known: {later}."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.exploreLoop"
+  ],
+  "en": "First trip each loop: {time} to explore. Then: {later}."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.clearsQuest"
+  ],
+  "en": "Finishing this clears the quest."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.rightClickOnce"
+  ],
+  "en": "Right-click to do it just once."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.rightClickHold"
+  ],
+  "en": "Right-click to do it up to 99% and stop: finish it later with a click."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.resourceUse"
+  ],
+  "en": "{item}: {used}/{n} (you have {have})"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.luck"
+  ],
+  "en": "Luck"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.luckUp"
+  ],
+  "en": "improving after recent failures"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.repeatableMax"
+  ],
+  "en": "Repeatable, {n}× per loop"
+ },
+ {
+  "path": [
+   "ui",
+   "tip.auraHere"
+  ],
+  "en": "{scene}'s aura makes this cost more (included above)."
+ },
+ {
+  "path": [
+   "ui",
+   "tip.aura"
+  ],
+  "en": "{name} joins you: {what}, until the loop ends."
+ },
+ {
+  "path": [
+   "ui",
+   "drops.title"
+  ],
+  "en": "Drops"
+ },
+ {
+  "path": [
+   "ui",
+   "drops.win"
+  ],
+  "en": "win"
+ },
+ {
+  "path": [
+   "ui",
+   "drops.success"
+  ],
+  "en": "success"
+ },
+ {
+  "path": [
+   "ui",
+   "drops.loss"
+  ],
+  "en": "loss"
+ },
+ {
+  "path": [
+   "ui",
+   "drops.fail"
+  ],
+  "en": "fail"
+ },
+ {
+  "path": [
+   "ui",
+   "drops.onSuccess"
+  ],
+  "en": "Drops on success"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.wouldLose"
+  ],
+  "en": "you would lose"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.short"
+  ],
+  "en": "{v} win · ~{time}"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.title"
+  ],
+  "en": "Prediction"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.exact"
+  ],
+  "en": "exact"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.simulated"
+  ],
+  "en": "{n} simulated fights"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.winChance"
+  ],
+  "en": "Win chance"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.timeToWin"
+  ],
+  "en": "Time to win"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.healthLeft"
+  ],
+  "en": "Health left"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.manaLeft"
+  ],
+  "en": "Mana left"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.lossHealth"
+  ],
+  "en": "{n} by losing all health"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.lossEnergy"
+  ],
+  "en": "{n} by running out of energy"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.lossTimeout"
+  ],
+  "en": "{n} took too long"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.lost"
+  ],
+  "en": "Lost {n} of {runs}: {why}."
+ },
+ {
+  "path": [
+   "ui",
+   "pred.note"
+  ],
+  "en": "Uses your current health, mana, energy and tactics. Abilities you click by hand aren't predicted."
+ },
+ {
+  "path": [
+   "ui",
+   "pred.win"
+  ],
+  "en": "Win {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.compact"
+  ],
+  "en": "~{time} · {hp} health left · {mp} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "pred.energyWarn"
+  ],
+  "en": "Runs out of energy in {n} of {runs} fights."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.title"
+  ],
+  "en": "{foe}'s tactics"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.hidden"
+  ],
+  "en": "??? Fight it {n} times (win or lose) to learn how it fights and what it resists ({have}/{n})."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.attacks"
+  ],
+  "en": "Attacks deal {type} damage."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.defence"
+  ],
+  "en": "{list}."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.basicOnly"
+  ],
+  "en": "Only basic attacks."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.whenSelf"
+  ],
+  "en": "below {v} health"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.whenYou"
+  ],
+  "en": "when you're below {v} health"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.once"
+  ],
+  "en": "once"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.onceAfter"
+  ],
+  "en": "once, after {n} turns"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.every"
+  ],
+  "en": "every {n} turns"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.firstAfter"
+  ],
+  "en": ", first after {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.noAbilities"
+  ],
+  "en": "No abilities equipped. Skills with an ability say \"Ability: …\" in their description."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.mana"
+  ],
+  "en": "Mana: {n} (+{regen}/s)."
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.passives"
+  ],
+  "en": "Passives"
+ },
+ {
+  "path": [
+   "ui",
+   "tactics.whenSelfMana"
+  ],
+  "en": "below {v} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "res.immuneTag"
+  ],
+  "en": "{type} (immune)"
+ },
+ {
+  "path": [
+   "ui",
+   "res.weakTags"
+  ],
+  "en": "weak: {types}"
+ },
+ {
+  "path": [
+   "ui",
+   "res.resistTags"
+  ],
+  "en": "resists: {types}"
+ },
+ {
+  "path": [
+   "ui",
+   "res.resist"
+  ],
+  "en": "{v} {type} resistance"
+ },
+ {
+  "path": [
+   "ui",
+   "res.weak"
+  ],
+  "en": "weak to {type} (+{v})"
+ },
+ {
+  "path": [
+   "ui",
+   "res.dodge"
+  ],
+  "en": "{v} dodge"
+ },
+ {
+  "path": [
+   "ui",
+   "res.health"
+  ],
+  "en": "health"
+ },
+ {
+  "path": [
+   "ui",
+   "res.mana"
+  ],
+  "en": "mana"
+ },
+ {
+  "path": [
+   "ui",
+   "res.energy"
+  ],
+  "en": "energy"
+ },
+ {
+  "path": [
+   "ui",
+   "res.statusImmune"
+  ],
+  "en": "{status}: immune"
+ },
+ {
+  "path": [
+   "ui",
+   "res.statusResist"
+  ],
+  "en": "{status}: {v} shorter"
+ },
+ {
+  "path": [
+   "ui",
+   "res.statusLine"
+  ],
+  "en": "statuses: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "status.shield"
+  ],
+  "en": "Shield {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "status.kind.buff"
+  ],
+  "en": "buff"
+ },
+ {
+  "path": [
+   "ui",
+   "status.kind.debuff"
+  ],
+  "en": "debuff"
+ },
+ {
+  "path": [
+   "ui",
+   "status.timeLeft"
+  ],
+  "en": "{time} left"
+ },
+ {
+  "path": [
+   "ui",
+   "status.perSecond"
+  ],
+  "en": "{n} per second"
+ },
+ {
+  "path": [
+   "ui",
+   "status.pctMax"
+  ],
+  "en": "{v} of max"
+ },
+ {
+  "path": [
+   "ui",
+   "status.pctCurrent"
+  ],
+  "en": "{v} of current"
+ },
+ {
+  "path": [
+   "ui",
+   "status.damages"
+  ],
+  "en": "{amount} as {type} damage per second"
+ },
+ {
+  "path": [
+   "ui",
+   "status.drains"
+  ],
+  "en": "drains {amount} {res} per second"
+ },
+ {
+  "path": [
+   "ui",
+   "status.restores"
+  ],
+  "en": "restores {amount} {res} per second"
+ },
+ {
+  "path": [
+   "ui",
+   "status.stunLine"
+  ],
+  "en": "attack bar stops filling"
+ },
+ {
+  "path": [
+   "ui",
+   "status.mod.damageDealt"
+  ],
+  "en": "{v} damage dealt"
+ },
+ {
+  "path": [
+   "ui",
+   "status.mod.damageTaken"
+  ],
+  "en": "{v} damage taken"
+ },
+ {
+  "path": [
+   "ui",
+   "status.mod.chargeSpeed"
+  ],
+  "en": "{v} attack speed"
+ },
+ {
+  "path": [
+   "ui",
+   "status.mod.healing"
+  ],
+  "en": "{v} healing received"
+ },
+ {
+  "path": [
+   "ui",
+   "status.flat"
+  ],
+  "en": "{v} {stat}"
+ },
+ {
+  "path": [
+   "ui",
+   "status.resist"
+  ],
+  "en": "{v} {type} resistance"
+ },
+ {
+  "path": [
+   "ui",
+   "status.allTypes"
+  ],
+  "en": "all"
+ },
+ {
+  "path": [
+   "ui",
+   "status.stack.add"
+  ],
+  "en": "stacks; they all end together"
+ },
+ {
+  "path": [
+   "ui",
+   "status.stack.time"
+  ],
+  "en": "re-applying adds time"
+ },
+ {
+  "path": [
+   "ui",
+   "status.maxStacks"
+  ],
+  "en": "(max {n})"
+ },
+ {
+  "path": [
+   "ui",
+   "status.stack.decay"
+  ],
+  "en": "stacks; they fade one at a time"
+ },
+ {
+  "path": [
+   "ui",
+   "status.nextFades"
+  ],
+  "en": "next stack fades in {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "status.untilFightEnds"
+  ],
+  "en": "until the fight ends"
+ },
+ {
+  "path": [
+   "ui",
+   "status.trueDamage"
+  ],
+  "en": "(true damage: ignores resistances)"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.mana"
+  ],
+  "en": "{n} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.cooldown"
+  ],
+  "en": "{n}-turn cooldown"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.readyStart"
+  ],
+  "en": " (ready from the start)"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.firstAfter"
+  ],
+  "en": " (first use after {turns})"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.damage"
+  ],
+  "en": "{v} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.typedDamage"
+  ],
+  "en": "{v} {type} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.heal"
+  ],
+  "en": "heals {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.shield"
+  ],
+  "en": "{v} shield"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.label"
+  ],
+  "en": "Ability"
+ },
+ {
+  "path": [
+   "ui",
+   "ability.from"
+  ],
+  "en": "From {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "ability.fromItem"
+  ],
+  "en": "From {name} (item)."
+ },
+ {
+  "path": [
+   "ui",
+   "ability.pctAttack"
+  ],
+  "en": "{v} of your attack"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.plain"
+  ],
+  "en": "{status} ({time})"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.withPower"
+  ],
+  "en": "{status} ({time}, {power}/s)"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.onYou"
+  ],
+  "en": "{status} on you"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.chance"
+  ],
+  "en": "{v} chance: {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.powerOnly"
+  ],
+  "en": "{status} ({power}/s)"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.onItself"
+  ],
+  "en": "{status} on itself"
+ },
+ {
+  "path": [
+   "ui",
+   "apply.ofHit"
+  ],
+  "en": "{v} of the hit"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.lowHealth"
+  ],
+  "en": "when your health drops below {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.onHit"
+  ],
+  "en": "{v} chance when hit"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.once"
+  ],
+  "en": "once per fight"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.cooldown",
+   "one"
+  ],
+  "en": "{n}-turn cooldown"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.cooldown",
+   "other"
+  ],
+  "en": "{n}-turn cooldown"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.reduce"
+  ],
+  "en": "−{v} damage taken"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.counter"
+  ],
+  "en": "{v} damage back"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.heal"
+  ],
+  "en": "heals {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.regen"
+  ],
+  "en": "heals {v}/s for {s}s"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.label"
+  ],
+  "en": "Passive"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.tip"
+  ],
+  "en": "Triggers by itself; not part of tactics."
+ },
+ {
+  "path": [
+   "ui",
+   "passive.lowMana"
+  ],
+  "en": "when your mana drops below {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.lowEnergy"
+  ],
+  "en": "when your energy drops below {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.chance"
+  ],
+  "en": "{v} chance"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.onHit.always"
+  ],
+  "en": "when hit"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.onAttack"
+  ],
+  "en": "{v} chance when you hit"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.onAttack.always"
+  ],
+  "en": "when you hit"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.everySecond"
+  ],
+  "en": "{v} chance every second"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.everySecond.always"
+  ],
+  "en": "every second"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.extraDamage"
+  ],
+  "en": "{v} extra damage"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.mana"
+  ],
+  "en": "+{v} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.energy"
+  ],
+  "en": "+{v} energy"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.lasts.fight"
+  ],
+  "en": "until the fight ends"
+ },
+ {
+  "path": [
+   "ui",
+   "passive.lasts.while"
+  ],
+  "en": "while below the threshold"
+ },
+ {
+  "path": [
+   "ui",
+   "tactic.always"
+  ],
+  "en": "Always"
+ },
+ {
+  "path": [
+   "ui",
+   "tactic.hpBelow"
+  ],
+  "en": "When my health is below"
+ },
+ {
+  "path": [
+   "ui",
+   "tactic.enemyAbove"
+  ],
+  "en": "When the enemy's health is above"
+ },
+ {
+  "path": [
+   "ui",
+   "tactic.enemyBelow"
+  ],
+  "en": "When the enemy's health is below"
+ },
+ {
+  "path": [
+   "ui",
+   "tactic.manaAbove"
+  ],
+  "en": "When my mana is above"
+ },
+ {
+  "path": [
+   "ui",
+   "tactic.never"
+  ],
+  "en": "Never"
+ },
+ {
+  "path": [
+   "ui",
+   "turns",
+   "one"
+  ],
+  "en": "{n} turn"
+ },
+ {
+  "path": [
+   "ui",
+   "turns",
+   "other"
+  ],
+  "en": "{n} turns"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.str"
+  ],
+  "en": "STR"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.dex"
+  ],
+  "en": "DEX"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.con"
+  ],
+  "en": "CON"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.int"
+  ],
+  "en": "INT"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.wis"
+  ],
+  "en": "WIS"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.cha"
+  ],
+  "en": "CHA"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.short.luck"
+  ],
+  "en": "LUCK"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.maxEnergy"
+  ],
+  "en": "Max energy"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.maxEnergy.tip"
+  ],
+  "en": "Energy drains while you work on actions. The run ends at 0."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.health"
+  ],
+  "en": "Health"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.health.tip"
+  ],
+  "en": "+{v} health per CON. Health carries over between fights; losing a fight ends the run."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.damage"
+  ],
+  "en": "Damage"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.damage.tip"
+  ],
+  "en": "+{v} damage per STR. The enemy's armor is subtracted from each hit (a hit can be reduced to 0)."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.attackEvery"
+  ],
+  "en": "Attack every"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.attackEvery.tip"
+  ],
+  "en": "Speed = (1 + DEX bonus) × each skill bonus = {parts} = ×{mult}. {base}s ÷ {mult} = {result}s."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.regen"
+  ],
+  "en": "Regen"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.regen.title"
+  ],
+  "en": "Health regen"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.regen.tip"
+  ],
+  "en": "Works in and out of combat while time passes. Only comes from skills and items."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.restBonuses"
+  ],
+  "en": "Resting bonuses"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.mana"
+  ],
+  "en": "Mana"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.maxMana"
+  ],
+  "en": "Max mana"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.mana.tip"
+  ],
+  "en": "+{v} max mana per WIS. Used by spells and other actions that cost mana."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.manaRegen"
+  ],
+  "en": "Mana regen"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.manaRegen.tip"
+  ],
+  "en": "Works in and out of combat while time passes. +{v}/s per WIS."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.ward"
+  ],
+  "en": "Ward"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.ward.tip"
+  ],
+  "en": "Reduces every {types} hit you take by this much, after resistances."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.dodge"
+  ],
+  "en": "Dodge"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.dodge.title"
+  ],
+  "en": "Dodge chance"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.dodge.tip"
+  ],
+  "en": "Chance to avoid a hit completely (not damage over time). Sources stack multiplicatively, up to {v}."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.crit.title"
+  ],
+  "en": "Critical hit chance"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.crit.tip"
+  ],
+  "en": "Applies to attacks and damaging abilities. Sources add up."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.critMult.title"
+  ],
+  "en": "Critical hit damage"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.resist"
+  ],
+  "en": "Resistances"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.resist.tip"
+  ],
+  "en": "Less damage of that type (negative = weakness). Sources stack multiplicatively: two 50% resistances make 75%, not 100%. Reaching 100% makes you immune."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.bonusAll"
+  ],
+  "en": "All damage {x}"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.bonusType"
+  ],
+  "en": "{type} damage {x}"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.attackType"
+  ],
+  "en": "Attack type"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.basicAttack"
+  ],
+  "en": "Basic attack"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.offense"
+  ],
+  "en": "Damage bonuses and penetration"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.offense.none"
+  ],
+  "en": "No damage bonuses or penetration yet."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.offense.tip"
+  ],
+  "en": "Damage bonuses multiply; penetration lowers the target's resistance, armor or ward before they apply."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.armor"
+  ],
+  "en": "Armor"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.armor.tip"
+  ],
+  "en": "Reduces every physical hit you take by {v}, after resistances (can reduce a hit to 0)."
+ },
+ {
+  "path": [
+   "ui",
+   "stat.statusResist"
+  ],
+  "en": "Status resistance"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.regenBoth"
+  ],
+  "en": "Regen (health | mana)"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.armorWard"
+  ],
+  "en": "Armor | ward"
+ },
+ {
+  "path": [
+   "ui",
+   "stat.critBoth"
+  ],
+  "en": "Crit chance | damage"
+ },
+ {
+  "path": [
+   "ui",
+   "statUse.str"
+  ],
+  "en": "Combat: +{v} damage per point."
+ },
+ {
+  "path": [
+   "ui",
+   "statUse.con"
+  ],
+  "en": "Combat: +{v} health per point."
+ },
+ {
+  "path": [
+   "ui",
+   "statUse.dex"
+  ],
+  "en": "Combat: +{v} attack speed and +{d} dodge per point."
+ },
+ {
+  "path": [
+   "ui",
+   "statUse.wis"
+  ],
+  "en": "Mana: +{v} max mana and +{r}/s mana regen per point."
+ },
+ {
+  "path": [
+   "ui",
+   "statUse.luck"
+  ],
+  "en": "Combat: +{v} crit chance per point."
+ },
+ {
+  "path": [
+   "ui",
+   "statTip.actions"
+  ],
+  "en": "Actions that use {stat}: +{speed} speed and ×(1 + {success}) success chance per point, scaled by how much the action uses it."
+ },
+ {
+  "path": [
+   "ui",
+   "statTip.sceneSpeed"
+  ],
+  "en": "Speed bonus in this scene"
+ },
+ {
+  "path": [
+   "ui",
+   "statTip.multipliers"
+  ],
+  "en": "Multiplied by"
+ },
+ {
+  "path": [
+   "ui",
+   "src.basic"
+  ],
+  "en": "Basic attacks"
+ },
+ {
+  "path": [
+   "ui",
+   "src.counter"
+  ],
+  "en": "{name} (counter)"
+ },
+ {
+  "path": [
+   "ui",
+   "src.other"
+  ],
+  "en": "Other"
+ },
+ {
+  "path": [
+   "ui",
+   "src.base"
+  ],
+  "en": "Base"
+ },
+ {
+  "path": [
+   "ui",
+   "src.none"
+  ],
+  "en": "No bonuses yet."
+ },
+ {
+  "path": [
+   "ui",
+   "src.item"
+  ],
+  "en": "(item)"
+ },
+ {
+  "path": [
+   "ui",
+   "src.blessing"
+  ],
+  "en": "(blessing)"
+ },
+ {
+  "path": [
+   "ui",
+   "src.statTimes"
+  ],
+  "en": "{stat} {v} × {k}"
+ },
+ {
+  "path": [
+   "ui",
+   "src.baseValue"
+  ],
+  "en": "Base {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "src.reward"
+  ],
+  "en": "(reward)"
+ },
+ {
+  "path": [
+   "ui",
+   "src.training"
+  ],
+  "en": "(training)"
+ },
+ {
+  "path": [
+   "ui",
+   "src.groupSkills"
+  ],
+  "en": "Skills"
+ },
+ {
+  "path": [
+   "ui",
+   "src.groupItems"
+  ],
+  "en": "Items"
+ },
+ {
+  "path": [
+   "ui",
+   "src.groupBlessings"
+  ],
+  "en": "Blessings"
+ },
+ {
+  "path": [
+   "ui",
+   "src.groupRewards"
+  ],
+  "en": "Rewards"
+ },
+ {
+  "path": [
+   "ui",
+   "src.groupTraining"
+  ],
+  "en": "Training"
+ },
+ {
+  "path": [
+   "ui",
+   "src.shiftHint"
+  ],
+  "en": "Hold Shift to see every source."
+ },
+ {
+  "path": [
+   "ui",
+   "src.aura"
+  ],
+  "en": "(aura)"
+ }
+]

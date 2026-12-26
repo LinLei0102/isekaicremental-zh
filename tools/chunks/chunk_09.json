@@ -1,0 +1,4072 @@
+[
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "name"
+  ],
+  "en": "Claim the daily reward"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "desc"
+  ],
+  "en": "The window flashes gold: three rewards, all yours."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "0"
+  ],
+  "en": "daily_pushups"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "1"
+  ],
+  "en": "daily_situps"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "2"
+  ],
+  "en": "daily_squats"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "3"
+  ],
+  "en": "daily_run"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "successText"
+  ],
+  "en": "[Status recovery: stored] [+3 ability points] [Random box: opened]"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "name"
+  ],
+  "en": "Negotiate with the System"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "desc"
+  ],
+  "en": "Surely there's a way to do 50 push-ups instead."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "successText"
+  ],
+  "en": "[Request denied.] The window is noticeably colder than before."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "nurse_pudding",
+   "name"
+  ],
+  "en": "Sneak a nurse's pudding"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "nurse_pudding",
+   "desc"
+  ],
+  "en": "Every tray on the cart has one. Nobody will miss two."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "nurse_pudding",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "name"
+  ],
+  "en": "Charm the nurse into a discharge"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "desc"
+  ],
+  "en": "She wants him to stay one more night. You need him to stay zero more nights."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "successText"
+  ],
+  "en": "She signs the papers, and tells you to \"take it easy\". You have a 10 km run to do."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_home",
+   "name"
+  ],
+  "en": "Walk home"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_home",
+   "requires",
+   "0"
+  ],
+  "en": "charm_nurse"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_fridge",
+   "name"
+  ],
+  "en": "Raid the fridge"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_fridge",
+   "desc"
+  ],
+  "en": "Leftover rice and a single sausage. A feast."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "name"
+  ],
+  "en": "Find your hunter licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "desc"
+  ],
+  "en": "E-rank, laminated, somewhere in this apartment. Probably."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "failText"
+  ],
+  "en": "Under the bills: more bills."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "successText"
+  ],
+  "en": "In the cereal box. Of course."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hunter_forums",
+   "name"
+  ],
+  "en": "Check the hunter forums"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hunter_forums",
+   "desc"
+  ],
+  "en": "Top thread: \"Weakest hunter alive, AMA\". It's about him."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "head_out",
+   "name"
+  ],
+  "en": "Head out"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "head_out",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "free_samples",
+   "name"
+  ],
+  "en": "Free samples at the convenience store"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "free_samples",
+   "desc"
+  ],
+  "en": "The lady at the counter recognises you from yesterday. And the day before."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "gate_news",
+   "name"
+  ],
+  "en": "Read the gate news on a screen"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "gate_news",
+   "desc"
+  ],
+  "en": "\"New gate: opens at midnight. All available hunters report to the Association.\""
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "gate_news",
+   "successText"
+  ],
+  "en": "Midnight. You'd better be done with the dailies by then."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "delivery_rider",
+   "name"
+  ],
+  "en": "Give a lost delivery rider directions"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "delivery_rider",
+   "desc"
+  ],
+  "en": "He's been circling the block for twenty minutes with someone's noodles."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_association",
+   "name"
+  ],
+  "en": "Go to the Association"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_association",
+   "requires",
+   "0"
+  ],
+  "en": "gate_news"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "take_number",
+   "name"
+  ],
+  "en": "Take a number at the front desk"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "take_number",
+   "desc"
+  ],
+  "en": "Number 7,431. They're on 7,388. You could swear the receptionist looks like someone you used to be."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "name"
+  ],
+  "en": "Report for the raid"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "desc"
+  ],
+  "en": "\"E-rank? We'll put you at the back. Way at the back.\""
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "requires",
+   "0"
+  ],
+  "en": "take_number"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "successText"
+  ],
+  "en": "You're on tonight's raid. Way at the back."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "measure_mana",
+   "name"
+  ],
+  "en": "Get your mana measured"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "measure_mana",
+   "desc"
+  ],
+  "en": "The crystal barely flickers. The examiner says \"huh\" and nothing else."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "name"
+  ],
+  "en": "The first gate opens"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "desc"
+  ],
+  "en": "The clock on the wall strikes twelve."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "requires",
+   "0"
+  ],
+  "en": "report_raid"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "successText"
+  ],
+  "en": "Midnight. The gate opens, and the guard at the front looks at your T-shirt: \"No armor, no entry.\""
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "visit_smithy",
+   "name"
+  ],
+  "en": "Visit the smithy"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "visit_smithy",
+   "desc"
+  ],
+  "en": "Someone in the queue mentions a smith two streets over who \"still makes things by hand, poor guy\"."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "visit_smithy",
+   "requires",
+   "0"
+  ],
+  "en": "first_gate"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "penalty_food",
+   "name"
+  ],
+  "en": "Collect food"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "penalty_food",
+   "desc"
+  ],
+  "en": "Desert dates, a cactus fruit, and a water bottle someone clearly left on purpose."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "name"
+  ],
+  "en": "Find a centipede"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "desc"
+  ],
+  "en": "It finds you first."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Centipede"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Venom Bite"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "requires",
+   "0"
+  ],
+  "en": "penalty_food"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "successText"
+  ],
+  "en": "You pry a piece of shell off it as a souvenir."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "meet_smith",
+   "name"
+  ],
+  "en": "Wake the smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "meet_smith",
+   "desc"
+  ],
+  "en": "He jumps up shouting \"WE'RE OPEN\", then sees it's just you."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "meet_smith",
+   "successText"
+  ],
+  "en": "A customer? He has to sit down."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "name"
+  ],
+  "en": "Hear the smith out"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "desc"
+  ],
+  "en": "Hunters buy magic gear from big guilds now. Nobody wants steel made by hand."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "requires",
+   "0"
+  ],
+  "en": "meet_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "successText"
+  ],
+  "en": "He'll make you armor at cost, if you do the work."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "sweep_forge",
+   "name"
+  ],
+  "en": "Sweep the forge"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "sweep_forge",
+   "desc"
+  ],
+  "en": "Twelve years of soot. You find three swords and a cat under it."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "sweep_forge",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "work_bellows",
+   "name"
+  ],
+  "en": "Work the bellows"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "work_bellows",
+   "desc"
+  ],
+  "en": "The fire has to be just right. It's never just right."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "work_bellows",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "smith_lunch",
+   "name"
+  ],
+  "en": "Share the smith's lunch"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "smith_lunch",
+   "desc"
+  ],
+  "en": "Kimchi stew, enough for three. He hasn't had company for lunch in years."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "smith_lunch",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_scrapyard",
+   "name"
+  ],
+  "en": "Go to the scrapyard"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_scrapyard",
+   "requires",
+   "0"
+  ],
+  "en": "sweep_forge"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "dig_scrap",
+   "name"
+  ],
+  "en": "Dig for scrap iron"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "dig_scrap",
+   "desc"
+  ],
+  "en": "Anything that isn't rusted through."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haggle_yard",
+   "name"
+  ],
+  "en": "Haggle with the yard owner"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haggle_yard",
+   "desc"
+  ],
+  "en": "He wants money. You have a sausage. You both make it work."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fix_vending",
+   "name"
+  ],
+  "en": "Fix the old vending machine"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fix_vending",
+   "desc"
+  ],
+  "en": "Out of order since before you were born. One good kick, a bit of wiring, and it hands out energy drinks."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_scrap",
+   "name"
+  ],
+  "en": "Haul the scrap back"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_scrap",
+   "requiresItem",
+   "0"
+  ],
+  "en": "scrap_iron"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_coal",
+   "name"
+  ],
+  "en": "Haul coal"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_coal",
+   "desc"
+  ],
+  "en": "From the basement, one bucket at a time. The smith says it builds character."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "temper_steel",
+   "name"
+  ],
+  "en": "Learn to temper steel"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "temper_steel",
+   "desc"
+  ],
+  "en": "Heat, hammer, quench, repeat. Mostly repeat."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "temper_steel",
+   "successText"
+  ],
+  "en": "The smith nods. That's the most praise you'll get."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_armor",
+   "name"
+  ],
+  "en": "Forge iron armor"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_armor",
+   "requires",
+   "0"
+  ],
+  "en": "temper_steel"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_armor",
+   "successText"
+  ],
+  "en": "Heavy, plain, and it fits. \"No armor, no entry\" isn't a problem any more."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_blade",
+   "name"
+  ],
+  "en": "Forge an iron blade"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_blade",
+   "requires",
+   "0"
+  ],
+  "en": "temper_steel"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "name"
+  ],
+  "en": "Reinforce the armor with shells"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "desc"
+  ],
+  "en": "Centipede shell is lighter than steel and twice as hard. The smith wants to know where you got it."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "requiresItem",
+   "0"
+  ],
+  "en": "iron_armor"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "successText"
+  ],
+  "en": "You tell him \"a desert\". He decides not to ask again."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hone_blade",
+   "name"
+  ],
+  "en": "Hone the blade with shells"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hone_blade",
+   "desc"
+  ],
+  "en": "A shell edge on a steel blade. It cuts through armor like it's paper."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hone_blade",
+   "requiresItem",
+   "0"
+  ],
+  "en": "iron_blade"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_station",
+   "name"
+  ],
+  "en": "Walk to the subway station"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_station",
+   "requires",
+   "0"
+  ],
+  "en": "forge_iron_armor"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_kiosk",
+   "name"
+  ],
+  "en": "Raid the abandoned kiosk"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_kiosk",
+   "desc"
+  ],
+  "en": "Everyone evacuated. They left the kimbap."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "push_crowd",
+   "name"
+  ],
+  "en": "Push through the evacuated crowd"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "push_crowd",
+   "desc"
+  ],
+  "en": "Half of them are filming. The other half are filming each other filming."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "name"
+  ],
+  "en": "Talk your way past the guard"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "desc"
+  ],
+  "en": "\"E-rank. With armor. Fine, go, it's your funeral.\""
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "requires",
+   "0"
+  ],
+  "en": "push_crowd"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "enter_subway_gate",
+   "name"
+  ],
+  "en": "Enter the subway gate"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "enter_subway_gate",
+   "requires",
+   "0"
+  ],
+  "en": "talk_guard"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "name"
+  ],
+  "en": "Clear the platform"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "desc"
+  ],
+  "en": "Goblins. In the subway. Waiting for a train like everyone else."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "enemy",
+   "name"
+  ],
+  "en": "Subway Goblins"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Rusty Shiv"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "successText"
+  ],
+  "en": "The last goblin falls onto the tracks. Mind the gap."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "lost_and_found",
+   "name"
+  ],
+  "en": "Search the lost and found"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "lost_and_found",
+   "desc"
+  ],
+  "en": "Umbrellas, a single glove, and something red and fizzy."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "lost_and_found",
+   "requires",
+   "0"
+  ],
+  "en": "fight_platform"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_tracks",
+   "name"
+  ],
+  "en": "Walk the tracks"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_tracks",
+   "requires",
+   "0"
+  ],
+  "en": "fight_platform"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "third_rail",
+   "name"
+  ],
+  "en": "Mind the third rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "third_rail",
+   "desc"
+  ],
+  "en": "It's still live. You'd rather you hadn't found out how."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "name"
+  ],
+  "en": "Old acquaintances"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "desc"
+  ],
+  "en": "Rats. Of course it's rats. They seem to recognise you."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "enemy",
+   "name"
+  ],
+  "en": "Tunnel Rats"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Filthy Bite"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "successText"
+  ],
+  "en": "Word gets around, even in a different world."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "mine_mana_stones",
+   "name"
+  ],
+  "en": "Mine a mana stone vein"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "mine_mana_stones",
+   "desc"
+  ],
+  "en": "The Association pays well for these. So does a certain healer."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "mine_mana_stones",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "name"
+  ],
+  "en": "Forage glowing mushrooms"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "desc"
+  ],
+  "en": "Some glow green, some glow purple. The purple ones taste like batteries."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "failText"
+  ],
+  "en": "Purple. You spit it out."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "name"
+  ],
+  "en": "Find the maintenance room"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "desc"
+  ],
+  "en": "Every tunnel has one, with a map on the wall."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "requires",
+   "0"
+  ],
+  "en": "fight_tunnel_rats"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "failText"
+  ],
+  "en": "A broom closet. A second broom closet."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "successText"
+  ],
+  "en": "A map, a kettle, and a calendar from twelve years ago."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "follow_map",
+   "name"
+  ],
+  "en": "Follow the map"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "follow_map",
+   "requires",
+   "0"
+  ],
+  "en": "maintenance_room"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "name"
+  ],
+  "en": "The subway boss"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "desc"
+  ],
+  "en": "He wants to see your ticket. You don't have one."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "enemy",
+   "name"
+  ],
+  "en": "Gate Conductor"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Ticket Punch"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "enemy",
+   "abilities",
+   "1",
+   "name"
+  ],
+  "en": "Doors Closing"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "successText"
+  ],
+  "en": "Fare dodged. The Association will want to hear about this."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ask_double",
+   "name"
+  ],
+  "en": "Ask about the double dungeon"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ask_double",
+   "desc"
+  ],
+  "en": "A D-rank gate nobody wants: three parties went in, and they all came back... different."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "incident_reports",
+   "name"
+  ],
+  "en": "Read the incident reports"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "incident_reports",
+   "desc"
+  ],
+  "en": "\"Do not look at the statues.\" \"Do not NOT look at the statues.\" Very helpful."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "name"
+  ],
+  "en": "Recruit a nervous healer"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "desc"
+  ],
+  "en": "She's an E-rank too, and she wants paying up front. In mana stones."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "requires",
+   "0"
+  ],
+  "en": "ask_double"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "auraName"
+  ],
+  "en": "The Healer"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "successText"
+  ],
+  "en": "She joins. She'll patch you up as you go."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "name"
+  ],
+  "en": "Recruit a veteran"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "desc"
+  ],
+  "en": "A C-rank with a shield the size of a door, who only came in to use the bathroom."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "requires",
+   "0"
+  ],
+  "en": "ask_double"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "auraName"
+  ],
+  "en": "The Veteran"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "successText"
+  ],
+  "en": "He joins \"for one dungeon, tops\". He'll take the hits meant for you."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "eat_canteen",
+   "name"
+  ],
+  "en": "Eat at the hunters' canteen"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "eat_canteen",
+   "desc"
+  ],
+  "en": "Hunters eat for free. E-ranks pay in mana stones."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ride_bus",
+   "name"
+  ],
+  "en": "Ride the bus to the gate"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ride_bus",
+   "requires",
+   "0"
+  ],
+  "en": "recruit_healer"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ride_bus",
+   "requires",
+   "1"
+  ],
+  "en": "recruit_veteran"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_first_room",
+   "name"
+  ],
+  "en": "Clear the first room"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_first_room",
+   "desc"
+  ],
+  "en": "Bats. A lot of them."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_first_room",
+   "enemy",
+   "name"
+  ],
+  "en": "Cave Bats"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "party_rations",
+   "name"
+  ],
+  "en": "Share the party's rations"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "party_rations",
+   "desc"
+  ],
+  "en": "Rice balls from the healer, jerky from the veteran."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "party_rations",
+   "requires",
+   "0"
+  ],
+  "en": "recruit_healer"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "name"
+  ],
+  "en": "Argue about turning back"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "desc"
+  ],
+  "en": "The veteran wants to leave. The healer wants to leave. You want to see what's behind the door."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "requires",
+   "0"
+  ],
+  "en": "fight_first_room"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "successText"
+  ],
+  "en": "Nobody leaves. Nobody's happy about it."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_deeper",
+   "name"
+  ],
+  "en": "Go deeper"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_deeper",
+   "requires",
+   "0"
+  ],
+  "en": "argue_turn_back"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "read_rules",
+   "name"
+  ],
+  "en": "Read the rules carved on the wall"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "read_rules",
+   "desc"
+  ],
+  "en": "Rule 1: Worship god. Rule 2: Praise god. Rule 3: Prove your faith. The other rules are worn away."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "bow_statues",
+   "name"
+  ],
+  "en": "Bow to the statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "bow_statues",
+   "desc"
+  ],
+  "en": "You bow. The statues don't. One of them turns its head."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "bow_statues",
+   "requires",
+   "0"
+  ],
+  "en": "read_rules"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "name"
+  ],
+  "en": "Survive the moving statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "desc"
+  ],
+  "en": "The moment you blink, they're closer."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "enemy",
+   "name"
+  ],
+  "en": "Moving Statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "requires",
+   "0"
+  ],
+  "en": "bow_statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "successText"
+  ],
+  "en": "The statues crumble. The smiling one at the back keeps smiling."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "name"
+  ],
+  "en": "Find the hidden door"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "desc"
+  ],
+  "en": "The statues were all facing one wall. You check that wall."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "requires",
+   "0"
+  ],
+  "en": "fight_statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "failText"
+  ],
+  "en": "Solid stone. Smiling, solid stone."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "through_door",
+   "name"
+  ],
+  "en": "Through the hidden door"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "through_door",
+   "requires",
+   "0"
+  ],
+  "en": "hidden_door"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_offerings",
+   "name"
+  ],
+  "en": "Take the altar's offerings"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_offerings",
+   "desc"
+  ],
+  "en": "Fruit, rice cakes, honey. A lot of it, and none of it is yours."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_offerings",
+   "successText"
+  ],
+  "en": "The statue on the throne opens its eyes. It saw that."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_puzzle",
+   "name"
+  ],
+  "en": "Solve the altar puzzle"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_puzzle",
+   "desc"
+  ],
+  "en": "Three stone tablets, three slots, one right answer and a lot of wrong ones."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_puzzle",
+   "failText"
+  ],
+  "en": "The room shakes. The statue doesn't open its eyes. Yet."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "name"
+  ],
+  "en": "Hold the line for the party"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "desc"
+  ],
+  "en": "The puzzle woke up every statue in the room. Your party needs time to get the door open."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "enemy",
+   "name"
+  ],
+  "en": "Statue Swarm"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "requires",
+   "0"
+  ],
+  "en": "altar_puzzle"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "face_statue",
+   "name"
+  ],
+  "en": "Face the statue"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "face_statue",
+   "requires",
+   "0"
+  ],
+  "en": "fight_hold_line"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "name"
+  ],
+  "en": "The statue boss"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "desc"
+  ],
+  "en": "It's taller than the room should allow, and its eyes are glowing."
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "enemy",
+   "name"
+  ],
+  "en": "The Smiling Statue"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Crushing Palm"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "enemy",
+   "abilities",
+   "1",
+   "name"
+  ],
+  "en": "Eye Beam"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "successText"
+  ],
+  "en": "Somewhere far away, a window opens above a hospital bed: [Player registration complete]."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "name"
+  ],
+  "en": "Rat Problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "acts",
+   "0"
+  ],
+  "en": "sewers"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "giver"
+  ],
+  "en": "The Goddess"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "pitch"
+  ],
+  "en": "\"Rats in a sewer, a timeless classic. The \"Hero\" of that story decided such a task was beneath him, demanded 10 different \"cheat skills\", and then ran off to kill the Demon King or whatever.\""
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "The rat behind the rats"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Somebody has been feeding that giant rat something: find out who."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "0",
+   "condition",
+   "actions",
+   "0"
+  ],
+  "en": "convince_scientist"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "name"
+  ],
+  "en": "Pest control, no breaks"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "desc"
+  ],
+  "en": "Beat the giant rat without resting by the campfire and without the gear from the weapon search."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "condition",
+   "notActions",
+   "0"
+  ],
+  "en": "collect_gear"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "condition",
+   "actions",
+   "0"
+  ],
+  "en": "fight_giant_rat"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "name"
+  ],
+  "en": "The Front Desk"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "acts",
+   "0"
+  ],
+  "en": "guild"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "giver"
+  ],
+  "en": "The Goddess"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "pitch"
+  ],
+  "en": "\"The guild receptionist quit to go adventuring. Today a newbie with absurd stats walks in, and somebody has to gasp at them: cover her shift. No fighting, just people which honestly might be worse.\""
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "Decaf shift"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Get through the whole shift without a single coffee: no brewing, no Gerald."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "0"
+  ],
+  "en": "brew_coffee"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "1"
+  ],
+  "en": "gerald_refill"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "name"
+  ],
+  "en": "The Entrance Exam"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "acts",
+   "0"
+  ],
+  "en": "academy"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "giver"
+  ],
+  "en": "The Goddess"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "pitch"
+  ],
+  "en": "\"A boy with more mana than a small sun is supposed to take a magic academy's entrance exam and shatter their measuring crystal. He wants a 'normal school life' instead: go break the crystal for him.\""
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "Top of the class"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Pass the whole exam in under 5 minutes 30 seconds."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "name"
+  ],
+  "en": "Goblin Season"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "acts",
+   "0"
+  ],
+  "en": "village"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "giver"
+  ],
+  "en": "The Goddess"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "pitch"
+  ],
+  "en": "\"Starter village, goblin raid, a hero who saves everyone and finds his calling. Except this hero opened a café instead: you know the drill.\""
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "No rest for the brave"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Hold the village without resting at the inn or behind the barricade. Bandaging up before the duel is fair: the chieftain insists."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "condition",
+   "noRestAt",
+   "0"
+  ],
+  "en": "village_gate"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "condition",
+   "noRestAt",
+   "1"
+  ],
+  "en": "night_raid"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "name"
+  ],
+  "en": "Solo Skilling"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "acts",
+   "0"
+  ],
+  "en": "daily_life"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "acts",
+   "1"
+  ],
+  "en": "smithy_subway"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "acts",
+   "2"
+  ],
+  "en": "double_dungeon"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "giver"
+  ],
+  "en": "The Goddess"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "pitch"
+  ],
+  "en": "\"The weakest hunter in the world woke up with a System that gives him a daily workout. He refuses to do a single push-up, so the penalty zone keeps eating him. Do his dailies, get him some armor and get him through the dungeon that's supposed to make him the strongest.\""
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "completeText"
+  ],
+  "en": "\"He's still asleep, but the System seems happy and his stats are through the roof. You're welcome, I guess.\""
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "Cardio is for the weak"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Clear the quest without doing a single daily exercise. The penalty zone will have opinions."
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "0"
+  ],
+  "en": "daily_pushups"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "1"
+  ],
+  "en": "daily_situps"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "2"
+  ],
+  "en": "daily_squats"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "3"
+  ],
+  "en": "daily_run"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health",
+   "name"
+  ],
+  "en": "Sturdier Body"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health",
+   "desc"
+  ],
+  "en": "A small touch-up on your body. Nothing fancy, the budget is tight."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage",
+   "name"
+  ],
+  "en": "Stronger Arms"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage",
+   "desc"
+  ],
+  "en": "Your hits land a little harder. The goddess calls it \"an investment\"."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_slot",
+   "name"
+  ],
+  "en": "Extra Skill Slot"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_slot",
+   "desc"
+  ],
+  "en": "Room for one more skill. Paperwork was filed in triplicate."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str",
+   "name"
+  ],
+  "en": "Minor Strength Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str",
+   "desc"
+  ],
+  "en": "Increases Strength by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex",
+   "name"
+  ],
+  "en": "Minor Dexterity Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex",
+   "desc"
+  ],
+  "en": "Increases Dexterity by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con",
+   "name"
+  ],
+  "en": "Minor Constitution Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con",
+   "desc"
+  ],
+  "en": "Increases Constitution by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int",
+   "name"
+  ],
+  "en": "Minor Intelligence Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int",
+   "desc"
+  ],
+  "en": "Increases Intelligence by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis",
+   "name"
+  ],
+  "en": "Minor Wisdom Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis",
+   "desc"
+  ],
+  "en": "Increases Wisdom by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha",
+   "name"
+  ],
+  "en": "Minor Charisma Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha",
+   "desc"
+  ],
+  "en": "Increases Charisma by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck",
+   "name"
+  ],
+  "en": "Minor Luck Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck",
+   "desc"
+  ],
+  "en": "Increases Luck by 1 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health_2",
+   "name"
+  ],
+  "en": "Hunter's Body"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health_2",
+   "desc"
+  ],
+  "en": "A proper upgrade this time. The goddess got a bonus for the last job."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage_2",
+   "name"
+  ],
+  "en": "Hunter's Arms"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage_2",
+   "desc"
+  ],
+  "en": "Hits that would make a System proud."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str_2",
+   "name"
+  ],
+  "en": "Strength Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str_2",
+   "desc"
+  ],
+  "en": "Increases Strength by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex_2",
+   "name"
+  ],
+  "en": "Dexterity Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex_2",
+   "desc"
+  ],
+  "en": "Increases Dexterity by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con_2",
+   "name"
+  ],
+  "en": "Constitution Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con_2",
+   "desc"
+  ],
+  "en": "Increases Constitution by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int_2",
+   "name"
+  ],
+  "en": "Intelligence Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int_2",
+   "desc"
+  ],
+  "en": "Increases Intelligence by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis_2",
+   "name"
+  ],
+  "en": "Wisdom Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis_2",
+   "desc"
+  ],
+  "en": "Increases Wisdom by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha_2",
+   "name"
+  ],
+  "en": "Charisma Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha_2",
+   "desc"
+  ],
+  "en": "Increases Charisma by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck_2",
+   "name"
+  ],
+  "en": "Luck Blessing"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck_2",
+   "desc"
+  ],
+  "en": "Increases Luck by 2 per level."
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "sewer_born",
+   "skills",
+   "0"
+  ],
+  "en": "strong_stomach"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "sewer_born",
+   "skills",
+   "1"
+  ],
+  "en": "thick_skin"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "sewer_born",
+   "skills",
+   "2"
+  ],
+  "en": "sewer_walker"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "trapper",
+   "skills",
+   "0"
+  ],
+  "en": "handy"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "trapper",
+   "skills",
+   "1"
+  ],
+  "en": "light_feet"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "trapper",
+   "skills",
+   "2"
+  ],
+  "en": "gatherer"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "fire_blast",
+   "skills",
+   "0"
+  ],
+  "en": "ember"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "fire_blast",
+   "skills",
+   "1"
+  ],
+  "en": "focused"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "fire_blast",
+   "skills",
+   "2"
+  ],
+  "en": "studious"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "silver_tongue",
+   "skills",
+   "0"
+  ],
+  "en": "smooth_talker"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "silver_tongue",
+   "skills",
+   "1"
+  ],
+  "en": "street_smart"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "silver_tongue",
+   "skills",
+   "2"
+  ],
+  "en": "gambler"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "jack_of_all_trades",
+   "skills",
+   "0"
+  ],
+  "en": "village_defender"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "jack_of_all_trades",
+   "skills",
+   "1"
+  ],
+  "en": "prodigy"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "jack_of_all_trades",
+   "skills",
+   "2"
+  ],
+  "en": "customer_service_smile"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "0"
+  ],
+  "en": "push_up_pro"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "1"
+  ],
+  "en": "iron_core"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "2"
+  ],
+  "en": "leg_day"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "3"
+  ],
+  "en": "runners_high"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "survivalist",
+   "skills",
+   "0"
+  ],
+  "en": "desert_forager"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "survivalist",
+   "skills",
+   "1"
+  ],
+  "en": "strong_stomach"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "survivalist",
+   "skills",
+   "2"
+  ],
+  "en": "fire_starter"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "armorer",
+   "skills",
+   "0"
+  ],
+  "en": "forge_hand"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "armorer",
+   "skills",
+   "1"
+  ],
+  "en": "tinkerer"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "armorer",
+   "skills",
+   "2"
+  ],
+  "en": "handy"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "bug_hunter",
+   "skills",
+   "0"
+  ],
+  "en": "centipede_hunter"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "bug_hunter",
+   "skills",
+   "1"
+  ],
+  "en": "lab_rat"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "bug_hunter",
+   "skills",
+   "2"
+  ],
+  "en": "pest_control"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "weakest_no_more",
+   "skills",
+   "0"
+  ],
+  "en": "daily_grind"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "weakest_no_more",
+   "skills",
+   "1"
+  ],
+  "en": "self_made_hunter"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "weakest_no_more",
+   "skills",
+   "2"
+  ],
+  "en": "exterminator"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "basic",
+   "name"
+  ],
+  "en": "Resource"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "common",
+   "name"
+  ],
+  "en": "Common"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "uncommon",
+   "name"
+  ],
+  "en": "Uncommon"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "rare",
+   "name"
+  ],
+  "en": "Rare"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "epic",
+   "name"
+  ],
+  "en": "Epic"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "legendary",
+   "name"
+  ],
+  "en": "Legendary"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "str"
+  ],
+  "en": "Strength"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "dex"
+  ],
+  "en": "Dexterity"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "con"
+  ],
+  "en": "Constitution"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "int"
+  ],
+  "en": "Intelligence"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "wis"
+  ],
+  "en": "Wisdom"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "cha"
+  ],
+  "en": "Charisma"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "luck"
+  ],
+  "en": "Luck"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "lockpicking"
+  ],
+  "en": "lockpicking"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "stealth"
+  ],
+  "en": "stealth"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "speech"
+  ],
+  "en": "speech"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "gathering"
+  ],
+  "en": "gathering"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "search"
+  ],
+  "en": "searching"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "force"
+  ],
+  "en": "forcing"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "travel"
+  ],
+  "en": "travel"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "labor"
+  ],
+  "en": "labor"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "craft"
+  ],
+  "en": "crafting"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "all"
+  ],
+  "en": "all actions"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "questBoard",
+   "name"
+  ],
+  "en": "Quest board"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "questBoard",
+   "desc"
+  ],
+  "en": "Pick which quest your next run is."
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "blessings",
+   "name"
+  ],
+  "en": "Blessings"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "blessings",
+   "desc"
+  ],
+  "en": "Spend Favor on permanent perks."
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "objectives",
+   "name"
+  ],
+  "en": "Side objectives"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "objectives",
+   "desc"
+  ],
+  "en": "Optional goals inside quests, with extra rewards. They can add new actions to quests you already know."
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "name"
+  ],
+  "en": "Challenges"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "desc"
+  ],
+  "en": "Harder versions of quests you have cleared, with modifiers that pay Favor the first time."
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "0"
+  ],
+  "en": "sewer_lab"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "1"
+  ],
+  "en": "rats_no_rest"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "2"
+  ],
+  "en": "desk_decaf"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "3"
+  ],
+  "en": "exam_fast"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "4"
+  ],
+  "en": "goblins_no_rest"
+ },
+ {
+  "path": [
+   "content",
+   "speakers",
+   "goddess",
+   "name"
+  ],
+  "en": "The Goddess"
+ },
+ {
+  "path": [
+   "content",
+   "speakers",
+   "system",
+   "name"
+  ],
+  "en": "System"
+ },
+ {
+  "path": [
+   "content",
+   "speakers",
+   "you",
+   "name"
+  ],
+  "en": "You"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "title"
+  ],
+  "en": "Welcome to the afterlife"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Notice] You have died. Cause of death: truck. Contributing factor: phone."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "...Wait. Truck? White void? Is this- are you kidding me, the weebs were RIGHT?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "[Notice] Of all the afterlives on record, this is the one the internet predicted. Please hold your applause."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "Hello, I'm the Senior Reincarnation Manager Id. 7392 tasked with processing your interaction with operative Truck-kun. You can also just call me Goddess."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "Normally this is where I'd reincarnate you as a slime, a spider or whatever. Some weirdo even wanted to become a vending machine."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "But I've stopped doing that: every reincarnated hero I send out wrecks the plot."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "A cozy slice of life farming life? They somehow weaponize the plants and conquer the world. An epic journey to kill The Demon King? They instead build a harem or start the industrial evolution for fun."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "7",
+   "text"
+  ],
+  "en": "So, you're going to fix it: step into the roles they abandoned and get everything back on track."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "0",
+   "text"
+  ],
+  "en": "A second life AND a mission? Sign me up!"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "0",
+   "then",
+   "0",
+   "text"
+  ],
+  "en": "Isekai, quests, AND a cute Goddess? I don't care what I have to do: it's gonna be great no matter what!"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "0",
+   "then",
+   "1",
+   "text"
+  ],
+  "en": "I like the attitude, hopefully you'll be able to keep it till the end."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "text"
+  ],
+  "en": "What's in it for me?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "then",
+   "0",
+   "text"
+  ],
+  "en": "Let's talk about the payment first, I ain't doing anything for free."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "then",
+   "1",
+   "text"
+  ],
+  "en": "Favor you can spend on making yourself stronger. Also once we stabilize the timelines I'll let you pick whichever one you want: how about one where you're the richest person in the world?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "then",
+   "2",
+   "text"
+  ],
+  "en": "OK, now we're talking."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "text"
+  ],
+  "en": "Do I have to? I just died."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "then",
+   "0",
+   "text"
+  ],
+  "en": "Can I just lay down instead? Reincarnate me as a sloth or something."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "then",
+   "1",
+   "text"
+  ],
+  "en": "I wish, haven't had a real vacation since the dinosaurs: they were much easier to deal with compared to humans."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "then",
+   "2",
+   "text"
+  ],
+  "en": "Let's just get this over with and maybe we'll both get one."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "9",
+   "text"
+  ],
+  "en": "[Notice] Contract accepted. You did not have a choice, but the paperwork says you did."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "10",
+   "text"
+  ],
+  "en": "First job's simple: clear rats from the sewer that \"The Chosen Hero\" thought beneath him."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "11",
+   "text"
+  ],
+  "en": "Don't expect any riches: it's rats, in a sewer."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "12",
+   "text"
+  ],
+  "en": "Try to contain yourself: It's just rats. We'll get to the epic stuff later."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "13",
+   "text"
+  ],
+  "en": "The sooner we begin the faster we'll be done with it so let's get started."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "14",
+   "text"
+  ],
+  "en": "[Tip] If you run out of energy, the run ends and you start over, keeping every skill you found. Dying works the same, but it's less dignified."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "15",
+   "text"
+  ],
+  "en": "Off you go: I'll just skip the \"collecting the quest at the guild\" part and drop you off at the sewer entrance."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "title"
+  ],
+  "en": "Rats, handled"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "You did it: the rats are gone and the city won't get decimated by a plague anymore."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Notice] The Chosen Hero just failed his 136th attempt at beating the Demon King. Estimated time till success: 2137 years."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Well, he shouldn't create any new issues for a while."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "Anyways, I've opened the quest board for you. Pick whichever you want, you can complete them in any order."
+ }
+]

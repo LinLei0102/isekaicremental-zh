@@ -1,0 +1,4253 @@
+[
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "name"
+  ],
+  "en": "The Entrance Exam"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "Academy Gates"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "A castle full of towers that defy several laws of physics. A long queue of nervous applicants winds up to the registration desk."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Wait in the queue"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Everyone around you is mumbling spell formulas."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "registrars_name"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "You finally reach the front."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Talk your way through registration"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You're not on the list: you weren't even born on this world."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "wait_queue"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "registrars_name"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "\"Name? ...That's not a name. Next!\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The registrar sighs and points you to the academy entrance. Her name tag says \"Marta\"."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Wave to Marta"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "You know the registrar's name. She's so surprised that she waves you past the whole queue."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "registrars_name"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Buy an energy drink"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "The vending machine sells \"Elixir of Vigor\" in a can. Magic is wild."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Enter the academy"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "requires",
+   "0",
+   "0"
+  ],
+  "en": "register_exam"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "requires",
+   "0",
+   "1"
+  ],
+  "en": "greet_registrar"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "You get a number and a name tag."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "enter_academy"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "The Library"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "Shelves up to a ceiling you can't see. A sign says \"SILENCE\". Another sign says \"NO FIREBALLS\"."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Study basic theory"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Mana, channels, focus, a lot of diagrams."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Some of it actually makes a little sense now."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Practice mana control"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Hold the glow in your palm."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Read up on fire magic"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Chapter one: \"How not to set yourself on fire\"."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "study_theory"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "You can make a tiny flame now. Your eyebrows are mostly fine."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Memorize the spell circles"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "There's like a million possible combinations: good luck."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "study_theory"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Copy a senior's notes"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Borrowed from a surprisingly nice third-year."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Grab lunch at the cafeteria"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "5",
+   "desc"
+  ],
+  "en": "Mystery stew: it glows faintly."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "5",
+   "requires",
+   "0"
+  ],
+  "en": "study_theory"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "6",
+   "name"
+  ],
+  "en": "Go to the exam hall"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "actions",
+   "6",
+   "requires",
+   "0"
+  ],
+  "en": "memorize_circles"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "rest",
+   "name"
+  ],
+  "en": "Nap in a reading nook"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "rest",
+   "desc"
+  ],
+  "en": "Surrounded by books, the air thick with mana."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "The exam bell rings. You hurry to the hall, head full of half-remembered theory."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_exam_hall"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "The Written Exam"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "Rows of desks, a pile of parchment and an examiner who looks like he hasn't blinked since last year."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Answer a question"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "\"Describe the third law of mana conservation.\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "exam_answers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "You write something. It's not the answer."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Hand in your paper"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "exam_answers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The examiner takes one look at the paper and it instantly gets graded B-: you will remember the answers next time."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Write down the answers you remember"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "It's the same exam every time."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "exam_answers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The examiner checks your paper twice: full marks. He blinks for the first time this year."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "hand_in_paper"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "2",
+   "completeAny",
+   "1"
+  ],
+  "en": "write_answers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "The Practical Exam"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "A training yard behind the academy. Scorch marks everywhere, a cheering crowd of other applicants and, at the far end, something big and made of stone."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Warm up your spells"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "A few practice casts at a straw dummy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Duel your rival"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Another applicant with a very expensive wand and a very punchable face."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Rival Applicant"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Frost Lance"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "warm_up"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The rival breaks his wand in anger and storms off."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Drink the stamina tonic"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Provided free to every applicant \"for safety reasons\"."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_rival"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "It tastes like licking a battery."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Face the exam golem"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Three meters of enchanted stone. It's slow but really, really hard to scratch."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "enemy",
+   "name"
+  ],
+  "en": "Exam Golem"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Ground Slam"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "fight_rival"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "The golem shuts down."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "rest",
+   "name"
+  ],
+  "en": "Wait for your turn"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "rest",
+   "desc"
+  ],
+  "en": "Sit on the bench, breathe, let your mana come back."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "The golem crumbles, the examiners look at each other and write a lot of notes."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "fight_golem"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "The Measuring Crystal"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "A crystal the size of a wardrobe on a marble pedestal. Every applicant puts a hand on it and it glows a little."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Channel mana into the crystal"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Put your hand on it and push."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The crystal shatters into a thousand glowing pieces. Somewhere, a genius who wanted a quiet school life breathes a sigh of relief."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "rest",
+   "name"
+  ],
+  "en": "Steady yourself"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "rest",
+   "desc"
+  ],
+  "en": "Deep breaths. Let the mana come back. The examiners tap their feet."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "CRACK."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "academy",
+   "scenes",
+   "4",
+   "completeAny",
+   "0"
+  ],
+  "en": "channel_crystal"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "name"
+  ],
+  "en": "Goblin Season"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "Village Square"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "A sleepy village of thatched roofs and chickens. A hand-painted sign on the newest building reads \"SLOW LIFE CAFÉ\". The elder is pacing in front of the well."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Hear out the elder"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "He's been waiting for \"the hero\" all morning. You'll have to do."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Goblins, tonight: lots of them."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Order a coffee at the café"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "The hero behind the counter looks very relaxed for someone whose village is about to burn down."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Annoyingly it's genuinely great coffee."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Borrow a pitchfork"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The farmer says to bring it back: you both know you won't."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Head for the forest"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "hear_elder"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "You head for the forest, pitchfork over your shoulder."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_forest"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "Forest Edge"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "Looks peaceful right until you spot the first goblin footprint."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Follow the goblin tracks"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "They're not exactly subtle."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "hiddenBy",
+   "0"
+  ],
+  "en": "camp_location"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "The tracks loop back around a tree."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The tracks lead deeper into the woods. You'll remember the way."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Avoid the goblin scout and go the long way"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You need to circle all the way around the goblin to avoid him which will take some time."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "camp_location"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Fight the goblin scout"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "He's blocking the way: deal with him to reach the camp quickly."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "enemy",
+   "name"
+  ],
+  "en": "Goblin Scout"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "camp_location"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The goblin falls: a direct road to the camp is secured."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Pick healing herbs"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "They look \"healish\", could be useful."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "You mash the collected herbs into a makeshift poultice."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Take the shortcut to the camp"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "You know exactly where the camp is. Straight through the ferns, left at the rock shaped like a goblin."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "fight_goblin_scout"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "camp_location"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "The tracks lead to a clearing full of smoke."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "long_way"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "1",
+   "completeAny",
+   "1"
+  ],
+  "en": "shortcut_camp"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "Goblin Camp"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "Tents made of stolen laundry, a cooking pot big enough to bathe in and about thirty goblins sharpening anything that can be sharpened."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Sneak around the camp"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Count them, find the chieftain's tent, don't step on anything crunchy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "Crunch. You lie very still in a bush until they lose interest."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Thirty-ish goblins, one very large chieftain. Noted."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the camp guard"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "All this sneaking just to run into him at the very end: at least he's alone."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Goblin Guard"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Spear Jab"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "sneak_camp"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "You deal with the guard, silently."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Steal their battle plans"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "A goblin battle plan is a drawing of a goblin hitting a house: still, it's good to know which house."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_camp_guard"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "A goblin wanders in to use the \"plans\" as a napkin: you hide under the table."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "They're coming through the main gate: who would have guessed."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Run back to the village"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "fight_camp_guard"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "1"
+  ],
+  "en": "steal_plans"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "completeText"
+  ],
+  "en": "You've seen enough: time to get back and warn everyone."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "run_back"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "Village Gate"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "The only road into the village, with a wooden gate that's seen better decades. The inn is right next to it, and the innkeeper has already started boarding up the windows."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Haul logs"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "The barricade won't build itself. The villagers are \"helping\" by telling you to lift with your legs, not with your back."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Gather sturdy branches"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You'll want them for traps."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Build a barricade"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "It's ugly, lopsided but surprisingly sturdy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Set snare traps"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "One villager brought some rope: that's the only help you'll get."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "The road is now a lot more dangerous: you hope some random traveler won't decide to arrive the very next second."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Coffee delivery"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "The café hero walks over with a tray: \"On the house. Good luck tonight!\" He does not offer to help."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "build_barricade"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "successText"
+  ],
+  "en": "Still very tasty: the last time wasn't a fluke."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Dig a trench"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "5",
+   "desc"
+  ],
+  "en": "Five villagers stand around as you dig: four of them drinking something from small glass flasks."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "5",
+   "successText"
+  ],
+  "en": "The trench is finally deep enough to at least trip up a goblin."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "6",
+   "name"
+  ],
+  "en": "Rally the villagers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "6",
+   "desc"
+  ],
+  "en": "\"We'll fight them at the gate!\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "6",
+   "requires",
+   "0"
+  ],
+  "en": "build_barricade"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "6",
+   "successText"
+  ],
+  "en": "They agree (to cheer you on from behind it)."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "7",
+   "name"
+  ],
+  "en": "Wait for nightfall"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "7",
+   "requires",
+   "0"
+  ],
+  "en": "build_barricade"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "7",
+   "requires",
+   "1"
+  ],
+  "en": "set_traps"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "7",
+   "requires",
+   "2"
+  ],
+  "en": "dig_trench"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "actions",
+   "7",
+   "requires",
+   "3"
+  ],
+  "en": "rally_villagers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "rest",
+   "name"
+  ],
+  "en": "Rest at the inn"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "rest",
+   "desc"
+  ],
+  "en": "A real bed, very comfy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "The sun goes down. Somewhere in the forest, drums start."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "wait_nightfall"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "The Night Raid"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "Torches in the treeline. Drums. Then the goblins come."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Hold off the first wave"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "A mob of goblins pours out of the forest: the traps take care of some of them."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "Goblin Mob"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The goblins scatter only for a new group to take their place."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Hold off the second wave"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "The big ones this time, with clubs."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Goblin Brute"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Club Smash"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "fight_wave_one"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The brute falls: smaller goblins start panicking."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "rest",
+   "name"
+  ],
+  "en": "Catch your breath"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "rest",
+   "desc"
+  ],
+  "en": "Behind the barricade, between waves. Not exactly the inn."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "The second wave breaks against the barricade. Then the drums stop: something big is coming."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "4",
+   "completeAny",
+   "0"
+  ],
+  "en": "fight_wave_two"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "name"
+  ],
+  "en": "The Chieftain"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "text"
+  ],
+  "en": "The goblins fall back. Their chieftain steps out of the dark alone, dragging a cleaver the size of a door. He points it at you: apparently it's personal now."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Down the café hero's thermos"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "He tossed it over the barricade with a thumbs-up."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "He really has a talent for brewing coffee: you almost forgive him for creating this whole mess. Almost."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the goblin chieftain"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "He's twice your size, wears a pot as a helmet and he is extremely angry about the traps."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Goblin Chieftain"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Cleave"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The chieftain goes down, the villagers cheer from the back until they're sure the goblins are all gone."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "rest",
+   "name"
+  ],
+  "en": "Bandage up"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "rest",
+   "desc"
+  ],
+  "en": "He's giving you a moment: goblin honor, I guess?"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "completeText"
+  ],
+  "en": "The chieftain falls, everything goes quiet."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "village",
+   "scenes",
+   "5",
+   "completeAny",
+   "0"
+  ],
+  "en": "fight_chieftain"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "name"
+  ],
+  "en": "Everyday Life"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "Hospital Room"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "A hospital room that smells of disinfectant. The weakest hunter in the country is asleep in the bed, snoring, and a floating blue window above his head reads [DAILY QUEST]. He rolls over and ignores it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Wake up"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Not him: you. The window turns to face you instead. That's new."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "[DAILY QUEST: Strength Training] The timer is already running."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Read the System window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "100 push-ups, 100 sit-ups, 100 squats and a 10 km run. \"Failure to complete the daily quest will result in an appropriate penalty.\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "wake_up_hospital"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "You ask what \"appropriate\" means. The window doesn't elaborate."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "100 push-ups"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "On the hospital floor, between the bed and a very confused visitor."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "[Push-ups 100/100]"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "100 sit-ups"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "The bed is right there. You use the floor anyway."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "[Sit-ups 100/100]"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "100 squats"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "The patient in the next bed starts counting along. He loses count at 40."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "4",
+   "successText"
+  ],
+  "en": "[Squats 100/100]"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "10 km of corridor laps"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "desc"
+  ],
+  "en": "Two hundred laps of the third floor. The nurses have started timing you."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "5",
+   "successText"
+  ],
+  "en": "[Running 10/10 km]"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "name"
+  ],
+  "en": "Claim the daily reward"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "desc"
+  ],
+  "en": "The window flashes gold: three rewards, all yours."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "requires",
+   "0"
+  ],
+  "en": "daily_pushups"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "requires",
+   "1"
+  ],
+  "en": "daily_situps"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "requires",
+   "2"
+  ],
+  "en": "daily_squats"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "requires",
+   "3"
+  ],
+  "en": "daily_run"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "6",
+   "successText"
+  ],
+  "en": "[Status recovery: stored] [+3 ability points] [Random box: opened]"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "7",
+   "name"
+  ],
+  "en": "Negotiate with the System"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "7",
+   "desc"
+  ],
+  "en": "Surely there's a way to do 50 push-ups instead."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "7",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "7",
+   "successText"
+  ],
+  "en": "[Request denied.] The window is noticeably colder than before."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "8",
+   "name"
+  ],
+  "en": "Sneak a nurse's pudding"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "8",
+   "desc"
+  ],
+  "en": "Every tray on the cart has one. Nobody will miss two."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "8",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "9",
+   "name"
+  ],
+  "en": "Charm the nurse into a discharge"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "9",
+   "desc"
+  ],
+  "en": "She wants him to stay one more night. You need him to stay zero more nights."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "9",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "9",
+   "successText"
+  ],
+  "en": "She signs the papers, and tells you to \"take it easy\". You have a 10 km run to do."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "10",
+   "name"
+  ],
+  "en": "Walk home"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "actions",
+   "10",
+   "requires",
+   "0"
+  ],
+  "en": "charm_nurse"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "rest",
+   "name"
+  ],
+  "en": "Nap in the spare bed"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "rest",
+   "desc"
+  ],
+  "en": "Nobody checks who's in it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "You sign yourself out and step into the corridor. The window follows you."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "walk_home"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "Home"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "A one-room apartment above a convenience store. Unpaid bills on the table, a calendar with nothing on it, and a fridge that hums louder than it cools."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Raid the fridge"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Leftover rice and a single sausage. A feast."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Find your hunter licence"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "E-rank, laminated, somewhere in this apartment. Probably."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "Under the bills: more bills."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "In the cereal box. Of course."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Check the hunter forums"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Top thread: \"Weakest hunter alive, AMA\". It's about him."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Head out"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "You lock the door behind you. The window is already waiting outside."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "head_out"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "The Street"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "A busy street of convenience stores and billboards. The biggest screen is showing gate news."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Free samples at the convenience store"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "The lady at the counter recognises you from yesterday. And the day before."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Read the gate news on a screen"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "\"New gate: opens at midnight. All available hunters report to the Association.\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Midnight. You'd better be done with the dailies by then."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Give a lost delivery rider directions"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "He's been circling the block for twenty minutes with someone's noodles."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Go to the Association"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "gate_news"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "completeText"
+  ],
+  "en": "You follow the crowd of hunters toward the Association building."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_association"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "Hunter Association"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "Marble floors, a reception desk, a long queue of hunters, and a ticket machine."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Take a number at the front desk"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Number 7,431. They're on 7,388. You could swear the receptionist looks like someone you used to be."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Report for the raid"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "\"E-rank? We'll put you at the back. Way at the back.\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "take_number"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "You're on tonight's raid. Way at the back."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Get your mana measured"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The crystal barely flickers. The examiner says \"huh\" and nothing else."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "The first gate opens"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "The clock on the wall strikes twelve."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "report_raid"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "Midnight. The gate opens, and the guard at the front looks at your T-shirt: \"No armor, no entry.\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Visit the smithy"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Someone in the queue mentions a smith two streets over who \"still makes things by hand, poor guy\"."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "first_gate"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "The gate is open, and the hunters in front of it are wearing real armor. You aren't."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "visit_smithy"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "The Penalty Zone"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "Sand, in every direction, under a red sky. Somewhere under your feet, something very long is moving. The window reads [PENALTY QUEST: Survive]."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Collect food"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Desert dates, a cactus fruit, and a water bottle someone clearly left on purpose."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Find a centipede"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "It finds you first."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Centipede"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Venom Bite"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "penalty_food"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "You pry a piece of shell off it as a souvenir."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "The sand swallows the centipede. The world folds back up around you."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "scenes",
+   "4",
+   "completeAny",
+   "0"
+  ],
+  "en": "fight_centipede"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "deadline",
+   "metBy",
+   "0"
+  ],
+  "en": "daily_pushups"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "deadline",
+   "metBy",
+   "1"
+  ],
+  "en": "daily_situps"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "deadline",
+   "metBy",
+   "2"
+  ],
+  "en": "daily_squats"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "daily_life",
+   "deadline",
+   "metBy",
+   "3"
+  ],
+  "en": "daily_run"
+ }
+]

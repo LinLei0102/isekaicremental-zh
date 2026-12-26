@@ -1,0 +1,4491 @@
+[
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "name"
+  ],
+  "en": "Claim the daily reward",
+  "zh": "领取每日奖励"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "desc"
+  ],
+  "en": "The window flashes gold: three rewards, all yours.",
+  "zh": "窗口闪过金光：三份奖励，全是你的。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "0"
+  ],
+  "en": "daily_pushups",
+  "zh": "daily_pushups"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "1"
+  ],
+  "en": "daily_situps",
+  "zh": "daily_situps"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "2"
+  ],
+  "en": "daily_squats",
+  "zh": "daily_squats"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "requires",
+   "3"
+  ],
+  "en": "daily_run",
+  "zh": "daily_run"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "claim_daily",
+   "successText"
+  ],
+  "en": "[Status recovery: stored] [+3 ability points] [Random box: opened]",
+  "zh": "[状态恢复：已入库] [+3 能力点] [随机宝箱：已开启]"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "name"
+  ],
+  "en": "Negotiate with the System",
+  "zh": "和系统讨价还价"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "desc"
+  ],
+  "en": "Surely there's a way to do 50 push-ups instead.",
+  "zh": "总归能商量成只做 50 个俯卧撑吧。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window",
+  "zh": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "negotiate_system",
+   "successText"
+  ],
+  "en": "[Request denied.] The window is noticeably colder than before.",
+  "zh": "[请求已驳回。] 窗口明显比刚才更冷了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "nurse_pudding",
+   "name"
+  ],
+  "en": "Sneak a nurse's pudding",
+  "zh": "顺走护士的布丁"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "nurse_pudding",
+   "desc"
+  ],
+  "en": "Every tray on the cart has one. Nobody will miss two.",
+  "zh": "推车上每份餐盘都配一个。少两个没人会发现。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "nurse_pudding",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window",
+  "zh": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "name"
+  ],
+  "en": "Charm the nurse into a discharge",
+  "zh": "哄护士办出院"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "desc"
+  ],
+  "en": "She wants him to stay one more night. You need him to stay zero more nights.",
+  "zh": "她想让他再住一晚，你需要他一晚也别再住。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "requires",
+   "0"
+  ],
+  "en": "read_system_window",
+  "zh": "read_system_window"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "charm_nurse",
+   "successText"
+  ],
+  "en": "She signs the papers, and tells you to \"take it easy\". You have a 10 km run to do.",
+  "zh": "她签了字，还叮嘱你「别太累」。你还有 10 公里要跑呢。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_home",
+   "name"
+  ],
+  "en": "Walk home",
+  "zh": "走回家"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_home",
+   "requires",
+   "0"
+  ],
+  "en": "charm_nurse",
+  "zh": "charm_nurse"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_fridge",
+   "name"
+  ],
+  "en": "Raid the fridge",
+  "zh": "翻冰箱"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_fridge",
+   "desc"
+  ],
+  "en": "Leftover rice and a single sausage. A feast.",
+  "zh": "剩饭加一根香肠。简直是盛宴。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "name"
+  ],
+  "en": "Find your hunter licence",
+  "zh": "找出猎人执照"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "desc"
+  ],
+  "en": "E-rank, laminated, somewhere in this apartment. Probably.",
+  "zh": "E级，塑封过，就在这屋里某个地方。大概。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "failText"
+  ],
+  "en": "Under the bills: more bills.",
+  "zh": "账单底下：还是账单。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "find_licence",
+   "successText"
+  ],
+  "en": "In the cereal box. Of course.",
+  "zh": "在麦片盒里。果然。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hunter_forums",
+   "name"
+  ],
+  "en": "Check the hunter forums",
+  "zh": "逛逛猎人论坛"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hunter_forums",
+   "desc"
+  ],
+  "en": "Top thread: \"Weakest hunter alive, AMA\". It's about him.",
+  "zh": "热帖：「在世最弱猎人，有问必答」。说的就是他。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "head_out",
+   "name"
+  ],
+  "en": "Head out",
+  "zh": "出门"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "head_out",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence",
+  "zh": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "free_samples",
+   "name"
+  ],
+  "en": "Free samples at the convenience store",
+  "zh": "便利店试吃"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "free_samples",
+   "desc"
+  ],
+  "en": "The lady at the counter recognises you from yesterday. And the day before.",
+  "zh": "柜台大姐认出你昨天来过。还有前天。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "gate_news",
+   "name"
+  ],
+  "en": "Read the gate news on a screen",
+  "zh": "看屏幕上的传送门新闻"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "gate_news",
+   "desc"
+  ],
+  "en": "\"New gate: opens at midnight. All available hunters report to the Association.\"",
+  "zh": "「新传送门：午夜开启。所有可用猎人前往协会报到。」"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "gate_news",
+   "successText"
+  ],
+  "en": "Midnight. You'd better be done with the dailies by then.",
+  "zh": "午夜。到时候每日任务最好已经做完了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "delivery_rider",
+   "name"
+  ],
+  "en": "Give a lost delivery rider directions",
+  "zh": "给迷路的外卖骑手指路"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "delivery_rider",
+   "desc"
+  ],
+  "en": "He's been circling the block for twenty minutes with someone's noodles.",
+  "zh": "他拎着别人的面在这条街绕了二十分钟了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_association",
+   "name"
+  ],
+  "en": "Go to the Association",
+  "zh": "前往协会"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_association",
+   "requires",
+   "0"
+  ],
+  "en": "gate_news",
+  "zh": "gate_news"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "take_number",
+   "name"
+  ],
+  "en": "Take a number at the front desk",
+  "zh": "在前台取号"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "take_number",
+   "desc"
+  ],
+  "en": "Number 7,431. They're on 7,388. You could swear the receptionist looks like someone you used to be.",
+  "zh": "7,431 号。现在叫到 7,388。你敢发誓，前台那位长得像从前的自己。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "name"
+  ],
+  "en": "Report for the raid",
+  "zh": "报到参加讨伐"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "desc"
+  ],
+  "en": "\"E-rank? We'll put you at the back. Way at the back.\"",
+  "zh": "「E级？排最后头。最、后、头。」"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "requires",
+   "0"
+  ],
+  "en": "take_number",
+  "zh": "take_number"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence",
+  "zh": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "report_raid",
+   "successText"
+  ],
+  "en": "You're on tonight's raid. Way at the back.",
+  "zh": "你被编进今晚的讨伐队。排在最后头。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "measure_mana",
+   "name"
+  ],
+  "en": "Get your mana measured",
+  "zh": "测魔力"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "measure_mana",
+   "desc"
+  ],
+  "en": "The crystal barely flickers. The examiner says \"huh\" and nothing else.",
+  "zh": "水晶几乎没亮。检测员「咦」了一声，再没别的话。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "name"
+  ],
+  "en": "The first gate opens",
+  "zh": "第一道传送门开启"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "desc"
+  ],
+  "en": "The clock on the wall strikes twelve.",
+  "zh": "墙上的钟敲了十二下。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "requires",
+   "0"
+  ],
+  "en": "report_raid",
+  "zh": "report_raid"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "first_gate",
+   "successText"
+  ],
+  "en": "Midnight. The gate opens, and the guard at the front looks at your T-shirt: \"No armor, no entry.\"",
+  "zh": "午夜。传送门开启，门口的守卫扫了眼你的 T 恤：「没穿护甲，不许进。」"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "visit_smithy",
+   "name"
+  ],
+  "en": "Visit the smithy",
+  "zh": "去铁匠铺"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "visit_smithy",
+   "desc"
+  ],
+  "en": "Someone in the queue mentions a smith two streets over who \"still makes things by hand, poor guy\".",
+  "zh": "队伍里有人提起两条街外有个铁匠，「居然还手工打铁，可怜人」。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "visit_smithy",
+   "requires",
+   "0"
+  ],
+  "en": "first_gate",
+  "zh": "first_gate"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "penalty_food",
+   "name"
+  ],
+  "en": "Collect food",
+  "zh": "收集食物"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "penalty_food",
+   "desc"
+  ],
+  "en": "Desert dates, a cactus fruit, and a water bottle someone clearly left on purpose.",
+  "zh": "椰枣、仙人掌果，还有一瓶明显是有人特意留下的水。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "name"
+  ],
+  "en": "Find a centipede",
+  "zh": "找蜈蚣"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "desc"
+  ],
+  "en": "It finds you first.",
+  "zh": "它先找到了你。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Centipede",
+  "zh": "巨型蜈蚣"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Venom Bite",
+  "zh": "毒牙撕咬"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "requires",
+   "0"
+  ],
+  "en": "penalty_food",
+  "zh": "penalty_food"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_centipede",
+   "successText"
+  ],
+  "en": "You pry a piece of shell off it as a souvenir.",
+  "zh": "你撬下一块甲壳当纪念品。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "meet_smith",
+   "name"
+  ],
+  "en": "Wake the smith",
+  "zh": "叫醒铁匠"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "meet_smith",
+   "desc"
+  ],
+  "en": "He jumps up shouting \"WE'RE OPEN\", then sees it's just you.",
+  "zh": "他猛地跳起来大喊“开门啦”，然后发现只有你一个人。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "meet_smith",
+   "successText"
+  ],
+  "en": "A customer? He has to sit down.",
+  "zh": "客人？他得先坐下来缓缓。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "name"
+  ],
+  "en": "Hear the smith out",
+  "zh": "听铁匠说完"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "desc"
+  ],
+  "en": "Hunters buy magic gear from big guilds now. Nobody wants steel made by hand.",
+  "zh": "现在猎人都去大公会买魔法装备了。没人要手工打的钢。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "requires",
+   "0"
+  ],
+  "en": "meet_smith",
+  "zh": "meet_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hear_smith",
+   "successText"
+  ],
+  "en": "He'll make you armor at cost, if you do the work.",
+  "zh": "只要你肯搭把手，他按成本价给你打一套护甲。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "sweep_forge",
+   "name"
+  ],
+  "en": "Sweep the forge",
+  "zh": "打扫铁匠铺"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "sweep_forge",
+   "desc"
+  ],
+  "en": "Twelve years of soot. You find three swords and a cat under it.",
+  "zh": "十二年的烟灰。灰底下翻出三把剑，还有一只猫。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "sweep_forge",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith",
+  "zh": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "work_bellows",
+   "name"
+  ],
+  "en": "Work the bellows",
+  "zh": "拉风箱"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "work_bellows",
+   "desc"
+  ],
+  "en": "The fire has to be just right. It's never just right.",
+  "zh": "火候得刚刚好。从来就没刚刚好过。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "work_bellows",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith",
+  "zh": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "smith_lunch",
+   "name"
+  ],
+  "en": "Share the smith's lunch",
+  "zh": "和铁匠一起吃午饭"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "smith_lunch",
+   "desc"
+  ],
+  "en": "Kimchi stew, enough for three. He hasn't had company for lunch in years.",
+  "zh": "泡菜汤，够三个人吃。他好些年没跟人一起吃午饭了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "smith_lunch",
+   "requires",
+   "0"
+  ],
+  "en": "hear_smith",
+  "zh": "hear_smith"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_scrapyard",
+   "name"
+  ],
+  "en": "Go to the scrapyard",
+  "zh": "去废铁场"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_scrapyard",
+   "requires",
+   "0"
+  ],
+  "en": "sweep_forge",
+  "zh": "sweep_forge"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "dig_scrap",
+   "name"
+  ],
+  "en": "Dig for scrap iron",
+  "zh": "翻找废铁"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "dig_scrap",
+   "desc"
+  ],
+  "en": "Anything that isn't rusted through.",
+  "zh": "只要没锈穿就行。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haggle_yard",
+   "name"
+  ],
+  "en": "Haggle with the yard owner",
+  "zh": "跟场主讨价还价"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haggle_yard",
+   "desc"
+  ],
+  "en": "He wants money. You have a sausage. You both make it work.",
+  "zh": "他要钱，你有一根香肠。俩人居然谈成了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fix_vending",
+   "name"
+  ],
+  "en": "Fix the old vending machine",
+  "zh": "修好旧自动售货机"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fix_vending",
+   "desc"
+  ],
+  "en": "Out of order since before you were born. One good kick, a bit of wiring, and it hands out energy drinks.",
+  "zh": "你出生前它就坏了。踹一脚、接几根线，它就吐能量饮料了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_scrap",
+   "name"
+  ],
+  "en": "Haul the scrap back",
+  "zh": "把废铁搬回去"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_scrap",
+   "requiresItem",
+   "0"
+  ],
+  "en": "scrap_iron",
+  "zh": "scrap_iron"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_coal",
+   "name"
+  ],
+  "en": "Haul coal",
+  "zh": "搬煤"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "haul_coal",
+   "desc"
+  ],
+  "en": "From the basement, one bucket at a time. The smith says it builds character.",
+  "zh": "从地下室一桶一桶拎上来。铁匠说这磨炼心性。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "temper_steel",
+   "name"
+  ],
+  "en": "Learn to temper steel",
+  "zh": "学淬钢"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "temper_steel",
+   "desc"
+  ],
+  "en": "Heat, hammer, quench, repeat. Mostly repeat.",
+  "zh": "加热、捶打、淬火、重复。主要是重复。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "temper_steel",
+   "successText"
+  ],
+  "en": "The smith nods. That's the most praise you'll get.",
+  "zh": "铁匠点点头。这就是你能得到的最高评价了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_armor",
+   "name"
+  ],
+  "en": "Forge iron armor",
+  "zh": "锻造铁甲"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_armor",
+   "requires",
+   "0"
+  ],
+  "en": "temper_steel",
+  "zh": "temper_steel"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_armor",
+   "successText"
+  ],
+  "en": "Heavy, plain, and it fits. \"No armor, no entry\" isn't a problem any more.",
+  "zh": "又沉又素，但合身。「无甲不得入内」再也不是问题了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_blade",
+   "name"
+  ],
+  "en": "Forge an iron blade",
+  "zh": "锻造铁剑"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forge_iron_blade",
+   "requires",
+   "0"
+  ],
+  "en": "temper_steel",
+  "zh": "temper_steel"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "name"
+  ],
+  "en": "Reinforce the armor with shells",
+  "zh": "用甲壳加固护甲"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "desc"
+  ],
+  "en": "Centipede shell is lighter than steel and twice as hard. The smith wants to know where you got it.",
+  "zh": "蜈蚣甲比钢轻，硬度还翻倍。铁匠很想知道你从哪儿弄来的。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "requiresItem",
+   "0"
+  ],
+  "en": "iron_armor",
+  "zh": "iron_armor"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "reinforce_armor",
+   "successText"
+  ],
+  "en": "You tell him \"a desert\". He decides not to ask again.",
+  "zh": "你告诉他「沙漠」。他决定不再追问。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hone_blade",
+   "name"
+  ],
+  "en": "Hone the blade with shells",
+  "zh": "用甲壳开刃"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hone_blade",
+   "desc"
+  ],
+  "en": "A shell edge on a steel blade. It cuts through armor like it's paper.",
+  "zh": "钢刃嵌上甲壳锋边，切护甲跟切纸似的。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hone_blade",
+   "requiresItem",
+   "0"
+  ],
+  "en": "iron_blade",
+  "zh": "iron_blade"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_station",
+   "name"
+  ],
+  "en": "Walk to the subway station",
+  "zh": "走向地铁站"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_station",
+   "requires",
+   "0"
+  ],
+  "en": "forge_iron_armor",
+  "zh": "forge_iron_armor"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_kiosk",
+   "name"
+  ],
+  "en": "Raid the abandoned kiosk",
+  "zh": "搜刮废弃小卖部"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "raid_kiosk",
+   "desc"
+  ],
+  "en": "Everyone evacuated. They left the kimbap.",
+  "zh": "人都撤了，紫菜包饭留下了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "push_crowd",
+   "name"
+  ],
+  "en": "Push through the evacuated crowd",
+  "zh": "挤过疏散人群"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "push_crowd",
+   "desc"
+  ],
+  "en": "Half of them are filming. The other half are filming each other filming.",
+  "zh": "一半人在拍，另一半在拍别人拍。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "name"
+  ],
+  "en": "Talk your way past the guard",
+  "zh": "说动守卫放行"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "desc"
+  ],
+  "en": "\"E-rank. With armor. Fine, go, it's your funeral.\"",
+  "zh": "「E级，还穿着甲。行吧，进去吧，出了事你自己负责。」"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "requires",
+   "0"
+  ],
+  "en": "push_crowd",
+  "zh": "push_crowd"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "talk_guard",
+   "requiresItem",
+   "0"
+  ],
+  "en": "hunter_licence",
+  "zh": "hunter_licence"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "enter_subway_gate",
+   "name"
+  ],
+  "en": "Enter the subway gate",
+  "zh": "进入地铁传送门"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "enter_subway_gate",
+   "requires",
+   "0"
+  ],
+  "en": "talk_guard",
+  "zh": "talk_guard"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "name"
+  ],
+  "en": "Clear the platform",
+  "zh": "清空站台"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "desc"
+  ],
+  "en": "Goblins. In the subway. Waiting for a train like everyone else.",
+  "zh": "哥布林。在地铁里。跟其他人一样乖乖等车。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "enemy",
+   "name"
+  ],
+  "en": "Subway Goblins",
+  "zh": "地铁哥布林"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Rusty Shiv",
+  "zh": "生锈短刀"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_platform",
+   "successText"
+  ],
+  "en": "The last goblin falls onto the tracks. Mind the gap.",
+  "zh": "最后一只哥布林栽到轨道上。请注意站台间隙。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "lost_and_found",
+   "name"
+  ],
+  "en": "Search the lost and found",
+  "zh": "翻翻失物招领"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "lost_and_found",
+   "desc"
+  ],
+  "en": "Umbrellas, a single glove, and something red and fizzy.",
+  "zh": "一堆雨伞、一只手套，还有个红彤彤冒泡的东西。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "lost_and_found",
+   "requires",
+   "0"
+  ],
+  "en": "fight_platform",
+  "zh": "fight_platform"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_tracks",
+   "name"
+  ],
+  "en": "Walk the tracks",
+  "zh": "沿轨道前行"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "walk_tracks",
+   "requires",
+   "0"
+  ],
+  "en": "fight_platform",
+  "zh": "fight_platform"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "third_rail",
+   "name"
+  ],
+  "en": "Mind the third rail",
+  "zh": "当心第三轨"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "third_rail",
+   "desc"
+  ],
+  "en": "It's still live. You'd rather you hadn't found out how.",
+  "zh": "还通着电。你宁愿没亲自试出来。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "name"
+  ],
+  "en": "Old acquaintances",
+  "zh": "老熟人"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "desc"
+  ],
+  "en": "Rats. Of course it's rats. They seem to recognise you.",
+  "zh": "老鼠。果然是老鼠。它们好像还认得你。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "enemy",
+   "name"
+  ],
+  "en": "Tunnel Rats",
+  "zh": "隧道鼠"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Filthy Bite",
+  "zh": "污秽撕咬"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail",
+  "zh": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_tunnel_rats",
+   "successText"
+  ],
+  "en": "Word gets around, even in a different world.",
+  "zh": "消息传得真快，换个世界也一样。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "mine_mana_stones",
+   "name"
+  ],
+  "en": "Mine a mana stone vein",
+  "zh": "开采魔力石矿脉"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "mine_mana_stones",
+   "desc"
+  ],
+  "en": "The Association pays well for these. So does a certain healer.",
+  "zh": "协会收这个给钱很爽快。某位治疗师也是。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "mine_mana_stones",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail",
+  "zh": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "name"
+  ],
+  "en": "Forage glowing mushrooms",
+  "zh": "采发光蘑菇"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "desc"
+  ],
+  "en": "Some glow green, some glow purple. The purple ones taste like batteries.",
+  "zh": "有发绿光的，有发紫光的。紫的尝起来像电池。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "requires",
+   "0"
+  ],
+  "en": "third_rail",
+  "zh": "third_rail"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "forage_mushrooms",
+   "failText"
+  ],
+  "en": "Purple. You spit it out.",
+  "zh": "紫的。你一口吐了出来。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "name"
+  ],
+  "en": "Find the maintenance room",
+  "zh": "找检修室"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "desc"
+  ],
+  "en": "Every tunnel has one, with a map on the wall.",
+  "zh": "每条隧道都有一间，墙上挂着地图。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "requires",
+   "0"
+  ],
+  "en": "fight_tunnel_rats",
+  "zh": "fight_tunnel_rats"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "failText"
+  ],
+  "en": "A broom closet. A second broom closet.",
+  "zh": "扫帚间。还是扫帚间。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "maintenance_room",
+   "successText"
+  ],
+  "en": "A map, a kettle, and a calendar from twelve years ago.",
+  "zh": "一张地图、一把水壶，还有十二年前的挂历。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "follow_map",
+   "name"
+  ],
+  "en": "Follow the map",
+  "zh": "按地图走"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "follow_map",
+   "requires",
+   "0"
+  ],
+  "en": "maintenance_room",
+  "zh": "maintenance_room"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "name"
+  ],
+  "en": "The subway boss",
+  "zh": "地铁头目"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "desc"
+  ],
+  "en": "He wants to see your ticket. You don't have one.",
+  "zh": "他要查你的车票。你没有。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "enemy",
+   "name"
+  ],
+  "en": "Gate Conductor",
+  "zh": "闸口列车长"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Ticket Punch",
+  "zh": "剪票夹击"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "enemy",
+   "abilities",
+   "1",
+   "name"
+  ],
+  "en": "Doors Closing",
+  "zh": "车门关闭"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_conductor",
+   "successText"
+  ],
+  "en": "Fare dodged. The Association will want to hear about this.",
+  "zh": "逃票成功。协会肯定想听听这事。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ask_double",
+   "name"
+  ],
+  "en": "Ask about the double dungeon",
+  "zh": "打听双重地下城"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ask_double",
+   "desc"
+  ],
+  "en": "A D-rank gate nobody wants: three parties went in, and they all came back... different.",
+  "zh": "没人愿意接的D级传送门：三支小队进去，出来时都……不太一样了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "incident_reports",
+   "name"
+  ],
+  "en": "Read the incident reports",
+  "zh": "翻阅事故报告"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "incident_reports",
+   "desc"
+  ],
+  "en": "\"Do not look at the statues.\" \"Do not NOT look at the statues.\" Very helpful.",
+  "zh": "「不要看雕像。」「不要不看雕像。」真是帮了大忙。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "name"
+  ],
+  "en": "Recruit a nervous healer",
+  "zh": "招募紧张的治疗师"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "desc"
+  ],
+  "en": "She's an E-rank too, and she wants paying up front. In mana stones.",
+  "zh": "她也是 E级，还要求先付钱，用魔力石结。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "requires",
+   "0"
+  ],
+  "en": "ask_double",
+  "zh": "ask_double"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "auraName"
+  ],
+  "en": "The Healer",
+  "zh": "治疗者"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_healer",
+   "successText"
+  ],
+  "en": "She joins. She'll patch you up as you go.",
+  "zh": "她入队了，一路上会顺手给你补伤。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "name"
+  ],
+  "en": "Recruit a veteran",
+  "zh": "招募老手"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "desc"
+  ],
+  "en": "A C-rank with a shield the size of a door, who only came in to use the bathroom.",
+  "zh": "一位 C级，扛着门板大的盾，本来只是进来借个厕所。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "requires",
+   "0"
+  ],
+  "en": "ask_double",
+  "zh": "ask_double"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "auraName"
+  ],
+  "en": "The Veteran",
+  "zh": "老兵"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "recruit_veteran",
+   "successText"
+  ],
+  "en": "He joins \"for one dungeon, tops\". He'll take the hits meant for you.",
+  "zh": "他答应「最多跟这一个副本」。冲你来的攻击，他替你扛。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "eat_canteen",
+   "name"
+  ],
+  "en": "Eat at the hunters' canteen",
+  "zh": "在猎人食堂吃饭"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "eat_canteen",
+   "desc"
+  ],
+  "en": "Hunters eat for free. E-ranks pay in mana stones.",
+  "zh": "猎人免费用餐，E级得拿魔石买单。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ride_bus",
+   "name"
+  ],
+  "en": "Ride the bus to the gate",
+  "zh": "坐大巴去传送门"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ride_bus",
+   "requires",
+   "0"
+  ],
+  "en": "recruit_healer",
+  "zh": "recruit_healer"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "ride_bus",
+   "requires",
+   "1"
+  ],
+  "en": "recruit_veteran",
+  "zh": "recruit_veteran"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_first_room",
+   "name"
+  ],
+  "en": "Clear the first room",
+  "zh": "清掉第一个房间"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_first_room",
+   "desc"
+  ],
+  "en": "Bats. A lot of them.",
+  "zh": "蝙蝠。一大堆。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_first_room",
+   "enemy",
+   "name"
+  ],
+  "en": "Cave Bats",
+  "zh": "洞穴蝙蝠"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "party_rations",
+   "name"
+  ],
+  "en": "Share the party's rations",
+  "zh": "分队伍的口粮"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "party_rations",
+   "desc"
+  ],
+  "en": "Rice balls from the healer, jerky from the veteran.",
+  "zh": "治疗师带了饭团，老手带了肉干。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "party_rations",
+   "requires",
+   "0"
+  ],
+  "en": "recruit_healer",
+  "zh": "recruit_healer"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "name"
+  ],
+  "en": "Argue about turning back",
+  "zh": "争论要不要折返"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "desc"
+  ],
+  "en": "The veteran wants to leave. The healer wants to leave. You want to see what's behind the door.",
+  "zh": "老手想撤，治疗师也想撤。你想看看门后面是什么。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "requires",
+   "0"
+  ],
+  "en": "fight_first_room",
+  "zh": "fight_first_room"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "argue_turn_back",
+   "successText"
+  ],
+  "en": "Nobody leaves. Nobody's happy about it.",
+  "zh": "谁也没走。谁也不高兴。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_deeper",
+   "name"
+  ],
+  "en": "Go deeper",
+  "zh": "继续深入"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "go_deeper",
+   "requires",
+   "0"
+  ],
+  "en": "argue_turn_back",
+  "zh": "argue_turn_back"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "read_rules",
+   "name"
+  ],
+  "en": "Read the rules carved on the wall",
+  "zh": "读墙上刻的规矩"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "read_rules",
+   "desc"
+  ],
+  "en": "Rule 1: Worship god. Rule 2: Praise god. Rule 3: Prove your faith. The other rules are worn away.",
+  "zh": "第一条：敬神。第二条：赞神。第三条：证明你的信仰。其余条目都磨平了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "bow_statues",
+   "name"
+  ],
+  "en": "Bow to the statues",
+  "zh": "向石像鞠躬"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "bow_statues",
+   "desc"
+  ],
+  "en": "You bow. The statues don't. One of them turns its head.",
+  "zh": "你鞠了一躬。石像没动。其中一尊转过了头。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "bow_statues",
+   "requires",
+   "0"
+  ],
+  "en": "read_rules",
+  "zh": "read_rules"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "name"
+  ],
+  "en": "Survive the moving statues",
+  "zh": "在会动的石像下活下来"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "desc"
+  ],
+  "en": "The moment you blink, they're closer.",
+  "zh": "你一眨眼，它们就近了一截。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "enemy",
+   "name"
+  ],
+  "en": "Moving Statues",
+  "zh": "活动石像"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "requires",
+   "0"
+  ],
+  "en": "bow_statues",
+  "zh": "bow_statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statues",
+   "successText"
+  ],
+  "en": "The statues crumble. The smiling one at the back keeps smiling.",
+  "zh": "雕像碎成一地。后面那尊笑着的还在笑。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "name"
+  ],
+  "en": "Find the hidden door",
+  "zh": "找暗门"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "desc"
+  ],
+  "en": "The statues were all facing one wall. You check that wall.",
+  "zh": "石像全都朝着同一面墙。你去查那面墙。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "requires",
+   "0"
+  ],
+  "en": "fight_statues",
+  "zh": "fight_statues"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "hidden_door",
+   "failText"
+  ],
+  "en": "Solid stone. Smiling, solid stone.",
+  "zh": "实心石头。还在笑的实心石头。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "through_door",
+   "name"
+  ],
+  "en": "Through the hidden door",
+  "zh": "穿过暗门"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "through_door",
+   "requires",
+   "0"
+  ],
+  "en": "hidden_door",
+  "zh": "hidden_door"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_offerings",
+   "name"
+  ],
+  "en": "Take the altar's offerings",
+  "zh": "拿走祭坛上的供品"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_offerings",
+   "desc"
+  ],
+  "en": "Fruit, rice cakes, honey. A lot of it, and none of it is yours.",
+  "zh": "水果、米糕、蜂蜜，堆得不少，没一样是你的。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_offerings",
+   "successText"
+  ],
+  "en": "The statue on the throne opens its eyes. It saw that.",
+  "zh": "王座上的巨像睁开了眼。它看见了。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_puzzle",
+   "name"
+  ],
+  "en": "Solve the altar puzzle",
+  "zh": "解开祭坛谜题"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_puzzle",
+   "desc"
+  ],
+  "en": "Three stone tablets, three slots, one right answer and a lot of wrong ones.",
+  "zh": "三块石板、三个凹槽，一个正确答案和一大堆错误答案。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "altar_puzzle",
+   "failText"
+  ],
+  "en": "The room shakes. The statue doesn't open its eyes. Yet.",
+  "zh": "屋子晃了晃。巨像没睁眼。暂时没有。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "name"
+  ],
+  "en": "Hold the line for the party",
+  "zh": "替队伍顶住"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "desc"
+  ],
+  "en": "The puzzle woke up every statue in the room. Your party needs time to get the door open.",
+  "zh": "机关惊醒了屋里所有石像。队友需要时间把门打开。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "enemy",
+   "name"
+  ],
+  "en": "Statue Swarm",
+  "zh": "石像群"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_hold_line",
+   "requires",
+   "0"
+  ],
+  "en": "altar_puzzle",
+  "zh": "altar_puzzle"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "face_statue",
+   "name"
+  ],
+  "en": "Face the statue",
+  "zh": "直面巨像"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "face_statue",
+   "requires",
+   "0"
+  ],
+  "en": "fight_hold_line",
+  "zh": "fight_hold_line"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "name"
+  ],
+  "en": "The statue boss",
+  "zh": "神像首领"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "desc"
+  ],
+  "en": "It's taller than the room should allow, and its eyes are glowing.",
+  "zh": "它高得超出了这间屋子的容纳极限，双眼泛着光。"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "enemy",
+   "name"
+  ],
+  "en": "The Smiling Statue",
+  "zh": "微笑神像"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Crushing Palm",
+  "zh": "碾压掌"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "enemy",
+   "abilities",
+   "1",
+   "name"
+  ],
+  "en": "Eye Beam",
+  "zh": "眼部射线"
+ },
+ {
+  "path": [
+   "content",
+   "actions",
+   "fight_statue_boss",
+   "successText"
+  ],
+  "en": "Somewhere far away, a window opens above a hospital bed: [Player registration complete].",
+  "zh": "很远的地方，一张病床上方浮出一扇窗口：[玩家注册完成]。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "name"
+  ],
+  "en": "Rat Problem",
+  "zh": "老鼠之患"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "acts",
+   "0"
+  ],
+  "en": "sewers",
+  "zh": "sewers"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "giver"
+  ],
+  "en": "The Goddess",
+  "zh": "女神"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "pitch"
+  ],
+  "en": "\"Rats in a sewer, a timeless classic. The \"Hero\" of that story decided such a task was beneath him, demanded 10 different \"cheat skills\", and then ran off to kill the Demon King or whatever.\"",
+  "zh": "“下水道里的老鼠，永恒的经典。那个故事里的「勇者」觉得这种活儿有失身份，张口要了 10 种「作弊技能」，接着就跑去打魔王还是干什么了。”"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "The rat behind the rats",
+  "zh": "老鼠背后的老鼠"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Somebody has been feeding that giant rat something: find out who.",
+  "zh": "一直有人在喂那只巨鼠：查清是谁。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "0",
+   "condition",
+   "actions",
+   "0"
+  ],
+  "en": "convince_scientist",
+  "zh": "convince_scientist"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "name"
+  ],
+  "en": "Pest control, no breaks",
+  "zh": "除害不休息"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "desc"
+  ],
+  "en": "Beat the giant rat without resting by the campfire and without the gear from the weapon search.",
+  "zh": "不在篝火旁休息、也不拿搜寻武器所得的装备，击败巨鼠。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "condition",
+   "notActions",
+   "0"
+  ],
+  "en": "collect_gear",
+  "zh": "collect_gear"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "rat_problem",
+   "objectives",
+   "1",
+   "condition",
+   "actions",
+   "0"
+  ],
+  "en": "fight_giant_rat",
+  "zh": "fight_giant_rat"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "name"
+  ],
+  "en": "The Front Desk",
+  "zh": "前台"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "acts",
+   "0"
+  ],
+  "en": "guild",
+  "zh": "guild"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "giver"
+  ],
+  "en": "The Goddess",
+  "zh": "女神"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem",
+  "zh": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "pitch"
+  ],
+  "en": "\"The guild receptionist quit to go adventuring. Today a newbie with absurd stats walks in, and somebody has to gasp at them: cover her shift. No fighting, just people which honestly might be worse.\"",
+  "zh": "“公会前台辞职去冒险了。今天偏偏来了个属性离谱的新人，总得有人替她倒吸一口凉气：顶她的班吧。不用打架，只要应付人——说实话这可能更糟。”"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "Decaf shift",
+  "zh": "无咖啡因值班"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Get through the whole shift without a single coffee: no brewing, no Gerald.",
+  "zh": "整个班次一口咖啡都不碰：不煮咖啡，也不找杰拉尔德。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "0"
+  ],
+  "en": "brew_coffee",
+  "zh": "brew_coffee"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "front_desk",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "1"
+  ],
+  "en": "gerald_refill",
+  "zh": "gerald_refill"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "name"
+  ],
+  "en": "The Entrance Exam",
+  "zh": "入学考试"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "acts",
+   "0"
+  ],
+  "en": "academy",
+  "zh": "academy"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "giver"
+  ],
+  "en": "The Goddess",
+  "zh": "女神"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem",
+  "zh": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "pitch"
+  ],
+  "en": "\"A boy with more mana than a small sun is supposed to take a magic academy's entrance exam and shatter their measuring crystal. He wants a 'normal school life' instead: go break the crystal for him.\"",
+  "zh": "“一个魔力比小太阳还多的少年，按剧本该去魔法学院参加入学考试，把测量水晶撑碎。他却想过「普通校园生活」：替他把水晶弄碎吧。”"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "Top of the class",
+  "zh": "全班第一"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "entrance_exam",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Pass the whole exam in under 5 minutes 30 seconds.",
+  "zh": "在 5 分 30 秒内通过全部考试。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "name"
+  ],
+  "en": "Goblin Season",
+  "zh": "哥布林季"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "acts",
+   "0"
+  ],
+  "en": "village",
+  "zh": "village"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "giver"
+  ],
+  "en": "The Goddess",
+  "zh": "女神"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem",
+  "zh": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "pitch"
+  ],
+  "en": "\"Starter village, goblin raid, a hero who saves everyone and finds his calling. Except this hero opened a café instead: you know the drill.\"",
+  "zh": "“新手村、哥布林袭村、救下所有人并找到使命的勇者。只不过这位勇者开了家咖啡馆：老套路，你懂的。”"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "No rest for the brave",
+  "zh": "勇者无暇歇息"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Hold the village without resting at the inn or behind the barricade. Bandaging up before the duel is fair: the chieftain insists.",
+  "zh": "不在旅店、也不在路障后休息，守住村子。决斗前包扎一下不算违规：首领坚持要你包。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "condition",
+   "noRestAt",
+   "0"
+  ],
+  "en": "village_gate",
+  "zh": "village_gate"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "goblin_season",
+   "objectives",
+   "0",
+   "condition",
+   "noRestAt",
+   "1"
+  ],
+  "en": "night_raid",
+  "zh": "night_raid"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "name"
+  ],
+  "en": "Solo Skilling",
+  "zh": "独自练级"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "acts",
+   "0"
+  ],
+  "en": "daily_life",
+  "zh": "daily_life"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "acts",
+   "1"
+  ],
+  "en": "smithy_subway",
+  "zh": "smithy_subway"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "acts",
+   "2"
+  ],
+  "en": "double_dungeon",
+  "zh": "double_dungeon"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "giver"
+  ],
+  "en": "The Goddess",
+  "zh": "女神"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "pitch"
+  ],
+  "en": "\"The weakest hunter in the world woke up with a System that gives him a daily workout. He refuses to do a single push-up, so the penalty zone keeps eating him. Do his dailies, get him some armor and get him through the dungeon that's supposed to make him the strongest.\"",
+  "zh": "“全世界最弱的猎人一觉醒来，多了个逼他每天锻炼的系统。他一个俯卧撑都不肯做，惩罚区便一遍遍把他吞掉。替他做完每日任务、给他弄身护甲，再带他闯过那座本该让他变成最强的地下城。”"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "completeText"
+  ],
+  "en": "\"He's still asleep, but the System seems happy and his stats are through the roof. You're welcome, I guess.\"",
+  "zh": "“他还在睡，不过系统看着挺满意，属性直接冲上天了。不用谢，大概吧。”"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "name"
+  ],
+  "en": "Cardio is for the weak",
+  "zh": "有氧是弱者的事"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "desc"
+  ],
+  "en": "Clear the quest without doing a single daily exercise. The penalty zone will have opinions.",
+  "zh": "一次每日锻炼都不做就完成任务。惩罚区对此肯定有意见。"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "0"
+  ],
+  "en": "daily_pushups",
+  "zh": "daily_pushups"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "1"
+  ],
+  "en": "daily_situps",
+  "zh": "daily_situps"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "2"
+  ],
+  "en": "daily_squats",
+  "zh": "daily_squats"
+ },
+ {
+  "path": [
+   "content",
+   "quests",
+   "solo_skilling",
+   "objectives",
+   "0",
+   "condition",
+   "notActions",
+   "3"
+  ],
+  "en": "daily_run",
+  "zh": "daily_run"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health",
+   "name"
+  ],
+  "en": "Sturdier Body",
+  "zh": "结实身躯"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health",
+   "desc"
+  ],
+  "en": "A small touch-up on your body. Nothing fancy, the budget is tight.",
+  "zh": "给身体做了点小修补。别想太花哨，预算紧。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage",
+   "name"
+  ],
+  "en": "Stronger Arms",
+  "zh": "更有力的手臂"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage",
+   "desc"
+  ],
+  "en": "Your hits land a little harder. The goddess calls it \"an investment\".",
+  "zh": "打人稍微更疼了点。女神管这叫“投资”。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_slot",
+   "name"
+  ],
+  "en": "Extra Skill Slot",
+  "zh": "额外技能栏"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_slot",
+   "desc"
+  ],
+  "en": "Room for one more skill. Paperwork was filed in triplicate.",
+  "zh": "能多装一个技能。申请表一式三份，都盖好章了。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str",
+   "name"
+  ],
+  "en": "Minor Strength Blessing",
+  "zh": "初级力量祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str",
+   "desc"
+  ],
+  "en": "Increases Strength by 1 per level.",
+  "zh": "每级力量 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex",
+   "name"
+  ],
+  "en": "Minor Dexterity Blessing",
+  "zh": "初级敏捷祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex",
+   "desc"
+  ],
+  "en": "Increases Dexterity by 1 per level.",
+  "zh": "每级敏捷 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con",
+   "name"
+  ],
+  "en": "Minor Constitution Blessing",
+  "zh": "初级体质祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con",
+   "desc"
+  ],
+  "en": "Increases Constitution by 1 per level.",
+  "zh": "每级体质 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int",
+   "name"
+  ],
+  "en": "Minor Intelligence Blessing",
+  "zh": "初级智力祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int",
+   "desc"
+  ],
+  "en": "Increases Intelligence by 1 per level.",
+  "zh": "每级智力 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis",
+   "name"
+  ],
+  "en": "Minor Wisdom Blessing",
+  "zh": "初级智慧祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis",
+   "desc"
+  ],
+  "en": "Increases Wisdom by 1 per level.",
+  "zh": "每级智慧 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha",
+   "name"
+  ],
+  "en": "Minor Charisma Blessing",
+  "zh": "初级魅力祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha",
+   "desc"
+  ],
+  "en": "Increases Charisma by 1 per level.",
+  "zh": "每级魅力 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck",
+   "name"
+  ],
+  "en": "Minor Luck Blessing",
+  "zh": "初级幸运祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck",
+   "desc"
+  ],
+  "en": "Increases Luck by 1 per level.",
+  "zh": "每级幸运 +1。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health_2",
+   "name"
+  ],
+  "en": "Hunter's Body",
+  "zh": "猎人之躯"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health_2",
+   "desc"
+  ],
+  "en": "A proper upgrade this time. The goddess got a bonus for the last job.",
+  "zh": "这回总算像样升级了。上一单干得漂亮，女神拿了奖金。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_health_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage_2",
+   "name"
+  ],
+  "en": "Hunter's Arms",
+  "zh": "猎人之臂"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage_2",
+   "desc"
+  ],
+  "en": "Hits that would make a System proud.",
+  "zh": "连系统看了都会自豪的拳头。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_damage_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str_2",
+   "name"
+  ],
+  "en": "Strength Blessing",
+  "zh": "力量祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str_2",
+   "desc"
+  ],
+  "en": "Increases Strength by 2 per level.",
+  "zh": "每级力量 +2。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_str_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex_2",
+   "name"
+  ],
+  "en": "Dexterity Blessing",
+  "zh": "敏捷祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex_2",
+   "desc"
+  ],
+  "en": "Increases Dexterity by 2 per level.",
+  "zh": "每级敏捷 +2。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_dex_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con_2",
+   "name"
+  ],
+  "en": "Constitution Blessing",
+  "zh": "体质祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con_2",
+   "desc"
+  ],
+  "en": "Increases Constitution by 2 per level.",
+  "zh": "每级体质 +2。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_con_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int_2",
+   "name"
+  ],
+  "en": "Intelligence Blessing",
+  "zh": "智力祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int_2",
+   "desc"
+  ],
+  "en": "Increases Intelligence by 2 per level.",
+  "zh": "每级智力 +2。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_int_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis_2",
+   "name"
+  ],
+  "en": "Wisdom Blessing",
+  "zh": "智慧祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis_2",
+   "desc"
+  ],
+  "en": "Increases Wisdom by 2 per level.",
+  "zh": "每级智慧 +2。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_wis_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha_2",
+   "name"
+  ],
+  "en": "Charisma Blessing",
+  "zh": "魅力祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha_2",
+   "desc"
+  ],
+  "en": "Increases Charisma by 2 per level.",
+  "zh": "每级提升 2 点魅力。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_cha_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck_2",
+   "name"
+  ],
+  "en": "Luck Blessing",
+  "zh": "幸运祝福"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck_2",
+   "desc"
+  ],
+  "en": "Increases Luck by 2 per level.",
+  "zh": "每级提升 2 点幸运。"
+ },
+ {
+  "path": [
+   "content",
+   "perks",
+   "blessing_luck_2",
+   "unlock",
+   "quests",
+   "0"
+  ],
+  "en": "solo_skilling",
+  "zh": "solo_skilling"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "sewer_born",
+   "skills",
+   "0"
+  ],
+  "en": "strong_stomach",
+  "zh": "strong_stomach"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "sewer_born",
+   "skills",
+   "1"
+  ],
+  "en": "thick_skin",
+  "zh": "thick_skin"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "sewer_born",
+   "skills",
+   "2"
+  ],
+  "en": "sewer_walker",
+  "zh": "sewer_walker"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "trapper",
+   "skills",
+   "0"
+  ],
+  "en": "handy",
+  "zh": "handy"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "trapper",
+   "skills",
+   "1"
+  ],
+  "en": "light_feet",
+  "zh": "light_feet"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "trapper",
+   "skills",
+   "2"
+  ],
+  "en": "gatherer",
+  "zh": "gatherer"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "fire_blast",
+   "skills",
+   "0"
+  ],
+  "en": "ember",
+  "zh": "ember"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "fire_blast",
+   "skills",
+   "1"
+  ],
+  "en": "focused",
+  "zh": "focused"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "fire_blast",
+   "skills",
+   "2"
+  ],
+  "en": "studious",
+  "zh": "studious"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "silver_tongue",
+   "skills",
+   "0"
+  ],
+  "en": "smooth_talker",
+  "zh": "smooth_talker"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "silver_tongue",
+   "skills",
+   "1"
+  ],
+  "en": "street_smart",
+  "zh": "street_smart"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "silver_tongue",
+   "skills",
+   "2"
+  ],
+  "en": "gambler",
+  "zh": "gambler"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "jack_of_all_trades",
+   "skills",
+   "0"
+  ],
+  "en": "village_defender",
+  "zh": "village_defender"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "jack_of_all_trades",
+   "skills",
+   "1"
+  ],
+  "en": "prodigy",
+  "zh": "prodigy"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "jack_of_all_trades",
+   "skills",
+   "2"
+  ],
+  "en": "customer_service_smile",
+  "zh": "customer_service_smile"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "0"
+  ],
+  "en": "push_up_pro",
+  "zh": "push_up_pro"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "1"
+  ],
+  "en": "iron_core",
+  "zh": "iron_core"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "2"
+  ],
+  "en": "leg_day",
+  "zh": "leg_day"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "daily_grind",
+   "skills",
+   "3"
+  ],
+  "en": "runners_high",
+  "zh": "runners_high"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "survivalist",
+   "skills",
+   "0"
+  ],
+  "en": "desert_forager",
+  "zh": "desert_forager"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "survivalist",
+   "skills",
+   "1"
+  ],
+  "en": "strong_stomach",
+  "zh": "strong_stomach"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "survivalist",
+   "skills",
+   "2"
+  ],
+  "en": "fire_starter",
+  "zh": "fire_starter"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "armorer",
+   "skills",
+   "0"
+  ],
+  "en": "forge_hand",
+  "zh": "forge_hand"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "armorer",
+   "skills",
+   "1"
+  ],
+  "en": "tinkerer",
+  "zh": "tinkerer"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "armorer",
+   "skills",
+   "2"
+  ],
+  "en": "handy",
+  "zh": "handy"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "bug_hunter",
+   "skills",
+   "0"
+  ],
+  "en": "centipede_hunter",
+  "zh": "centipede_hunter"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "bug_hunter",
+   "skills",
+   "1"
+  ],
+  "en": "lab_rat",
+  "zh": "lab_rat"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "bug_hunter",
+   "skills",
+   "2"
+  ],
+  "en": "pest_control",
+  "zh": "pest_control"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "weakest_no_more",
+   "skills",
+   "0"
+  ],
+  "en": "daily_grind",
+  "zh": "daily_grind"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "weakest_no_more",
+   "skills",
+   "1"
+  ],
+  "en": "self_made_hunter",
+  "zh": "self_made_hunter"
+ },
+ {
+  "path": [
+   "content",
+   "recipes",
+   "weakest_no_more",
+   "skills",
+   "2"
+  ],
+  "en": "exterminator",
+  "zh": "exterminator"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "basic",
+   "name"
+  ],
+  "en": "Resource",
+  "zh": "材料"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "common",
+   "name"
+  ],
+  "en": "Common",
+  "zh": "普通"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "uncommon",
+   "name"
+  ],
+  "en": "Uncommon",
+  "zh": "精良"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "rare",
+   "name"
+  ],
+  "en": "Rare",
+  "zh": "稀有"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "epic",
+   "name"
+  ],
+  "en": "Epic",
+  "zh": "史诗"
+ },
+ {
+  "path": [
+   "content",
+   "rarities",
+   "legendary",
+   "name"
+  ],
+  "en": "Legendary",
+  "zh": "传说"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "str"
+  ],
+  "en": "Strength",
+  "zh": "力量"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "dex"
+  ],
+  "en": "Dexterity",
+  "zh": "敏捷"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "con"
+  ],
+  "en": "Constitution",
+  "zh": "体质"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "int"
+  ],
+  "en": "Intelligence",
+  "zh": "智力"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "wis"
+  ],
+  "en": "Wisdom",
+  "zh": "智慧"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "cha"
+  ],
+  "en": "Charisma",
+  "zh": "魅力"
+ },
+ {
+  "path": [
+   "content",
+   "stats",
+   "luck"
+  ],
+  "en": "Luck",
+  "zh": "幸运"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "lockpicking"
+  ],
+  "en": "lockpicking",
+  "zh": "开锁"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "stealth"
+  ],
+  "en": "stealth",
+  "zh": "潜行"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "speech"
+  ],
+  "en": "speech",
+  "zh": "交涉"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "gathering"
+  ],
+  "en": "gathering",
+  "zh": "采集"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "search"
+  ],
+  "en": "searching",
+  "zh": "搜寻"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "force"
+  ],
+  "en": "forcing",
+  "zh": "强攻"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "travel"
+  ],
+  "en": "travel",
+  "zh": "移动"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "labor"
+  ],
+  "en": "labor",
+  "zh": "劳作"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "craft"
+  ],
+  "en": "crafting",
+  "zh": "制作"
+ },
+ {
+  "path": [
+   "content",
+   "tags",
+   "all"
+  ],
+  "en": "all actions",
+  "zh": "所有行动"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "questBoard",
+   "name"
+  ],
+  "en": "Quest board",
+  "zh": "任务板"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "questBoard",
+   "desc"
+  ],
+  "en": "Pick which quest your next run is.",
+  "zh": "选择下一轮要挑战的任务。"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "blessings",
+   "name"
+  ],
+  "en": "Blessings",
+  "zh": "祝福"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "blessings",
+   "desc"
+  ],
+  "en": "Spend Favor on permanent perks.",
+  "zh": "用恩惠换取永久祝福项。"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "objectives",
+   "name"
+  ],
+  "en": "Side objectives",
+  "zh": "支线目标"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "objectives",
+   "desc"
+  ],
+  "en": "Optional goals inside quests, with extra rewards. They can add new actions to quests you already know.",
+  "zh": "任务中的可选目标，完成后有额外奖励。它们还可能为已熟悉的任务追加新行动。"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "name"
+  ],
+  "en": "Challenges",
+  "zh": "挑战"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "desc"
+  ],
+  "en": "Harder versions of quests you have cleared, with modifiers that pay Favor the first time.",
+  "zh": "已通关任务的高难版本，可叠加修正；首次带某个修正通关可获得恩惠。"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "0"
+  ],
+  "en": "sewer_lab",
+  "zh": "sewer_lab"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "1"
+  ],
+  "en": "rats_no_rest",
+  "zh": "rats_no_rest"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "2"
+  ],
+  "en": "desk_decaf",
+  "zh": "desk_decaf"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "3"
+  ],
+  "en": "exam_fast",
+  "zh": "exam_fast"
+ },
+ {
+  "path": [
+   "content",
+   "features",
+   "challenges",
+   "unlock",
+   "objectives",
+   "4"
+  ],
+  "en": "goblins_no_rest",
+  "zh": "goblins_no_rest"
+ },
+ {
+  "path": [
+   "content",
+   "speakers",
+   "goddess",
+   "name"
+  ],
+  "en": "The Goddess",
+  "zh": "女神"
+ },
+ {
+  "path": [
+   "content",
+   "speakers",
+   "system",
+   "name"
+  ],
+  "en": "System",
+  "zh": "系统"
+ },
+ {
+  "path": [
+   "content",
+   "speakers",
+   "you",
+   "name"
+  ],
+  "en": "You",
+  "zh": "你"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "title"
+  ],
+  "en": "Welcome to the afterlife",
+  "zh": "欢迎来到死后世界"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Notice] You have died. Cause of death: truck. Contributing factor: phone.",
+  "zh": "[通知] 你已死亡。死因：卡车。诱因：手机。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "...Wait. Truck? White void? Is this- are you kidding me, the weebs were RIGHT?",
+  "zh": "……等等。卡车？一片白？这难道——不是吧，那些二次元宅说的居然是真的？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "[Notice] Of all the afterlives on record, this is the one the internet predicted. Please hold your applause.",
+  "zh": "[通知] 在有记录的死后世界里，这是唯一一个被互联网预测过的。请暂且把掌声憋回去。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "Hello, I'm the Senior Reincarnation Manager Id. 7392 tasked with processing your interaction with operative Truck-kun. You can also just call me Goddess.",
+  "zh": "你好，我是转生管理科高级专员，编号 7392，负责处理你与执行者「卡车君」的对接事宜。直接叫我女神就行。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "Normally this is where I'd reincarnate you as a slime, a spider or whatever. Some weirdo even wanted to become a vending machine.",
+  "zh": "按惯例，接下来我会把你转生成史莱姆、蜘蛛什么的。之前还有个怪人想当自动贩卖机。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "But I've stopped doing that: every reincarnated hero I send out wrecks the plot.",
+  "zh": "但我已经不干这行了：我送出去的转生勇者，一个个都把剧情搞砸。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "A cozy slice of life farming life? They somehow weaponize the plants and conquer the world. An epic journey to kill The Demon King? They instead build a harem or start the industrial evolution for fun.",
+  "zh": "安排个温馨种田日常？他们硬是把作物炼成武器顺手征服了世界。交代讨伐魔王的史诗旅途？他们转头开后宫，或者图个乐子搞起了工业革命。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "7",
+   "text"
+  ],
+  "en": "So, you're going to fix it: step into the roles they abandoned and get everything back on track.",
+  "zh": "所以就拜托你来收拾烂摊子：顶上他们撂挑子的岗位，把剧情拉回正轨。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "0",
+   "text"
+  ],
+  "en": "A second life AND a mission? Sign me up!",
+  "zh": "第二人生还附赠任务？算我一个！"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "0",
+   "then",
+   "0",
+   "text"
+  ],
+  "en": "Isekai, quests, AND a cute Goddess? I don't care what I have to do: it's gonna be great no matter what!",
+  "zh": "异世界、任务，还有个可爱的女神？要我干什么都无所谓：不管怎样都值了！"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "0",
+   "then",
+   "1",
+   "text"
+  ],
+  "en": "I like the attitude, hopefully you'll be able to keep it till the end.",
+  "zh": "我喜欢这股劲头，希望你能一直保持到最后。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "text"
+  ],
+  "en": "What's in it for me?",
+  "zh": "我能捞到什么好处？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "then",
+   "0",
+   "text"
+  ],
+  "en": "Let's talk about the payment first, I ain't doing anything for free.",
+  "zh": "先谈谈报酬吧，我可不白干活。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "then",
+   "1",
+   "text"
+  ],
+  "en": "Favor you can spend on making yourself stronger. Also once we stabilize the timelines I'll let you pick whichever one you want: how about one where you're the richest person in the world?",
+  "zh": "恩惠，拿去让自己变强。等时间线稳定下来，我还会让你挑一条自己喜欢的：比如世界首富那条怎么样？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "1",
+   "then",
+   "2",
+   "text"
+  ],
+  "en": "OK, now we're talking.",
+  "zh": "行，这就有得聊了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "text"
+  ],
+  "en": "Do I have to? I just died.",
+  "zh": "非干不可吗？我刚死啊。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "then",
+   "0",
+   "text"
+  ],
+  "en": "Can I just lay down instead? Reincarnate me as a sloth or something.",
+  "zh": "我能不能直接躺平？把我转生成树懒什么的就行。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "then",
+   "1",
+   "text"
+  ],
+  "en": "I wish, haven't had a real vacation since the dinosaurs: they were much easier to deal with compared to humans.",
+  "zh": "我也想啊，自恐龙时代起我就没好好放过假：跟人类比起来，那会儿的日子可省心多了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "8",
+   "choice",
+   "2",
+   "then",
+   "2",
+   "text"
+  ],
+  "en": "Let's just get this over with and maybe we'll both get one.",
+  "zh": "赶紧把这事了结吧，说不定咱俩都能放个假。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "9",
+   "text"
+  ],
+  "en": "[Notice] Contract accepted. You did not have a choice, but the paperwork says you did.",
+  "zh": "[通知] 契约已签署。你并没有选择，但文件上写的是你自愿。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "10",
+   "text"
+  ],
+  "en": "First job's simple: clear rats from the sewer that \"The Chosen Hero\" thought beneath him.",
+  "zh": "第一份活儿很简单：清掉下水道里的老鼠，那位「天选勇者」嫌那儿掉价，压根没去。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "11",
+   "text"
+  ],
+  "en": "Don't expect any riches: it's rats, in a sewer.",
+  "zh": "别指望发大财：就是下水道里的老鼠。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "12",
+   "text"
+  ],
+  "en": "Try to contain yourself: It's just rats. We'll get to the epic stuff later.",
+  "zh": "冷静点：只是老鼠而已。史诗桥段后面才轮得到。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "13",
+   "text"
+  ],
+  "en": "The sooner we begin the faster we'll be done with it so let's get started.",
+  "zh": "越早开工越早收工，咱们这就开始吧。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "14",
+   "text"
+  ],
+  "en": "[Tip] If you run out of energy, the run ends and you start over, keeping every skill you found. Dying works the same, but it's less dignified.",
+  "zh": "[提示] 精力耗尽时本轮结束，重新开始，但已获得的技能全部保留。死掉也是一样的效果，只是不太体面。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "intro",
+   "lines",
+   "15",
+   "text"
+  ],
+  "en": "Off you go: I'll just skip the \"collecting the quest at the guild\" part and drop you off at the sewer entrance.",
+  "zh": "出发吧：「去公会接任务」那段我就直接跳过了，把你空投到下水道入口。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "title"
+  ],
+  "en": "Rats, handled",
+  "zh": "老鼠，搞定"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "You did it: the rats are gone and the city won't get decimated by a plague anymore.",
+  "zh": "干得漂亮：老鼠没了，城里也不用担心被瘟疫扫平了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Notice] The Chosen Hero just failed his 136th attempt at beating the Demon King. Estimated time till success: 2137 years.",
+  "zh": "[通知] 天选勇者刚刚第 136 次讨伐魔王失败。预计成功时间：2137 年。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Well, he shouldn't create any new issues for a while.",
+  "zh": "嗯，短期内他应该不会再造出新乱子了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "rat_problem_cleared",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "Anyways, I've opened the quest board for you. Pick whichever you want, you can complete them in any order.",
+  "zh": "总之，任务板已经给你打开了。随便挑一个，顺序自便。"
+ }
+]

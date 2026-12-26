@@ -1,0 +1,2474 @@
+[
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "title"
+  ],
+  "en": "Back so soon?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Oh, you're back already?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Notice] You have died again. That's two. Personal best is pending."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Don't worry, I didn't actually expect you to get through it on the first try."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "The good part: you keep every skill you picked up. They don't do anything sitting in your inventory though: you have to equip them."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "[Tip] The Equip tab shows the skills you own. Click one to put it in an empty slot. Click it again to take it out."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "[Tip] You only get a few slots. Skills are locked in once a run starts, so choose before you go."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "Once ready just let me know and I'll send you right back to the start."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "title"
+  ],
+  "en": "The workshop"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Tip] Skills can be taken apart and put together. Two or three of the right ones merged make something better."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Tip] Once you've found every skill a merge needs, it shows up under \"Craft or merge\". Click it to merge."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "[Tip] Spare copies you don't need can be recycled into motes. Motes are raw stat stuff. Some merges want a few on top."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "[Tip] Nothing here is ever lost. Recycling a merged skill gives back everything it was made from. Recycling anything else gives motes, and motes craft the same skill again."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "In other words: there's no wrong button. Recycle what you don't need, collect what a merge is missing, get more powerful."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "title"
+  ],
+  "en": "The quest board"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "This is the quest board: every story that needs fixing ends up here."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Tip] Pick a quest to make it your next run. You can switch between quests whenever a run ends."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "[Tip] Clearing a quest for the first time earns Favor. Clearing it again earns nothing, so there's no point grinding the same one."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "[Tip] Quests you've cleared stay open. Your skills and records from them are kept."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "You can do them in whatever order you like but I recommend going in order."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "title"
+  ],
+  "en": "Loose ends"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Oh! I almost completely forgot: the sewers!"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "What about them? The rats are gone."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Clearing out the rats was the most obvious way to deal with the issue but there's actually a different route."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "In fact our bright Hero was expected to find out about it sooner or later: in your case it's just gonna be sooner so there's less total work to do."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "Did you think gigantic rats magically appear in random sewers? Well, in some worlds they do but here you gotta find the actual source."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "I also added side objectives to the other three quests: they don't add anything new but doing them pays extra favor."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "[Tip] Side objectives are optional goals inside a quest, listed under the scene text. Each one pays Favor once."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "title"
+  ],
+  "en": "Harder, please"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Looks like we're done: all the quests and side objectives are finally complete. Let's pick you a nice place to reincarnate to and I'll even add a bro-..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "Wait a second, I'm getting a call."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "Sooo, looks like our vacations are postponed..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "I just got a new directive: aside from fixing the stories we're also supposed to \"stress-test\" them."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "7",
+   "text"
+  ],
+  "en": "Unless specified it's the same quest but with worse conditions."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "8",
+   "text"
+  ],
+  "en": "[Tip] Challenges: pick modifiers on a quest you've cleared (less energy, tougher enemies and so on) before you start it."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "9",
+   "text"
+  ],
+  "en": "[Tip] Every modifier level and preset pays Favor the first time you clear the quest with it."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "10",
+   "text"
+  ],
+  "en": "More work = more favor: that's how it works."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "11",
+   "text"
+  ],
+  "en": "Time to put that enthusiasm to work."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "12",
+   "text"
+  ],
+  "en": "I know what you're thinking and no, I don't recommend ignoring them."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "blessings_intro",
+   "title"
+  ],
+  "en": "Blessings"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "blessings_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Tip] Blessings are permanent. They apply to every run, in every quest, and stay forever."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "blessings_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Tip] Some blessings have several levels. Each level costs more than the last."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "title"
+  ],
+  "en": "Goblins, handled"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "The village is safe, the goblins are gone, and the café hero got a great view of the whole thing."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Notice] The café's review score went up by 0.3 stars. Customers mention \"a free show\"."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "He didn't lift a finger: just brought the coffee and watched."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "That's the slow life for you, I'm starting to see the appeal."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "entrance_exam_cleared",
+   "title"
+  ],
+  "en": "Exam, passed"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "entrance_exam_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "A+ on breaking the crystal: the examiners are still picking glowing shards out of their robes."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "front_desk_cleared",
+   "title"
+  ],
+  "en": "Shift, survived"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "front_desk_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "A whole day at the front desk: how do you feel?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "front_desk_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "Better than my last j*b on Earth to be honest."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "title"
+  ],
+  "en": "Three jobs"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Congrats: all that's left is to clear all the remaining objectives you haven't done yet and we will be done with this mess."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "(I just hope you didn't sequence break the game and have no idea what is an \"objective\".)"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "What game? What's a \"sequence break\"?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "Nothing, nothing."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "trigger",
+   "questsCleared",
+   "0"
+  ],
+  "en": "goblin_season"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "trigger",
+   "questsCleared",
+   "1"
+  ],
+  "en": "entrance_exam"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "trigger",
+   "questsCleared",
+   "2"
+  ],
+  "en": "front_desk"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "title"
+  ],
+  "en": "Daily quest, done"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Notice] Daily quest completed by a third party. Rewards credited to the account holder."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "He slept through the whole thing, and now he's the strongest hunter alive."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Does that mean I get his stats?"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "No, that means you get a notification system. It's a very good one, I asked for the deluxe."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "[Notice] The Goddess has subscribed you to daily quests."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "Cancel that."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "[Request denied.]"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_energy",
+   "name"
+  ],
+  "en": "Short on Stamina"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_energy",
+   "desc"
+  ],
+  "en": "Placeholder. The goddess \"forgot\" to top you up."
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_health",
+   "name"
+  ],
+  "en": "Glass Body"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_health",
+   "desc"
+  ],
+  "en": "Placeholder. Reincarnated on a budget."
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "tanky_enemies",
+   "name"
+  ],
+  "en": "Tanky Enemies"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "tanky_enemies",
+   "desc"
+  ],
+  "en": "Placeholder. Everyone else got a defence cheat skill."
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "powerful_enemies",
+   "name"
+  ],
+  "en": "Powerful Enemies"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "powerful_enemies",
+   "desc"
+  ],
+  "en": "Placeholder. Everyone else got an attack cheat skill."
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "speedy_enemies",
+   "name"
+  ],
+  "en": "Speedy Enemies"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "speedy_enemies",
+   "desc"
+  ],
+  "en": "Placeholder. Everyone else had three coffees."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_1",
+   "name"
+  ],
+  "en": "Overleveled Enemies I"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_1",
+   "desc"
+  ],
+  "en": "Placeholder. Tanky, Powerful and Speedy Enemies I at once."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_2",
+   "name"
+  ],
+  "en": "Overleveled Enemies II"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_2",
+   "desc"
+  ],
+  "en": "Placeholder. Tanky, Powerful and Speedy Enemies II at once."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_3",
+   "name"
+  ],
+  "en": "Overleveled Enemies III"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_3",
+   "desc"
+  ],
+  "en": "Placeholder. Tanky, Powerful and Speedy Enemies III at once."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_1",
+   "name"
+  ],
+  "en": "Overleveled Enemies: Juiced Up I"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_1",
+   "desc"
+  ],
+  "en": "Placeholder. Overleveled Enemies I, through the Mad Scientist's lab."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_1",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_2",
+   "name"
+  ],
+  "en": "Overleveled Enemies: Juiced Up II"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_2",
+   "desc"
+  ],
+  "en": "Placeholder. Overleveled Enemies II, through the Mad Scientist's lab."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_2",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_3",
+   "name"
+  ],
+  "en": "Overleveled Enemies: Juiced Up III"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_3",
+   "desc"
+  ],
+  "en": "Placeholder. Overleveled Enemies III, through the Mad Scientist's lab."
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_3",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "key_under_rock",
+   "name"
+  ],
+  "en": "Key under the rock"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "key_under_rock",
+   "desc"
+  ],
+  "en": "The hero hid the sewer key under a big rock next to the grate."
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "orb_sweet_spot",
+   "name"
+  ],
+  "en": "The orb's sweet spot"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "orb_sweet_spot",
+   "desc"
+  ],
+  "en": "The guild's measuring orb works if you hit it top left, a bit to the side."
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "registrars_name",
+   "name"
+  ],
+  "en": "The registrar's name"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "registrars_name",
+   "desc"
+  ],
+  "en": "The registrar at the academy gates is called Marta. Say hi and she waves you past the queue."
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "exam_answers",
+   "name"
+  ],
+  "en": "The exam answers"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "exam_answers",
+   "desc"
+  ],
+  "en": "The academy's written entrance exam has the same questions every time. You know them all."
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "camp_location",
+   "name"
+  ],
+  "en": "The way to the goblin camp"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "camp_location",
+   "desc"
+  ],
+  "en": "Straight through the ferns, left at the rock shaped like a goblin. No need to follow the tracks."
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "weapon",
+   "name"
+  ],
+  "en": "Weapon"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "armor",
+   "name"
+  ],
+  "en": "Armor"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "offhand",
+   "name"
+  ],
+  "en": "Off-hand"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "tool",
+   "name"
+  ],
+  "en": "Tool"
+ },
+ {
+  "path": [
+   "content",
+   "itemProvides",
+   "lockpick"
+  ],
+  "en": "a lockpick"
+ },
+ {
+  "path": [
+   "content",
+   "itemProvides",
+   "light"
+  ],
+  "en": "a light"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "vermin",
+   "name"
+  ],
+  "en": "Vermin"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "construct",
+   "name"
+  ],
+  "en": "Construct"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "humanoid",
+   "name"
+  ],
+  "en": "Humanoid"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "greenskin",
+   "name"
+  ],
+  "en": "Greenskin"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "insect",
+   "name"
+  ],
+  "en": "Insect"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "undead",
+   "name"
+  ],
+  "en": "Undead"
+ },
+ {
+  "path": [
+   "content",
+   "currency",
+   "name"
+  ],
+  "en": "Favor"
+ },
+ {
+  "path": [
+   "content",
+   "currency",
+   "icon"
+  ],
+  "en": "✦"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "0",
+   "title"
+  ],
+  "en": "Actions"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "0",
+   "text",
+   "0"
+  ],
+  "en": "Click an action to work on it."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "0",
+   "text",
+   "1"
+  ],
+  "en": "The stats listed on it decide how fast it goes: hover over an action or the stats on the left for more info."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "1",
+   "title"
+  ],
+  "en": "Energy"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "1",
+   "text",
+   "0"
+  ],
+  "en": "Everything you do costs energy. When it runs out, the loop ends and you start over from the beginning."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "1",
+   "text",
+   "1"
+  ],
+  "en": "You keep the skills you found and the memories you made."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "2",
+   "title"
+  ],
+  "en": "Resting"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "2",
+   "text",
+   "0"
+  ],
+  "en": "Resting refills your health and mana. It costs energy like any other action."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "3",
+   "title"
+  ],
+  "en": "New actions"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "3",
+   "text",
+   "0"
+  ],
+  "en": "Sometimes new actions unlock in scenes you've already visited: look out for \"NEW\" tags."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "4",
+   "title"
+  ],
+  "en": "Optional actions"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "4",
+   "text",
+   "0"
+  ],
+  "en": "Optional actions only drop skills: they don't move the story forward or give any other benefit. Do them when you want the skill."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "5",
+   "title"
+  ],
+  "en": "Repeat actions"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "5",
+   "text",
+   "0"
+  ],
+  "en": "Right-click an action to do it just once: handy when you need an exact number, like 3 pieces of scrap."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "5",
+   "text",
+   "1"
+  ],
+  "en": "On a one-time action, right-click fills it up to 99% and stops, so you can finish it later with a click."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "6",
+   "title"
+  ],
+  "en": "Skill drops"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "6",
+   "text",
+   "0"
+  ],
+  "en": "You found a skill! Actions and fights can drop skills: hover an action to see which ones and how likely they are."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "6",
+   "text",
+   "1"
+  ],
+  "en": "Every time the same skill drops, its chance goes down for good: 100%, then 50%, 33%, 25% and so on. A skill you already have plenty of copies of gets rare."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "7",
+   "title"
+  ],
+  "en": "Fights"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "7",
+   "text",
+   "0"
+  ],
+  "en": "Fights play out on their own, using your stats and equipped skills."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "7",
+   "text",
+   "1"
+  ],
+  "en": "Hover the card to see your odds, what you'll deal and take, and how the enemy fights."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "8",
+   "title"
+  ],
+  "en": "Memories"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "8",
+   "text",
+   "0"
+  ],
+  "en": "◈ Reveals a memory: what you learn here stays with you in every loop. Memories can make actions shorter, open shortcuts or show you things you couldn't know before."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "9",
+   "title"
+  ],
+  "en": "Training"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "9",
+   "text",
+   "0"
+  ],
+  "en": "Training raises a stat for good: one step each time you finish it."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "10",
+   "title"
+  ],
+  "en": "Automation"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "10",
+   "text",
+   "0"
+  ],
+  "en": "Anything you completed in an earlier loop can now be automated. Set each action: Skip leaves it out, Do does it once, ×N repeats it, ∞ until the scene ends."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "10",
+   "text",
+   "1"
+  ],
+  "en": "The plan runs from top to bottom: drag the cards or use the arrows to change the order. Menu → Automation shows the plans of every scene you've been to."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "11",
+   "title"
+  ],
+  "en": "The Auto button"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "11",
+   "text",
+   "0"
+  ],
+  "en": "Turn automation on here, or press Space. Clicking an action yourself turns it off again."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "12",
+   "title"
+  ],
+  "en": "Your skills"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "12",
+   "text",
+   "0"
+  ],
+  "en": "All your skills. Hover one to see what it does: the colour of its frame is its rarity, and rarer means stronger."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "12",
+   "text",
+   "1"
+  ],
+  "en": "Click a skill to equip it."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "13",
+   "title"
+  ],
+  "en": "Skill slots"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "13",
+   "text",
+   "0"
+  ],
+  "en": "Only equipped skills do anything, and you have a few slots. Click an equipped skill to take it out, or drag skills to swap them."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "14",
+   "title"
+  ],
+  "en": "Next loop"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "14",
+   "text",
+   "0"
+  ],
+  "en": "Your stats for the next loop, with your equipped skills counted in. Higher stats mean faster actions and stronger fights."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "15",
+   "title"
+  ],
+  "en": "Recycling"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "15",
+   "text",
+   "0"
+  ],
+  "en": "Right-click a skill to recycle one copy into motes (a spare one: your equipped copy goes last). Merged skills come apart into the skills they were made from."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "16",
+   "title"
+  ],
+  "en": "Motes"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "16",
+   "text",
+   "0"
+  ],
+  "en": "Your motes, one kind per stat. Recycling gives them, crafting spends them."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "17",
+   "title"
+  ],
+  "en": "Craft or merge"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "17",
+   "text",
+   "0"
+  ],
+  "en": "Craft or merge: every skill you've ever found can be crafted again from motes, so recycling is never a loss."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "17",
+   "text",
+   "1"
+  ],
+  "en": "Merges show up here too, as soon as you've found every skill they need. One click combines them into something stronger."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "18",
+   "title"
+  ],
+  "en": "New merge"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "18",
+   "text",
+   "0"
+  ],
+  "en": "A new merge is ready. Open the Workshop to see it."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "19",
+   "title"
+  ],
+  "en": "Merging"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "19",
+   "text",
+   "0"
+  ],
+  "en": "A merge! Hover it to see what it needs, then click it to merge."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "19",
+   "text",
+   "1"
+  ],
+  "en": "Merging is never final: recycling a merged skill gives back the skills it was made from."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "20",
+   "title"
+  ],
+  "en": "Food"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "20",
+   "text",
+   "0"
+  ],
+  "en": "Food gives energy back, and it's eaten by itself as soon as none of it would be wasted: +20 energy food is eaten at 280/300."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "20",
+   "text",
+   "1"
+  ],
+  "en": "Auto keeps at least one on you: when you run out, whatever you're doing pauses while this action runs once, then carries on."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "21",
+   "title"
+  ],
+  "en": "Top up"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "21",
+   "text",
+   "0"
+  ],
+  "en": "Top up stops this action at 99%, gathers every food in this scene you can automate until you can't carry more, then finishes it. Leave the scene with full pockets."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "22",
+   "title"
+  ],
+  "en": "Daily quest"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "22",
+   "text",
+   "0"
+  ],
+  "en": "Loop time counts down while you work here. When it runs out before the dailies are done, you're pulled into the penalty zone, mid-action."
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "22",
+   "text",
+   "1"
+  ],
+  "en": "Survive it and you go back to what you were doing, with a fresh countdown. Each trip in the same loop is harder."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Added"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "A new, longer quest: Solo Skilling. It unlocks once you've earned 400 Favor in total. The weakest hunter alive got a System that orders a daily workout, and he won't do a single push-up: do his dailies, help a smith forge you some armor, clear the subway gate and survive the double dungeon. Three acts, 16 scenes, 14 new skills and 5 new merges (some need skills from the earlier quests), and a side objective."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "The daily quest: while you're in its act, a System window counts loop time down. Miss the deadline before the four dailies are done and you're pulled into the penalty zone mid-action. Collect food, beat a centipede that gets stronger with every trip, and you're sent back to what you were doing with a fresh countdown. Midnight stops it for good."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Party members and dungeon auras: some characters give you a bonus for the rest of the loop once they join, and some scenes make every action there cost extra."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Full Recovery: an item that saves you once from dying, back to full health."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Challenges for Solo Skilling: 50 / 100 / 200 Favor per modifier level, and 100 / 200 / 400 for each Overleveled Enemies preset."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "New blessings once you've cleared Solo Skilling: +10% health and +10% damage per level, and +2 to a stat per level for every stat (3 levels each, 50 / 100 / 150 Favor)."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "New skill bonuses: more skill drop chance, and more energy from food."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "A Join Discord button at the bottom, next to Menu and Save."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "Icons for every skill and item (placeholders from game-icons.net), and a Credits tab in the Menu for the artists who made them."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "10",
+   "h"
+  ],
+  "en": "Changed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "11",
+   "li"
+  ],
+  "en": "Health bonuses from skills and blessings are percentages now, so they keep up as your Constitution grows. Big Bones gives +15% health (was +25), and Sturdier Body gives +5% health per level (was +10)."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "12",
+   "li"
+  ],
+  "en": "Stronger Arms gives +5% damage per level (was +1 damage)."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "13",
+   "li"
+  ],
+  "en": "Fight predictions keep up better: resting before a fight updates its win chance as you heal, instead of showing the low-health prediction until well into the fight. A fight you're in is re-predicted every 3 seconds (was 10), with 50 simulated fights each time (was 200)."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "14",
+   "li"
+  ],
+  "en": "Action hovers no longer show the exact bad luck protection bonus: after some failed chance rolls they just say your luck is improving. The success chance shown is still the real one."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "15",
+   "h"
+  ],
+  "en": "Fixed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "16",
+   "li"
+  ],
+  "en": "The Records window no longer pushes the log out of the way as a quest gets longer: it keeps its size and scrolls, following the scene you're in."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "17",
+   "li"
+  ],
+  "en": "An action that also gives an item you can't carry more of is no longer blocked unless it's repeatable: the extra is just left behind."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Added"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Bad luck protection. A skill you've never found gets more likely to drop with every attempt at the action, and is certain by three times the attempts you'd expect to need (a 10% drop: by the 30th). Failed chance rolls also build up luck that makes later chance actions likelier, in any scene and in the next loops, until it's paid back; it resets when you start another quest or other challenges. It only helps a build that's good enough: a build that needs perfect rolls still fails most of the time."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Optional actions: actions that only drop skills (Find the lost sword, Read up on fire magic, Practice mana control) say Optional on their card, with a tip the first time you see one."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Click an action in \"Where your energy went\" (after a loop) to filter your inventory and the Craft or merge list for skills that help with it: ones that give a stat it uses or boost one of its tags. Click it again, or the × on the filter, to turn it off."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "A tag filter next to the inventory searches: pick a tag (+searching, +lockpicking...) to see the skills that make those actions faster or more likely to succeed."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "5",
+   "h"
+  ],
+  "en": "Changed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Menu → Automation shows much more: each scene's description, and for every action what it needs first (other actions, repeats, items, memories), its type icon, the same info as its card (stats, tags, ends scene...), what it uses up, its success chance and what it drops. Actions that are gone for good (finished, mastered, or replaced by a memory) aren't listed there any more."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Action tags (SEARCHING, LABOR, CRAFTING...) stand out on action cards and their hovers: they're bold blue capitals now."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "The red (fights, health, warnings) is a little cooler. Training labels are light orange, and the yellows (objectives, blessings, boosted rests, the Goddess's name...) are all one pale yellow. The light blue (times on cards, travel, headings, links) is a calmer grey-blue."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "One bright green everywhere: the energy bar, \"+energy\" on cards, the action you're doing, rests and everything else that was green, and mana is a stronger blue, the same on the top bar and on fight cards."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "10",
+   "li"
+  ],
+  "en": "The filter dropdowns only offer what's actually in the list: rarities, stats and tags of the skills you can see, narrowed by the other filters (with \"Helps with: Sort the request board\", Stats offers Wisdom and Luck, Tags just +searching). Rare shows up once you have a rare skill."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "11",
+   "li"
+  ],
+  "en": "In Craft or merge, skills you haven't found and merges you haven't unlocked (the dotted ones) are hidden while a filter is on, except with Unowned."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "12",
+   "h"
+  ],
+  "en": "Fixed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "13",
+   "li"
+  ],
+  "en": "A side objective you could no longer complete (like Decaf shift after brewing the coffee) only turned red once you started another action. It fails right away now."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "14",
+   "li"
+  ],
+  "en": "Speedrun records show every scene now, not just a few. Each scene is timed when you complete it (or leave it through a branch like the secret passage) and is listed under its own name: before, a scene's time was the moment you entered the next one, so it showed up under the wrong name. Your best times carry over."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Fixed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Saves no longer fail when the browser's small save space fills up (on itch.io every browser game shares it, so other games could fill it). Saves now go to a much bigger storage space (IndexedDB), and your current save moves there by itself the first time you load the game."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "If saving ever fails anyway, the game keeps playing and warns you to export your save, instead of crashing."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "A failed save when a run ended (for example on death) could freeze the game until you reloaded. Errors like that can no longer stop the game."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Added"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Tutorial tips: small windows that point at the thing they explain, the first time it matters. They cover the basics of a loop, automation, and especially skills and the Workshop. Basic tips can be skipped on the first one, and Menu → Settings has all tips, advanced only, or none, plus \"Show all tips again\"."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Behind the scenes stuff for the future."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "3",
+   "h"
+  ],
+  "en": "Changed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Skill id changes to make it more readable on my side: shouldn't affect the players but if you notice any weird behavior or missing skills please let me know."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Gathering gives resources: Collect scrap, Collect wood, Haul logs and Gather sturdy branches now give a Scrap, Driftwood, Log or Sturdy Branch each time, and the gate, campfire, barricade and traps need and use up those resources instead of counting repeats. You can click them any time and they use the resources up as they go (one at the start, the rest along the way), showing what's still missing, like \"Fix the gate mechanism (needs 2 more scrap)\"; if you run out partway, the progress waits for you."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Crafting fetches its own resources: if the gathering action (Collect scrap...) can be automated, clicking the gate or the campfire gathers what's missing first, then goes back, even when the plan skips the gathering action. Without it, you get \"Can't start Fix the gate mechanism: missing scrap\", and automation pauses when it runs out. New setting: \"Automation skips the crafting actions it can't fully complete\"."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Resources have a carry limit (3 Scrap, 2 Driftwood, 3 Logs, 3 Sturdy Branches): once you have that many, the action that gathers them locks until you use some, so you don't waste time gathering more than you need."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "You can drag action cards into a new order before their automation is unlocked, so the plan is lined up for later."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "Recycling is now a right-click on a skill in the Workshop inventory (a spare copy goes first). The \"Selected\" box is gone."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "10",
+   "li"
+  ],
+  "en": "The \"skill drop chances halve\" line in action details moved into a tutorial tip about skill drops."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Changed"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Right-clicking a one-time action now does it up to 99% and stops, so you can finish it later with a click. Repeatable actions still do one repeat."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Merges no longer have to be guessed. As soon as you've found every skill a merge needs, it's announced and shows up in Workshop → Craft or merge with its full recipe: one click merges it. The old way (selecting skills and pressing Merge) and the merge hints are gone."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Rat Problem: \"Look for gear\" and \"Collect the gear\" are now at the top of the Maintenance Gate, so they're harder to miss."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Automation now only handles actions you've completed in an earlier loop. Your first loop is fully by hand, and anything you complete can be automated from the next loop on."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Action cards are easier to read: brighter text, cards left out of your automation plan no longer fade, and planned ones get a blue edge instead. The action you're doing now is green."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Actions you see for the first time glow with a NEW tag until you move the mouse over them."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Clicking or right-clicking an action yourself now switches automation off, so it doesn't take over again right after. Space or the Auto button turns it back on."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "0",
+   "p"
+  ],
+  "en": "The first public release."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "1",
+   "h"
+  ],
+  "en": "Added"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Four quests: Rat Problem, Front Desk, Entrance Exam and Goblin Season."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Skills that drop from actions and fights, with crafting and merging in the Workshop."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Training, memories and shortcuts that carry over between loops."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Automation plans for every scene, with drag and drop."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Side objectives for every quest, and blessings to spend Favor on."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Challenges: enemy and player modifiers, and Overleveled Enemies presets that reward Favor."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "The Codex, run history, records and fight predictions."
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "Save export and import, UI scale and other display settings."
+ }
+]

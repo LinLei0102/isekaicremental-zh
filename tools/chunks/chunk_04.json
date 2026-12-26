@@ -1,0 +1,4009 @@
+[
+ {
+  "path": [
+   "content",
+   "skills",
+   "iron_core",
+   "name"
+  ],
+  "en": "Iron Core"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "iron_core",
+   "desc"
+  ],
+  "en": "Sit-ups on a hospital floor build character, and abs."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "iron_core",
+   "icon"
+  ],
+  "en": "images/skills/iron_core.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "leg_day",
+   "name"
+  ],
+  "en": "Leg Day"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "leg_day",
+   "desc"
+  ],
+  "en": "You never skip it. You physically can't: the System is watching."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "leg_day",
+   "icon"
+  ],
+  "en": "images/skills/leg_day.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "runners_high",
+   "name"
+  ],
+  "en": "Runner's High"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "runners_high",
+   "desc"
+  ],
+  "en": "Somewhere around lap 150 it stopped hurting."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "runners_high",
+   "icon"
+  ],
+  "en": "images/skills/runners_high.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "unboxing",
+   "name"
+  ],
+  "en": "Unboxing"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "unboxing",
+   "desc"
+  ],
+  "en": "Random boxes love you. Statistically, it's a coincidence."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "unboxing",
+   "icon"
+  ],
+  "en": "images/skills/unboxing.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "passive_aggressive",
+   "name"
+  ],
+  "en": "Passive-Aggressive"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "passive_aggressive",
+   "desc"
+  ],
+  "en": "You learned it from the System. Your requests are now \"noted\"."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "passive_aggressive",
+   "icon"
+  ],
+  "en": "images/skills/passive_aggressive.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "desert_forager",
+   "name"
+  ],
+  "en": "Desert Forager"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "desert_forager",
+   "desc"
+  ],
+  "en": "You know which cactus fruit you can eat, and which one eats you."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "desert_forager",
+   "icon"
+  ],
+  "en": "images/skills/desert_forager.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "centipede_hunter",
+   "name"
+  ],
+  "en": "Centipede Hunter"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "centipede_hunter",
+   "desc"
+  ],
+  "en": "Go for the gaps between the plates. Always the gaps."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "centipede_hunter",
+   "icon"
+  ],
+  "en": "images/skills/centipede_hunter.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_strength",
+   "name"
+  ],
+  "en": "Minor Strength"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_strength",
+   "desc"
+  ],
+  "en": "You feel a little stronger."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_strength",
+   "icon"
+  ],
+  "en": "images/skills/minor_strength.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_constitution",
+   "name"
+  ],
+  "en": "Minor Constitution"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_constitution",
+   "desc"
+  ],
+  "en": "You feel a little tougher."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_constitution",
+   "icon"
+  ],
+  "en": "images/skills/minor_constitution.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "forge_hand",
+   "name"
+  ],
+  "en": "Forge Hand"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "forge_hand",
+   "desc"
+  ],
+  "en": "Heat, hammer, quench. The smith says you have the hands for it."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "forge_hand",
+   "icon"
+  ],
+  "en": "images/skills/forge_hand.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mind_the_gap",
+   "name"
+  ],
+  "en": "Mind the Gap"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mind_the_gap",
+   "desc"
+  ],
+  "en": "You never trip over anything any more, not even third rails."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mind_the_gap",
+   "icon"
+  ],
+  "en": "images/skills/mind_the_gap.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "freeze",
+   "name"
+  ],
+  "en": "Freeze!"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "freeze",
+   "desc"
+  ],
+  "en": "You can stand so still that statues lose interest."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "freeze",
+   "icon"
+  ],
+  "en": "images/skills/freeze.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "self_made_hunter",
+   "name"
+  ],
+  "en": "Self-Made Hunter"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "self_made_hunter",
+   "desc"
+  ],
+  "en": "The weakest hunter alive, until you did his homework. Now he's the strongest, and you got this."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "self_made_hunter",
+   "icon"
+  ],
+  "en": "images/skills/self_made_hunter.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "daily_grind",
+   "name"
+  ],
+  "en": "Daily Grind"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "daily_grind",
+   "desc"
+  ],
+  "en": "Push-ups, sit-ups, squats and a 10 km run, every day, forever. It's a lifestyle now."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "daily_grind",
+   "icon"
+  ],
+  "en": "images/skills/daily_grind.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "survivalist",
+   "name"
+  ],
+  "en": "Survivalist"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "survivalist",
+   "desc"
+  ],
+  "en": "Desert, sewer or a fridge you don't want to open: you'll find something to eat."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "survivalist",
+   "icon"
+  ],
+  "en": "images/skills/survivalist.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "armorer",
+   "name"
+  ],
+  "en": "Armorer"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "armorer",
+   "desc"
+  ],
+  "en": "Scrap in, armor out. The smith has started sending you his customers."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "armorer",
+   "icon"
+  ],
+  "en": "images/skills/armorer.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "bug_hunter",
+   "name"
+  ],
+  "en": "Bug Hunter"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "bug_hunter",
+   "desc"
+  ],
+  "en": "Rats, centipedes, anything with too many legs or not enough manners. One stomp."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "bug_hunter",
+   "icon"
+  ],
+  "en": "images/skills/bug_hunter.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "bug_hunter",
+   "ability",
+   "name"
+  ],
+  "en": "Bug Stomp"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "weakest_no_more",
+   "name"
+  ],
+  "en": "Weakest No More"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "weakest_no_more",
+   "desc"
+  ],
+  "en": "From the weakest hunter alive to this, one daily quest at a time."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "weakest_no_more",
+   "icon"
+  ],
+  "en": "images/skills/weakest_no_more.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_str",
+   "name"
+  ],
+  "en": "Mote of Strength"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_str",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_dex",
+   "name"
+  ],
+  "en": "Mote of Dexterity"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_dex",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_con",
+   "name"
+  ],
+  "en": "Mote of Constitution"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_con",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_int",
+   "name"
+  ],
+  "en": "Mote of Intelligence"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_int",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_wis",
+   "name"
+  ],
+  "en": "Mote of Wisdom"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_wis",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_cha",
+   "name"
+  ],
+  "en": "Mote of Charisma"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_cha",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_luck",
+   "name"
+  ],
+  "en": "Mote of Luck"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mote_luck",
+   "desc"
+  ],
+  "en": "A tiny spark of raw potential. Spent on crafting and merging."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sewer_key",
+   "name"
+  ],
+  "en": "Sewer Key"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sewer_key",
+   "desc"
+  ],
+  "en": "Rusty, slimy, and on a keyring shaped like a tiny sword."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sewer_key",
+   "icon"
+  ],
+  "en": "images/items/sewer_key.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "borrowed_pitchfork",
+   "name"
+  ],
+  "en": "Borrowed Pitchfork"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "borrowed_pitchfork",
+   "desc"
+  ],
+  "en": "Three prongs of agricultural justice."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "borrowed_pitchfork",
+   "icon"
+  ],
+  "en": "images/items/borrowed_pitchfork.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "herb_poultice",
+   "name"
+  ],
+  "en": "Herb Poultice"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "herb_poultice",
+   "desc"
+  ],
+  "en": "Smells like feet. Heals like magic. Used up automatically when you get badly hurt."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "herb_poultice",
+   "icon"
+  ],
+  "en": "images/items/herb_poultice.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sewer_club",
+   "name"
+  ],
+  "en": "Sewer Club"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sewer_club",
+   "desc"
+  ],
+  "en": "A table leg with a nail in it. Nobody asked where the table went."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sewer_club",
+   "icon"
+  ],
+  "en": "images/items/sewer_club.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "pot_lid_shield",
+   "name"
+  ],
+  "en": "Pot Lid Shield"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "pot_lid_shield",
+   "desc"
+  ],
+  "en": "A pot lid with a handle. Stops bites. Mostly."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "pot_lid_shield",
+   "icon"
+  ],
+  "en": "images/items/pot_lid_shield.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "dubious_potion",
+   "name"
+  ],
+  "en": "Dubious Potion"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "dubious_potion",
+   "desc"
+  ],
+  "en": "Red, fizzy, and found in a sewer. Drunk automatically when you get badly hurt."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "dubious_potion",
+   "icon"
+  ],
+  "en": "images/items/dubious_potion.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "scrap",
+   "name"
+  ],
+  "en": "Scrap"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "scrap",
+   "desc"
+  ],
+  "en": "Gears, bolts and springs. One person's junk is another person's gate mechanism."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "scrap",
+   "icon"
+  ],
+  "en": "images/items/scrap.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "driftwood",
+   "name"
+  ],
+  "en": "Driftwood"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "driftwood",
+   "desc"
+  ],
+  "en": "Damp, but it should burn. Eventually."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "driftwood",
+   "icon"
+  ],
+  "en": "images/items/driftwood.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "log",
+   "name"
+  ],
+  "en": "Log"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "log",
+   "desc"
+  ],
+  "en": "Heavy, splintery and exactly what a barricade is made of."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "log",
+   "icon"
+  ],
+  "en": "images/items/log.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sturdy_branch",
+   "name"
+  ],
+  "en": "Sturdy Branch"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sturdy_branch",
+   "desc"
+  ],
+  "en": "Bendy enough for a trap, sturdy enough to hurt."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "sturdy_branch",
+   "icon"
+  ],
+  "en": "images/items/sturdy_branch.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "hunter_licence",
+   "name"
+  ],
+  "en": "Hunter Licence"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "hunter_licence",
+   "desc"
+  ],
+  "en": "E-rank, laminated, slightly chewed."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "hunter_licence",
+   "icon"
+  ],
+  "en": "images/items/hunter_licence.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "full_recovery",
+   "name"
+  ],
+  "en": "Full Recovery"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "full_recovery",
+   "desc"
+  ],
+  "en": "The daily reward, stored for later. Used up automatically the moment you would drop: back to full health."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "full_recovery",
+   "icon"
+  ],
+  "en": "images/items/full_recovery.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "pudding",
+   "name"
+  ],
+  "en": "Pudding"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "pudding",
+   "desc"
+  ],
+  "en": "Hospital pudding. Vanilla, allegedly."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "pudding",
+   "icon"
+  ],
+  "en": "images/items/pudding.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "leftovers",
+   "name"
+  ],
+  "en": "Leftovers"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "leftovers",
+   "desc"
+  ],
+  "en": "Rice and a sausage. Possibly from this week."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "leftovers",
+   "icon"
+  ],
+  "en": "images/items/leftovers.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "convenience_sample",
+   "name"
+  ],
+  "en": "Free Sample"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "convenience_sample",
+   "desc"
+  ],
+  "en": "A toothpick of something fried."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "convenience_sample",
+   "icon"
+  ],
+  "en": "images/items/convenience_sample.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "desert_dates",
+   "name"
+  ],
+  "en": "Desert Dates"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "desert_dates",
+   "desc"
+  ],
+  "en": "Sweet, sticky and full of sand."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "desert_dates",
+   "icon"
+  ],
+  "en": "images/items/desert_dates.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "smith_lunch",
+   "name"
+  ],
+  "en": "Kimchi Stew"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "smith_lunch",
+   "desc"
+  ],
+  "en": "The smith made too much on purpose."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "smith_lunch",
+   "icon"
+  ],
+  "en": "images/items/smith_lunch.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "energy_drink",
+   "name"
+  ],
+  "en": "Energy Drink"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "energy_drink",
+   "desc"
+  ],
+  "en": "Expired twelve years ago. Still fizzy."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "energy_drink",
+   "icon"
+  ],
+  "en": "images/items/energy_drink.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "kiosk_snacks",
+   "name"
+  ],
+  "en": "Kiosk Kimbap"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "kiosk_snacks",
+   "desc"
+  ],
+  "en": "Left behind in the evacuation. Finders keepers."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "kiosk_snacks",
+   "icon"
+  ],
+  "en": "images/items/kiosk_snacks.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "glowing_mushroom",
+   "name"
+  ],
+  "en": "Glowing Mushroom"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "glowing_mushroom",
+   "desc"
+  ],
+  "en": "The green ones. Definitely the green ones."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "glowing_mushroom",
+   "icon"
+  ],
+  "en": "images/items/glowing_mushroom.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "canteen_meal",
+   "name"
+  ],
+  "en": "Canteen Meal"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "canteen_meal",
+   "desc"
+  ],
+  "en": "Rice, soup, three side dishes and a lecture about E-ranks."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "canteen_meal",
+   "icon"
+  ],
+  "en": "images/items/canteen_meal.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "rations",
+   "name"
+  ],
+  "en": "Party Rations"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "rations",
+   "desc"
+  ],
+  "en": "Rice balls and jerky. Shared reluctantly."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "rations",
+   "icon"
+  ],
+  "en": "images/items/rations.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "offering_fruit",
+   "name"
+  ],
+  "en": "Offering Fruit"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "offering_fruit",
+   "desc"
+  ],
+  "en": "Meant for a god. You were hungrier."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "offering_fruit",
+   "icon"
+  ],
+  "en": "images/items/offering_fruit.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "scrap_iron",
+   "name"
+  ],
+  "en": "Scrap Iron"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "scrap_iron",
+   "desc"
+  ],
+  "en": "A car door, mostly."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "scrap_iron",
+   "icon"
+  ],
+  "en": "images/items/scrap_iron.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "coal",
+   "name"
+  ],
+  "en": "Coal"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "coal",
+   "desc"
+  ],
+  "en": "From the smith's basement, one bucket at a time."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "coal",
+   "icon"
+  ],
+  "en": "images/items/coal.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "centipede_shell",
+   "name"
+  ],
+  "en": "Centipede Shell"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "centipede_shell",
+   "desc"
+  ],
+  "en": "Lighter than steel and twice as hard. Still twitches sometimes."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "centipede_shell",
+   "icon"
+  ],
+  "en": "images/items/centipede_shell.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "mana_stone",
+   "name"
+  ],
+  "en": "Mana Stone"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "mana_stone",
+   "desc"
+  ],
+  "en": "A glowing crystal from the subway tunnels. Healers take them as payment."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "mana_stone",
+   "icon"
+  ],
+  "en": "images/items/mana_stone.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "iron_armor",
+   "name"
+  ],
+  "en": "Iron Armor"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "iron_armor",
+   "desc"
+  ],
+  "en": "Heavy and plain, but \"no armor, no entry\" isn't a problem any more."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "iron_armor",
+   "icon"
+  ],
+  "en": "images/items/iron_armor.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "iron_blade",
+   "name"
+  ],
+  "en": "Iron Blade"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "iron_blade",
+   "desc"
+  ],
+  "en": "Hand-forged. The smith cried a little."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "iron_blade",
+   "icon"
+  ],
+  "en": "images/items/iron_blade.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "shell_armor",
+   "name"
+  ],
+  "en": "Shell Armor"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "shell_armor",
+   "desc"
+  ],
+  "en": "Iron armor plated with centipede shell. Lighter and tougher."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "shell_armor",
+   "icon"
+  ],
+  "en": "images/items/shell_armor.png"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "shell_blade",
+   "name"
+  ],
+  "en": "Shell Blade"
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "shell_blade",
+   "desc"
+  ],
+  "en": "A steel blade with a centipede-shell edge. Cuts through armor."
+ },
+ {
+  "path": [
+   "content",
+   "items",
+   "shell_blade",
+   "icon"
+  ],
+  "en": "images/items/shell_blade.png"
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "poison",
+   "name"
+  ],
+  "en": "Poison"
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "poison",
+   "desc"
+  ],
+  "en": "Takes poison damage every second. Stacks up to 10."
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "chill",
+   "name"
+  ],
+  "en": "Chill"
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "chill",
+   "desc"
+  ],
+  "en": "Attacks 20% slower."
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "burn",
+   "name"
+  ],
+  "en": "Burn"
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "burn",
+   "desc"
+  ],
+  "en": "Takes fire damage every second."
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "bleed",
+   "name"
+  ],
+  "en": "Bleed"
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "bleed",
+   "desc"
+  ],
+  "en": "Takes a percentage of max health as bleed damage every second. Stacks up to 5."
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "juiced",
+   "name"
+  ],
+  "en": "Juiced"
+ },
+ {
+  "path": [
+   "content",
+   "statuses",
+   "juiced",
+   "desc"
+  ],
+  "en": "Hits 15% harder, attacks 10% faster and has +1 armor."
+ },
+ {
+  "path": [
+   "content",
+   "damageTypes",
+   "physical",
+   "name"
+  ],
+  "en": "Physical"
+ },
+ {
+  "path": [
+   "content",
+   "damageTypes",
+   "poison",
+   "name"
+  ],
+  "en": "Poison"
+ },
+ {
+  "path": [
+   "content",
+   "damageTypes",
+   "fire",
+   "name"
+  ],
+  "en": "Fire"
+ },
+ {
+  "path": [
+   "content",
+   "damageTypes",
+   "ice",
+   "name"
+  ],
+  "en": "Ice"
+ },
+ {
+  "path": [
+   "content",
+   "damageTypes",
+   "bleed",
+   "name"
+  ],
+  "en": "Bleed"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "name"
+  ],
+  "en": "The Sewers"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "Sewer Entrance"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "A rusted grate in a back alley, locked with a padlock. Somewhere below, something squeaks."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Search around"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "The hero must have left a key somewhere, you can see footprints leading to and from the entrance. Once you've found the spot, you'll remember it for good."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Everything seems to lead to a suspiciously large rock a few meters away."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Lift the rock"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "It's a big rock, you wonder where did he even get it from."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "key_under_rock"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "A key, a worm, and a very offended beetle."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Climb inside"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "requiresItem",
+   "0"
+  ],
+  "en": "sewer_key"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "You unlock the grate and climb down into the dark."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "walk_inside"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "Upper Tunnels"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "A narrow brick tunnel, half caved in."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Clear the rubble"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "A pile of trash and filth: you really wish you brought a shovel."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The way is clear but turns out one man's trash pile was another rat's home and it's not happy about it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "A rat the size of a cat. Clearly annoyed by sudden eviction."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Sewer Rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "clear_rubble"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Advancement made! Monster Hunter."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Look for clues"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "You smell something else other than \"sewer smell\": some kind of chemicals?"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "Behind a loose brick you find a lever."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Go into the secret passage"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "So easy to find you can't believe it was there before at all."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "look_for_clues"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Go further in"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "fight_sewer_rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "You squeeze past the last of the rubble."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_upper"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "Lower Tunnels"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "As you stumble through the dark you suddenly feel your boots filling with something, you don't wanna know what."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Wade through the muck"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Disgusting."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "Your boots will never be the same. Neither will you."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the plague rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "This one's foaming something green at the mouth."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Plague Rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Filthy Bite"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "wade_muck"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The plague rat sinks into the sludge."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Go further in"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_plague_rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "completeText"
+  ],
+  "en": "You climb out of the sludge and onto a dry ledge."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_lower"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "Maintenance Gate"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "A rusted iron gate blocks the tunnel. There's a comically large lever next to it but the mechanism looks broken."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Look for gear"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "[Tip] Giant rat is beatable with right skill combinations: focus on armor and damage."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "After what feels like years of digging through trash you find a sturdy club, something that at least resembles a shield, and a potion you really will want to drink without the bottle touching your lips."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Collect the gear"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "look_for_weapon"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "This better be worth it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Collect scrap"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Gears, bolts, and springs: everything a mandatory gathering task needs."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "You pull something that should be useful from the muck."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Fix the gate mechanism"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "It works, the gate seems surprised as well."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Collect wood"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "desc"
+  ],
+  "en": "Driftwood: miraculously somewhat dry and not completely rotten."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "4",
+   "successText"
+  ],
+  "en": "You gather some wood."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "5",
+   "name"
+  ],
+  "en": "Make a campfire"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "6",
+   "name"
+  ],
+  "en": "Go further in"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "actions",
+   "6",
+   "requires",
+   "0"
+  ],
+  "en": "fix_gate"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "The gate grinds open. You have a bad feeling about this."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "rest",
+   "needs",
+   "0"
+  ],
+  "en": "make_campfire"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "rest",
+   "name"
+  ],
+  "en": "Rest by the campfire"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "rest",
+   "desc"
+  ],
+  "en": "Warm, dry, and almost cozy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_gate"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "The Rat Nest"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "A cavern of trash piled into a throne: on top of it sits a rat the size of a pony."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Fight the giant rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "The boss of the sewer, he makes all of the rules."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Royal Bite"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "The giant rat topples off its throne. The sewer goes quiet."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "name"
+  ],
+  "en": "Mad Scientist's Lab"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "text"
+  ],
+  "en": "Bubbling flasks, a chalkboard full of rat anatomy, and a man in a very stained lab coat."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Confront the Mad Scientist"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "\"First they kick me out of the university and now you rat rights activists find my secret laboratory!\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "He grabs a syringe full of something glowing, whistles, and jabs it into the giant rat that has just lumbered in."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Fight the juiced giant rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "You can see the muscles on it rapidly bulging: that can't be good."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "name"
+  ],
+  "en": "Giant Rat (Juiced)"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "abilities",
+   "0",
+   "name"
+  ],
+  "en": "Royal Bite"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "passives",
+   "0",
+   "name"
+  ],
+  "en": "Juiced Up"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "enemy",
+   "passives",
+   "1",
+   "name"
+  ],
+  "en": "Healed by the Mad Scientist"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "confront_scientist"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The juiced rat keels over: the scientist drops his syringe."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Convince the Mad Scientist to stop"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "You make some very persuasive \"arguments\". Mostly with your fists, earlier."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "fight_juiced_rat"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "\"Fine! FINE! I'll go back to teaching.\""
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "sewers",
+   "scenes",
+   "5",
+   "completeText"
+  ],
+  "en": "The lab goes quiet, apart from the bubbling."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "name"
+  ],
+  "en": "The Front Desk"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "name"
+  ],
+  "en": "Morning Shift"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "text"
+  ],
+  "en": "The adventurers' guild before opening: quiet, smelling of old beer. The request board is a mess of pinned papers: half of them upside down."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Put on the uniform"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "It's two sizes too small and has someone else's name tag. You are now \"Guild Girl\": that's a weird name."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Brew the office coffee"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "The machine is enchanted, temperamental and has a name: Gerald. You swear you heard it growl."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "Gerald grumbles and produces coffee. Strong coffee."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Sort the request board"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Goblins, more goblins, a lost cat, even more goblins."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Open the counter"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "put_on_uniform"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "rest",
+   "name"
+  ],
+  "en": "Sit in the break room"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "rest",
+   "desc"
+  ],
+  "en": "A lumpy couch, a broken clock, and five minutes of peace."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "completeText"
+  ],
+  "en": "You flip the sign to OPEN, the door bursts open almost immediately."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "0",
+   "completeAny",
+   "0"
+  ],
+  "en": "open_counter"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "name"
+  ],
+  "en": "Morning Rush"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "text"
+  ],
+  "en": "A steady stream of adventurers starts flowing into the building."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Process a request"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Stamp, sign, file, smile. Next!"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "You filed it under \"dragons\". It was goblins, it's always goblins."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Handle a complaint"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "A knight in full armor wants to speak to the manager, there's no manager."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "He wants to speak to YOUR manager."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "He leaves, satisfied and slightly confused about why."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Find the lost sword"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Somebody \"left it right here\" yesterday."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "Wrong sword: they all look the same."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The sword tears up seeing its owner: what a heartfelt reunion."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Take a lunch break"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Bread, soup, and thirty minutes of not smiling."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "handle_complaint"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "completeText"
+  ],
+  "en": "The queue finally runs dry. Lunch!"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "1",
+   "completeAny",
+   "0"
+  ],
+  "en": "lunch_break"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "name"
+  ],
+  "en": "The Newbie"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "text"
+  ],
+  "en": "After lunch, a young man walks in. Plain clothes, wooden sword, suspiciously calm."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Explain the registration form"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Name, age, class, relatives: he writes \"none\" under the last one, of course."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Measure his stats"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "The measuring orb is old and has to be hit in exactly the right spot to work."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "explain_form"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "failText"
+  ],
+  "en": "The orb says he's perfectly average. Hit it again."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "1",
+   "successText"
+  ],
+  "en": "The orb glows, sparks and starts to smoke: every number is \"ERROR\". You'll remember where you hit it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Hit the orb's sweet spot"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "Top left, a bit to the side, with the heel of your hand. It works on the first try now."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requires",
+   "0"
+  ],
+  "en": "explain_form"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "requiresKnowledge",
+   "0"
+  ],
+  "en": "orb_sweet_spot"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "The orb glows, sparks and starts to smoke: every number is \"ERROR\"."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Act shocked"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Gasp, drop your quill, say \"Impossible!\": the story depends on it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "0",
+   "0"
+  ],
+  "en": "measure_stats"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "requires",
+   "0",
+   "1"
+  ],
+  "en": "hit_orb"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "failText"
+  ],
+  "en": "That gasp sounded like a hiccup, the whole guildhouse is looking at you weird."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "\"I-impossible! These numbers... who ARE you?\" Perfect. Someone in the back faints."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "name"
+  ],
+  "en": "Hand him his license"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "actions",
+   "4",
+   "requires",
+   "0"
+  ],
+  "en": "act_shocked"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "completeText"
+  ],
+  "en": "He walks out with his license. The whole guild is still staring at the door."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "2",
+   "completeAny",
+   "0"
+  ],
+  "en": "hand_license"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "name"
+  ],
+  "en": "Afternoon Paperwork"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "text"
+  ],
+  "en": "Every request from the morning rush needs a report and a copy and a copy of the copy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "File the morning's reports"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Three copies each, even fantasy worlds aren't safe from needless bureaucracy."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Update the bounty board"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "Someone grabbed every single goblin quest: the board is almost empty now."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Ask Gerald for a refill"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "As you get close the coffee machine starts hissing like a cat."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "Gerald hisses and produces hot water."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "As you pat him on the dent on his left he purrs and produces some actual coffee."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Head to the tavern"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "update_bounties"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "completeText"
+  ],
+  "en": "The pile is gone. Just when you thought you could relax you hear something shatter in the tavern part."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "3",
+   "completeAny",
+   "0"
+  ],
+  "en": "go_tavern"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "name"
+  ],
+  "en": "Evening Bar Brawl"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "text"
+  ],
+  "en": "The place looks like it's going to turn into an all out brawl any second."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "name"
+  ],
+  "en": "Break up the first fight"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "desc"
+  ],
+  "en": "Step between two very large adventurers and say \"gentlemen\": you're going to get hit."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "failText"
+  ],
+  "en": "Someone's elbow finds your face. The fighting doesn't stop."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "0",
+   "successText"
+  ],
+  "en": "The adventurers make up and go back to drinking together as if nothing happened."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "name"
+  ],
+  "en": "Collect the flying mugs"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "desc"
+  ],
+  "en": "No wonder they use wood there instead of ceramic."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "1",
+   "requires",
+   "0"
+  ],
+  "en": "break_up_fight"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "2",
+   "name"
+  ],
+  "en": "Calm the S-rank party"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "2",
+   "desc"
+  ],
+  "en": "The real problem: four legends who could level the building and are thinking about it."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "2",
+   "failText"
+  ],
+  "en": "The mage's eye twitches: another chair disintegrates. Try again."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "2",
+   "successText"
+  ],
+  "en": "Crisis averted: the adventurers calm down."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "3",
+   "name"
+  ],
+  "en": "Close up for the night"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "3",
+   "desc"
+  ],
+  "en": "Lock the door, mop the floors, cry."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "3",
+   "requires",
+   "0"
+  ],
+  "en": "calm_s_rank"
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "actions",
+   "3",
+   "successText"
+  ],
+  "en": "The guild is closed. Somewhere, a former receptionist is getting eaten by a slime and having the time of her life."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "completeText"
+  ],
+  "en": "Finally: peace."
+ },
+ {
+  "path": [
+   "content",
+   "acts",
+   "guild",
+   "scenes",
+   "4",
+   "completeAny",
+   "0"
+  ],
+  "en": "close_up"
+ }
+]

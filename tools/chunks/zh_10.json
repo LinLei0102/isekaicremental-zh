@@ -1,0 +1,2717 @@
+[
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "title"
+  ],
+  "en": "Back so soon?",
+  "zh": "这么快就回来了？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Oh, you're back already?",
+  "zh": "哦，你已经回来了？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Notice] You have died again. That's two. Personal best is pending.",
+  "zh": "[通知] 你又死了。这是第二次。个人最佳纪录尚待刷新。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Don't worry, I didn't actually expect you to get through it on the first try.",
+  "zh": "别紧张，我本来也没指望你第一把就过。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "The good part: you keep every skill you picked up. They don't do anything sitting in your inventory though: you have to equip them.",
+  "zh": "好处是：捡到的技能全都留着。不过光躺在背包里可不会生效，得装上才行。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "[Tip] The Equip tab shows the skills you own. Click one to put it in an empty slot. Click it again to take it out.",
+  "zh": "[提示] 「装备」页显示你拥有的技能。点击技能可放入空槽位，再点一次取出。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "[Tip] You only get a few slots. Skills are locked in once a run starts, so choose before you go.",
+  "zh": "[提示] 槽位只有几个，而且一轮开始后技能就锁定了，出发前先选好。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "first_death",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "Once ready just let me know and I'll send you right back to the start.",
+  "zh": "准备好了跟我说一声，我立刻把你送回起点。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "title"
+  ],
+  "en": "The workshop",
+  "zh": "工坊"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Tip] Skills can be taken apart and put together. Two or three of the right ones merged make something better.",
+  "zh": "[提示] 技能可以拆开再拼回去。把两三个对的技能合成，就能得到更强的东西。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Tip] Once you've found every skill a merge needs, it shows up under \"Craft or merge\". Click it to merge.",
+  "zh": "[提示] 集齐某个合成所需的全部技能后，它会出现在「制作或合成」里，点一下即可合成。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "[Tip] Spare copies you don't need can be recycled into motes. Motes are raw stat stuff. Some merges want a few on top.",
+  "zh": "[提示] 用不上的多余技能可以回收成微尘。微尘是提纯出来的属性原料，有些合成还要额外搭一点。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "[Tip] Nothing here is ever lost. Recycling a merged skill gives back everything it was made from. Recycling anything else gives motes, and motes craft the same skill again.",
+  "zh": "[提示] 在这儿永远不会血本无归。回收合成技能会原样退回它的材料技能；回收其他技能则得到微尘，而微尘又能把同一个技能重新做出来。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "workshop_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "In other words: there's no wrong button. Recycle what you don't need, collect what a merge is missing, get more powerful.",
+  "zh": "换句话说：没有按错的按钮。回收用不上的，补齐合成缺的，一路变强就完事了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "title"
+  ],
+  "en": "The quest board",
+  "zh": "任务板"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "This is the quest board: every story that needs fixing ends up here.",
+  "zh": "这就是任务板：所有需要返工的故事都挂在这儿。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Tip] Pick a quest to make it your next run. You can switch between quests whenever a run ends.",
+  "zh": "[提示] 选一个任务作为下一轮的目标。每轮结束都可以换任务。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "[Tip] Clearing a quest for the first time earns Favor. Clearing it again earns nothing, so there's no point grinding the same one.",
+  "zh": "[提示] 首次通关任务可获恩惠，再刷一遍就没有了，所以别在同一个任务上死磕。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "[Tip] Quests you've cleared stay open. Your skills and records from them are kept.",
+  "zh": "[提示] 已通关的任务仍可进入，从中获得的技能与纪录都会保留。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "quests_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "You can do them in whatever order you like but I recommend going in order.",
+  "zh": "顺序随你，不过我建议按列表来。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "title"
+  ],
+  "en": "Loose ends",
+  "zh": "收尾工作"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Oh! I almost completely forgot: the sewers!",
+  "zh": "啊！我差点彻底忘了：下水道！"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "What about them? The rats are gone.",
+  "zh": "下水道怎么了？老鼠不是清干净了吗。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Clearing out the rats was the most obvious way to deal with the issue but there's actually a different route.",
+  "zh": "清老鼠是最直白的处理办法，但其实还有另一条路子。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "In fact our bright Hero was expected to find out about it sooner or later: in your case it's just gonna be sooner so there's less total work to do.",
+  "zh": "按剧本，咱们那位聪明的勇者迟早会查到这一层：轮到你只是提早了些，总工作量反倒更少。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "Did you think gigantic rats magically appear in random sewers? Well, in some worlds they do but here you gotta find the actual source.",
+  "zh": "你以为巨型老鼠会凭空冒在随便哪条下水道里？有些世界确实会啦，但在这儿，得先把真正的源头找出来。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "I also added side objectives to the other three quests: they don't add anything new but doing them pays extra favor.",
+  "zh": "我还给另外三个任务加了支线目标：不会多出什么新内容，但完成能额外拿恩惠。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "objectives_intro",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "[Tip] Side objectives are optional goals inside a quest, listed under the scene text. Each one pays Favor once.",
+  "zh": "[提示] 支线目标是任务内的可选目标，列在场景文本下方，每项首次完成可获一次恩惠。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "title"
+  ],
+  "en": "Harder, please",
+  "zh": "再来点难度"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Looks like we're done: all the quests and side objectives are finally complete. Let's pick you a nice place to reincarnate to and I'll even add a bro-...",
+  "zh": "看来全都办妥了：任务和支线目标总算清空。挑个好地方给你转生，我还能附赠一个兄——……"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "Wait a second, I'm getting a call.",
+  "zh": "等一下，我接到个电话。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "...",
+  "zh": "..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "...",
+  "zh": "..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "...",
+  "zh": "..."
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "Sooo, looks like our vacations are postponed...",
+  "zh": "所以嘛，看来假期得往后挪一挪了……"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "I just got a new directive: aside from fixing the stories we're also supposed to \"stress-test\" them.",
+  "zh": "刚下了新指令：除了修剧情，还得给它们做「压力测试」。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "7",
+   "text"
+  ],
+  "en": "Unless specified it's the same quest but with worse conditions.",
+  "zh": "除非另有说明，否则还是同一个任务，只是条件更苛刻。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "8",
+   "text"
+  ],
+  "en": "[Tip] Challenges: pick modifiers on a quest you've cleared (less energy, tougher enemies and so on) before you start it.",
+  "zh": "[提示] 挑战：在已通关的任务上挑选修正（精力更少、敌人更硬之类），再开始挑战。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "9",
+   "text"
+  ],
+  "en": "[Tip] Every modifier level and preset pays Favor the first time you clear the quest with it.",
+  "zh": "[提示] 每个修正等级与预设方案，首次带其通关时都会奖励恩惠。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "10",
+   "text"
+  ],
+  "en": "More work = more favor: that's how it works.",
+  "zh": "干活越多＝恩惠越多，规矩就这么简单。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "11",
+   "text"
+  ],
+  "en": "Time to put that enthusiasm to work.",
+  "zh": "是时候把这份热情派上用场了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "challenges_intro",
+   "lines",
+   "12",
+   "text"
+  ],
+  "en": "I know what you're thinking and no, I don't recommend ignoring them.",
+  "zh": "我知道你在想什么，答案是：不建议无视它们。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "blessings_intro",
+   "title"
+  ],
+  "en": "Blessings",
+  "zh": "祝福"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "blessings_intro",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Tip] Blessings are permanent. They apply to every run, in every quest, and stay forever.",
+  "zh": "[提示] 祝福是永久的，对每一轮、每个任务都生效，永远不会消失。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "blessings_intro",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Tip] Some blessings have several levels. Each level costs more than the last.",
+  "zh": "[提示] 有些祝福可以升多级，每一级都比上一级更贵。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "title"
+  ],
+  "en": "Goblins, handled",
+  "zh": "哥布林，搞定"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "The village is safe, the goblins are gone, and the café hero got a great view of the whole thing.",
+  "zh": "村子平安了，哥布林没了，而咖啡馆那位勇者把全程看了个饱。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "[Notice] The café's review score went up by 0.3 stars. Customers mention \"a free show\".",
+  "zh": "[通知] 咖啡馆评分上涨了 0.3 星。顾客提到「免费现场表演」。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "He didn't lift a finger: just brought the coffee and watched.",
+  "zh": "他一根手指都没动：端上咖啡，然后看戏。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "goblin_season_cleared",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "That's the slow life for you, I'm starting to see the appeal.",
+  "zh": "这就是慢生活啊，我开始有点懂它的魅力了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "entrance_exam_cleared",
+   "title"
+  ],
+  "en": "Exam, passed",
+  "zh": "入学考，通过"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "entrance_exam_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "A+ on breaking the crystal: the examiners are still picking glowing shards out of their robes.",
+  "zh": "砸水晶拿了 A+：考官们这会儿还在从袍子里捡发光碎片。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "front_desk_cleared",
+   "title"
+  ],
+  "en": "Shift, survived",
+  "zh": "值班，熬过来了"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "front_desk_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "A whole day at the front desk: how do you feel?",
+  "zh": "在前台待了整整一天，感觉怎么样？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "front_desk_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "Better than my last j*b on Earth to be honest.",
+  "zh": "说实话，比我在地球上干过的那份破工作强多了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "title"
+  ],
+  "en": "Three jobs",
+  "zh": "三份工作"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "Congrats: all that's left is to clear all the remaining objectives you haven't done yet and we will be done with this mess.",
+  "zh": "恭喜：只剩把还没做的目标全清完，这摊子事就算收尾了。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "(I just hope you didn't sequence break the game and have no idea what is an \"objective\".)",
+  "zh": "（只盼你没把流程玩崩，连「目标」是啥都一头雾水。）"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "What game? What's a \"sequence break\"?",
+  "zh": "什么游戏？什么叫「玩崩流程」？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "Nothing, nothing.",
+  "zh": "没什么，没什么。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "trigger",
+   "questsCleared",
+   "0"
+  ],
+  "en": "goblin_season",
+  "zh": "goblin_season"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "trigger",
+   "questsCleared",
+   "1"
+  ],
+  "en": "entrance_exam",
+  "zh": "entrance_exam"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "three_jobs",
+   "trigger",
+   "questsCleared",
+   "2"
+  ],
+  "en": "front_desk",
+  "zh": "front_desk"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "title"
+  ],
+  "en": "Daily quest, done",
+  "zh": "每日任务，完成"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "0",
+   "text"
+  ],
+  "en": "[Notice] Daily quest completed by a third party. Rewards credited to the account holder.",
+  "zh": "[通知] 每日任务已由第三方代为完成。奖励已计入账户持有人名下。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "1",
+   "text"
+  ],
+  "en": "He slept through the whole thing, and now he's the strongest hunter alive.",
+  "zh": "他全程睡过去，醒来就成了现存最强的猎人。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "2",
+   "text"
+  ],
+  "en": "Does that mean I get his stats?",
+  "zh": "那我是不是能拿到他的属性？"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "3",
+   "text"
+  ],
+  "en": "No, that means you get a notification system. It's a very good one, I asked for the deluxe.",
+  "zh": "不，你拿到的是一套通知系统。品质相当好，我特意选的豪华版。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "4",
+   "text"
+  ],
+  "en": "[Notice] The Goddess has subscribed you to daily quests.",
+  "zh": "[通知] 女神已为你订阅每日任务。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "5",
+   "text"
+  ],
+  "en": "Cancel that.",
+  "zh": "给我取消。"
+ },
+ {
+  "path": [
+   "content",
+   "dialogues",
+   "solo_skilling_cleared",
+   "lines",
+   "6",
+   "text"
+  ],
+  "en": "[Request denied.]",
+  "zh": "[请求已拒绝。]"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_energy",
+   "name"
+  ],
+  "en": "Short on Stamina",
+  "zh": "精力不足"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_energy",
+   "desc"
+  ],
+  "en": "Placeholder. The goddess \"forgot\" to top you up.",
+  "zh": "占位说明。女神「忘了」给你补满。"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_health",
+   "name"
+  ],
+  "en": "Glass Body",
+  "zh": "玻璃身板"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "less_health",
+   "desc"
+  ],
+  "en": "Placeholder. Reincarnated on a budget.",
+  "zh": "占位说明。转生预算有限。"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "tanky_enemies",
+   "name"
+  ],
+  "en": "Tanky Enemies",
+  "zh": "肉盾敌人"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "tanky_enemies",
+   "desc"
+  ],
+  "en": "Placeholder. Everyone else got a defence cheat skill.",
+  "zh": "占位说明。别人都拿到了防御外挂技能。"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "powerful_enemies",
+   "name"
+  ],
+  "en": "Powerful Enemies",
+  "zh": "强力敌人"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "powerful_enemies",
+   "desc"
+  ],
+  "en": "Placeholder. Everyone else got an attack cheat skill.",
+  "zh": "占位说明。别人都拿到了攻击外挂技能。"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "speedy_enemies",
+   "name"
+  ],
+  "en": "Speedy Enemies",
+  "zh": "高速敌人"
+ },
+ {
+  "path": [
+   "content",
+   "modifiers",
+   "speedy_enemies",
+   "desc"
+  ],
+  "en": "Placeholder. Everyone else had three coffees.",
+  "zh": "占位说明。别人都灌了三杯咖啡。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_1",
+   "name"
+  ],
+  "en": "Overleveled Enemies I",
+  "zh": "超等级敌人 I"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_1",
+   "desc"
+  ],
+  "en": "Placeholder. Tanky, Powerful and Speedy Enemies I at once.",
+  "zh": "占位说明。「肉盾敌人 I」「强力敌人 I」「高速敌人 I」同时生效。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_2",
+   "name"
+  ],
+  "en": "Overleveled Enemies II",
+  "zh": "超等级敌人 II"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_2",
+   "desc"
+  ],
+  "en": "Placeholder. Tanky, Powerful and Speedy Enemies II at once.",
+  "zh": "占位说明。「肉盾敌人 II」「强力敌人 II」「高速敌人 II」同时生效。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_3",
+   "name"
+  ],
+  "en": "Overleveled Enemies III",
+  "zh": "超等级敌人 III"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "overleveled_3",
+   "desc"
+  ],
+  "en": "Placeholder. Tanky, Powerful and Speedy Enemies III at once.",
+  "zh": "占位说明。「肉盾敌人 III」「强力敌人 III」「高速敌人 III」同时生效。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_1",
+   "name"
+  ],
+  "en": "Overleveled Enemies: Juiced Up I",
+  "zh": "超等级敌人：强化改造 I"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_1",
+   "desc"
+  ],
+  "en": "Placeholder. Overleveled Enemies I, through the Mad Scientist's lab.",
+  "zh": "占位说明。「超等级敌人 I」，再过一遍疯狂科学家的实验室。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_1",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem",
+  "zh": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_2",
+   "name"
+  ],
+  "en": "Overleveled Enemies: Juiced Up II",
+  "zh": "超等级敌人：强化改造 II"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_2",
+   "desc"
+  ],
+  "en": "Placeholder. Overleveled Enemies II, through the Mad Scientist's lab.",
+  "zh": "占位说明。「超等级敌人 II」，再过一遍疯狂科学家的实验室。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_2",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem",
+  "zh": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_3",
+   "name"
+  ],
+  "en": "Overleveled Enemies: Juiced Up III",
+  "zh": "超等级敌人：强化改造 III"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_3",
+   "desc"
+  ],
+  "en": "Placeholder. Overleveled Enemies III, through the Mad Scientist's lab.",
+  "zh": "占位说明。「超等级敌人 III」，再过一遍疯狂科学家的实验室。"
+ },
+ {
+  "path": [
+   "content",
+   "challengeSets",
+   "juiced_3",
+   "quests",
+   "0"
+  ],
+  "en": "rat_problem",
+  "zh": "rat_problem"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "key_under_rock",
+   "name"
+  ],
+  "en": "Key under the rock",
+  "zh": "石头底下的钥匙"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "key_under_rock",
+   "desc"
+  ],
+  "en": "The hero hid the sewer key under a big rock next to the grate.",
+  "zh": "勇者把下水道钥匙藏在了铁栅旁一块大石头底下。"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "orb_sweet_spot",
+   "name"
+  ],
+  "en": "The orb's sweet spot",
+  "zh": "测定球的最佳落点"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "orb_sweet_spot",
+   "desc"
+  ],
+  "en": "The guild's measuring orb works if you hit it top left, a bit to the side.",
+  "zh": "公会的测定球打在左上角再偏一点就会起反应。"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "registrars_name",
+   "name"
+  ],
+  "en": "The registrar's name",
+  "zh": "登记员的名字"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "registrars_name",
+   "desc"
+  ],
+  "en": "The registrar at the academy gates is called Marta. Say hi and she waves you past the queue.",
+  "zh": "学院门口的登记员叫玛尔塔。打个招呼，她就会挥手让你免排队。"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "exam_answers",
+   "name"
+  ],
+  "en": "The exam answers",
+  "zh": "考试答案"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "exam_answers",
+   "desc"
+  ],
+  "en": "The academy's written entrance exam has the same questions every time. You know them all.",
+  "zh": "学院的入学笔试每次都是同一套题。你全都会。"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "camp_location",
+   "name"
+  ],
+  "en": "The way to the goblin camp",
+  "zh": "去哥布林营地的路"
+ },
+ {
+  "path": [
+   "content",
+   "knowledge",
+   "camp_location",
+   "desc"
+  ],
+  "en": "Straight through the ferns, left at the rock shaped like a goblin. No need to follow the tracks.",
+  "zh": "径直穿过蕨丛，看到像哥布林的石头就左转。不用跟着脚印走。"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "weapon",
+   "name"
+  ],
+  "en": "Weapon",
+  "zh": "武器"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "armor",
+   "name"
+  ],
+  "en": "Armor",
+  "zh": "护甲"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "offhand",
+   "name"
+  ],
+  "en": "Off-hand",
+  "zh": "副手"
+ },
+ {
+  "path": [
+   "content",
+   "itemSlots",
+   "tool",
+   "name"
+  ],
+  "en": "Tool",
+  "zh": "工具"
+ },
+ {
+  "path": [
+   "content",
+   "itemProvides",
+   "lockpick"
+  ],
+  "en": "a lockpick",
+  "zh": "一把开锁器"
+ },
+ {
+  "path": [
+   "content",
+   "itemProvides",
+   "light"
+  ],
+  "en": "a light",
+  "zh": "一盏照明灯"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "vermin",
+   "name"
+  ],
+  "en": "Vermin",
+  "zh": "害兽"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "construct",
+   "name"
+  ],
+  "en": "Construct",
+  "zh": "构装体"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "humanoid",
+   "name"
+  ],
+  "en": "Humanoid",
+  "zh": "人形生物"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "greenskin",
+   "name"
+  ],
+  "en": "Greenskin",
+  "zh": "绿皮"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "insect",
+   "name"
+  ],
+  "en": "Insect",
+  "zh": "虫类"
+ },
+ {
+  "path": [
+   "content",
+   "enemyTags",
+   "undead",
+   "name"
+  ],
+  "en": "Undead",
+  "zh": "亡灵"
+ },
+ {
+  "path": [
+   "content",
+   "currency",
+   "name"
+  ],
+  "en": "Favor",
+  "zh": "恩惠"
+ },
+ {
+  "path": [
+   "content",
+   "currency",
+   "icon"
+  ],
+  "en": "✦",
+  "zh": "✦"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "0",
+   "title"
+  ],
+  "en": "Actions",
+  "zh": "行动"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "0",
+   "text",
+   "0"
+  ],
+  "en": "Click an action to work on it.",
+  "zh": "点击行动即可开始执行。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "0",
+   "text",
+   "1"
+  ],
+  "en": "The stats listed on it decide how fast it goes: hover over an action or the stats on the left for more info.",
+  "zh": "上面列出的属性决定执行速度：把鼠标悬停在行动或左侧属性上可查看详情。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "1",
+   "title"
+  ],
+  "en": "Energy",
+  "zh": "精力"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "1",
+   "text",
+   "0"
+  ],
+  "en": "Everything you do costs energy. When it runs out, the loop ends and you start over from the beginning.",
+  "zh": "做什么都要耗精力。精力归零时本轮轮回结束，从开头重新开始。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "1",
+   "text",
+   "1"
+  ],
+  "en": "You keep the skills you found and the memories you made.",
+  "zh": "找到的技能和唤起的记忆都会保留。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "2",
+   "title"
+  ],
+  "en": "Resting",
+  "zh": "休息"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "2",
+   "text",
+   "0"
+  ],
+  "en": "Resting refills your health and mana. It costs energy like any other action.",
+  "zh": "休息可回满生命与魔力，但也和别的行动一样消耗精力。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "3",
+   "title"
+  ],
+  "en": "New actions",
+  "zh": "新行动"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "3",
+   "text",
+   "0"
+  ],
+  "en": "Sometimes new actions unlock in scenes you've already visited: look out for \"NEW\" tags.",
+  "zh": "已经去过的场景里偶尔也会解锁新行动：留意「NEW」标签。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "4",
+   "title"
+  ],
+  "en": "Optional actions",
+  "zh": "可选行动"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "4",
+   "text",
+   "0"
+  ],
+  "en": "Optional actions only drop skills: they don't move the story forward or give any other benefit. Do them when you want the skill.",
+  "zh": "可选行动只会掉落技能，既不推剧情也没别的收益。想要那个技能时再做就行。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "5",
+   "title"
+  ],
+  "en": "Repeat actions",
+  "zh": "可重复行动"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "5",
+   "text",
+   "0"
+  ],
+  "en": "Right-click an action to do it just once: handy when you need an exact number, like 3 pieces of scrap.",
+  "zh": "右键点击行动可只执行一次：需要精确数量时很方便，比如正好 3 块废铁。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "5",
+   "text",
+   "1"
+  ],
+  "en": "On a one-time action, right-click fills it up to 99% and stops, so you can finish it later with a click.",
+  "zh": "对一次性行动右键，会推进到 99% 停住，之后点一下就能收尾。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "6",
+   "title"
+  ],
+  "en": "Skill drops",
+  "zh": "技能掉落"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "6",
+   "text",
+   "0"
+  ],
+  "en": "You found a skill! Actions and fights can drop skills: hover an action to see which ones and how likely they are.",
+  "zh": "捡到技能了！行动和战斗都可能掉技能：悬停行动可查看掉落列表与概率。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "6",
+   "text",
+   "1"
+  ],
+  "en": "Every time the same skill drops, its chance goes down for good: 100%, then 50%, 33%, 25% and so on. A skill you already have plenty of copies of gets rare.",
+  "zh": "同一个技能每掉一次，掉率就永久降低：100%、50%、33%、25%……手里已经攒了一堆的技能会越来越难出。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "7",
+   "title"
+  ],
+  "en": "Fights",
+  "zh": "战斗"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "7",
+   "text",
+   "0"
+  ],
+  "en": "Fights play out on their own, using your stats and equipped skills.",
+  "zh": "战斗会根据你的属性和已装备技能自动进行。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "7",
+   "text",
+   "1"
+  ],
+  "en": "Hover the card to see your odds, what you'll deal and take, and how the enemy fights.",
+  "zh": "悬停卡片可查看胜率、预估输出与承伤，以及敌人的战斗方式。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "8",
+   "title"
+  ],
+  "en": "Memories",
+  "zh": "记忆"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "8",
+   "text",
+   "0"
+  ],
+  "en": "◈ Reveals a memory: what you learn here stays with you in every loop. Memories can make actions shorter, open shortcuts or show you things you couldn't know before.",
+  "zh": "◈ 唤起一段记忆：在这里学到的东西会伴随你每一次轮回。记忆能缩短行动时间、开启捷径，或让你看到原本无从得知的线索。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "9",
+   "title"
+  ],
+  "en": "Training",
+  "zh": "训练"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "9",
+   "text",
+   "0"
+  ],
+  "en": "Training raises a stat for good: one step each time you finish it.",
+  "zh": "训练可永久提升一项属性：每完成一次涨一档。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "10",
+   "title"
+  ],
+  "en": "Automation",
+  "zh": "自动化"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "10",
+   "text",
+   "0"
+  ],
+  "en": "Anything you completed in an earlier loop can now be automated. Set each action: Skip leaves it out, Do does it once, ×N repeats it, ∞ until the scene ends.",
+  "zh": "此前轮回中完成过的行动都可以自动化。为每项行动设定方式：跳过＝不执行，执行＝做一次，×N＝重复 N 次，∞＝一直做到场景结束。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "10",
+   "text",
+   "1"
+  ],
+  "en": "The plan runs from top to bottom: drag the cards or use the arrows to change the order. Menu → Automation shows the plans of every scene you've been to.",
+  "zh": "计划从上往下依次执行：拖动卡片或用箭头调整顺序。「菜单 → 自动化」可查看去过的每个场景的计划。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "11",
+   "title"
+  ],
+  "en": "The Auto button",
+  "zh": "「自动」按钮"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "11",
+   "text",
+   "0"
+  ],
+  "en": "Turn automation on here, or press Space. Clicking an action yourself turns it off again.",
+  "zh": "在这里开启自动化，或按空格键。自己点击行动会再次关闭自动化。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "12",
+   "title"
+  ],
+  "en": "Your skills",
+  "zh": "你的技能"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "12",
+   "text",
+   "0"
+  ],
+  "en": "All your skills. Hover one to see what it does: the colour of its frame is its rarity, and rarer means stronger.",
+  "zh": "你拥有的全部技能。悬停可看效果：边框颜色代表稀有度，越稀有越强。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "12",
+   "text",
+   "1"
+  ],
+  "en": "Click a skill to equip it.",
+  "zh": "点击技能即可装备。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "13",
+   "title"
+  ],
+  "en": "Skill slots",
+  "zh": "技能槽位"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "13",
+   "text",
+   "0"
+  ],
+  "en": "Only equipped skills do anything, and you have a few slots. Click an equipped skill to take it out, or drag skills to swap them.",
+  "zh": "只有装备上的技能才生效，而槽位有限。点击已装备技能可卸下，拖动技能可互换位置。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "14",
+   "title"
+  ],
+  "en": "Next loop",
+  "zh": "下一轮轮回"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "14",
+   "text",
+   "0"
+  ],
+  "en": "Your stats for the next loop, with your equipped skills counted in. Higher stats mean faster actions and stronger fights.",
+  "zh": "计入已装备技能后，你在下一轮轮回的属性。属性越高，行动越快、战斗越强。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "15",
+   "title"
+  ],
+  "en": "Recycling",
+  "zh": "回收"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "15",
+   "text",
+   "0"
+  ],
+  "en": "Right-click a skill to recycle one copy into motes (a spare one: your equipped copy goes last). Merged skills come apart into the skills they were made from.",
+  "zh": "右键点击技能，可将一份回收为微尘（优先拿多余的，已装备的那份留到最后）。合成技能则会拆回制作它时用到的技能。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "16",
+   "title"
+  ],
+  "en": "Motes",
+  "zh": "微尘"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "16",
+   "text",
+   "0"
+  ],
+  "en": "Your motes, one kind per stat. Recycling gives them, crafting spends them.",
+  "zh": "你持有的微尘，每种属性各一类。回收产出，制作消耗。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "17",
+   "title"
+  ],
+  "en": "Craft or merge",
+  "zh": "制作或合成"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "17",
+   "text",
+   "0"
+  ],
+  "en": "Craft or merge: every skill you've ever found can be crafted again from motes, so recycling is never a loss.",
+  "zh": "制作或合成：凡是找到过的技能都能用微尘重做，所以回收绝不亏本。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "17",
+   "text",
+   "1"
+  ],
+  "en": "Merges show up here too, as soon as you've found every skill they need. One click combines them into something stronger.",
+  "zh": "一旦集齐某个合成所需的全部技能，它也会出现在这里，点一下就能合成为更强的技能。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "18",
+   "title"
+  ],
+  "en": "New merge",
+  "zh": "新合成配方"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "18",
+   "text",
+   "0"
+  ],
+  "en": "A new merge is ready. Open the Workshop to see it.",
+  "zh": "有新的合成可以做了，去工坊看看吧。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "19",
+   "title"
+  ],
+  "en": "Merging",
+  "zh": "合成"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "19",
+   "text",
+   "0"
+  ],
+  "en": "A merge! Hover it to see what it needs, then click it to merge.",
+  "zh": "解锁合成啦！悬停查看所需材料，再点一下完成合成。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "19",
+   "text",
+   "1"
+  ],
+  "en": "Merging is never final: recycling a merged skill gives back the skills it was made from.",
+  "zh": "合成不是终局：回收合成技能会原样退回它的材料技能。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "20",
+   "title"
+  ],
+  "en": "Food",
+  "zh": "食物"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "20",
+   "text",
+   "0"
+  ],
+  "en": "Food gives energy back, and it's eaten by itself as soon as none of it would be wasted: +20 energy food is eaten at 280/300.",
+  "zh": "食物能回复精力，一旦吃了不浪费就会自动下肚：比如 +20 精力的食物会在 280/300 时自动吃掉。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "20",
+   "text",
+   "1"
+  ],
+  "en": "Auto keeps at least one on you: when you run out, whatever you're doing pauses while this action runs once, then carries on.",
+  "zh": "自动化会至少给你留一份：用光时，当前行动会暂停，先执行本行动一次，再接着干。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "21",
+   "title"
+  ],
+  "en": "Top up",
+  "zh": "补货"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "21",
+   "text",
+   "0"
+  ],
+  "en": "Top up stops this action at 99%, gathers every food in this scene you can automate until you can't carry more, then finishes it. Leave the scene with full pockets.",
+  "zh": "「补货」会把本行动停在 99%，把本场景中能自动化的食物一路采到装不下，再收尾。离开时兜里塞得满满当当。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "22",
+   "title"
+  ],
+  "en": "Daily quest",
+  "zh": "每日任务"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "22",
+   "text",
+   "0"
+  ],
+  "en": "Loop time counts down while you work here. When it runs out before the dailies are done, you're pulled into the penalty zone, mid-action.",
+  "zh": "你在这儿干活时，轮回时限会一路倒数。若每日任务没做完就归零，你会被当场拽进惩罚区。"
+ },
+ {
+  "path": [
+   "extra",
+   "tips",
+   "22",
+   "text",
+   "1"
+  ],
+  "en": "Survive it and you go back to what you were doing, with a fresh countdown. Each trip in the same loop is harder.",
+  "zh": "撑过去就能回到手头的活儿，并重新获得一段倒计时。同一轮回里每进去一次都会更难。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Added",
+  "zh": "新增"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "A new, longer quest: Solo Skilling. It unlocks once you've earned 400 Favor in total. The weakest hunter alive got a System that orders a daily workout, and he won't do a single push-up: do his dailies, help a smith forge you some armor, clear the subway gate and survive the double dungeon. Three acts, 16 scenes, 14 new skills and 5 new merges (some need skills from the earlier quests), and a side objective.",
+  "zh": "新增一条更长的新任务：独自练级。累计获得 400 恩惠后解锁。现存最弱的猎人得到一套天天催他锻炼的系统，可他连一个俯卧撑都不肯做：替他跑完每日任务、帮铁匠给你打一身护甲、破开地铁闸口，再在双重地下城里活下来。共 3 幕、16 个场景、14 个新技能和 5 个新合成（部分需要先前任务里的技能），外加一个支线目标。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "The daily quest: while you're in its act, a System window counts loop time down. Miss the deadline before the four dailies are done and you're pulled into the penalty zone mid-action. Collect food, beat a centipede that gets stronger with every trip, and you're sent back to what you were doing with a fresh countdown. Midnight stops it for good.",
+  "zh": "每日任务：身处这一幕时，系统窗口会倒数轮回时限。四项日常没做完就过了期限，你会被当场拽进惩罚区。收集食物、打倒一只每进去一次就更强的蜈蚣，就能回到手头的活儿，并重新拿到一段倒计时。午夜一过，这套机制就彻底停摆。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Party members and dungeon auras: some characters give you a bonus for the rest of the loop once they join, and some scenes make every action there cost extra.",
+  "zh": "同伴与地下城光环：部分角色加入后，会在本轮余下的轮回里给你加成；部分场景则会让里头的每项行动多耗精力。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Full Recovery: an item that saves you once from dying, back to full health.",
+  "zh": "完全恢复：一件能救你一次命的物品，使用后生命回满。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Challenges for Solo Skilling: 50 / 100 / 200 Favor per modifier level, and 100 / 200 / 400 for each Overleveled Enemies preset.",
+  "zh": "「独自练级」的挑战：每个修正等级奖励 50 / 100 / 200 恩惠，每个「超等级敌人」预设奖励 100 / 200 / 400 恩惠。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "New blessings once you've cleared Solo Skilling: +10% health and +10% damage per level, and +2 to a stat per level for every stat (3 levels each, 50 / 100 / 150 Favor).",
+  "zh": "通关「独自练级」后解锁新祝福：每级 +10% 生命与 +10% 伤害，以及每项属性每级 +2 点（各 3 级，每级 50 / 100 / 150 恩惠）。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "New skill bonuses: more skill drop chance, and more energy from food.",
+  "zh": "新增技能加成：提高技能掉落率，以及食物回复的精力。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "A Join Discord button at the bottom, next to Menu and Save.",
+  "zh": "底部「菜单」和「存档」旁边加了个「加入 Discord」按钮。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "Icons for every skill and item (placeholders from game-icons.net), and a Credits tab in the Menu for the artists who made them.",
+  "zh": "为所有技能和物品补上了图标（占位图来自 game-icons.net），并在「菜单」中新增「致谢」页签，鸣谢绘制这些图标的画师。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "10",
+   "h"
+  ],
+  "en": "Changed",
+  "zh": "改动"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "11",
+   "li"
+  ],
+  "en": "Health bonuses from skills and blessings are percentages now, so they keep up as your Constitution grows. Big Bones gives +15% health (was +25), and Sturdier Body gives +5% health per level (was +10).",
+  "zh": "技能与祝福提供的生命加成改为百分比，这样会随着体质成长一起水涨船高。「大骨架」改为 +15% 生命（原 +25），「结实身躯」改为每级 +5% 生命（原 +10）。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "12",
+   "li"
+  ],
+  "en": "Stronger Arms gives +5% damage per level (was +1 damage).",
+  "zh": "「强健臂膀」改为每级 +5% 伤害（原 +1 伤害）。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "13",
+   "li"
+  ],
+  "en": "Fight predictions keep up better: resting before a fight updates its win chance as you heal, instead of showing the low-health prediction until well into the fight. A fight you're in is re-predicted every 3 seconds (was 10), with 50 simulated fights each time (was 200).",
+  "zh": "战斗预测更跟得上变化了：开打前休息回血时，胜率会同步刷新，不再一路顶着低生命时的预测直到打进去一半。正在进行的战斗每 3 秒重新预测一次（原 10 秒），每次模拟 50 场（原 200 场）。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "14",
+   "li"
+  ],
+  "en": "Action hovers no longer show the exact bad luck protection bonus: after some failed chance rolls they just say your luck is improving. The success chance shown is still the real one.",
+  "zh": "行动悬停提示不再显示「非酋保护」的具体加成数值：连续几次概率判定失败后，只会提示你的运气正在变好。显示的成功率依旧是真实值。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "15",
+   "h"
+  ],
+  "en": "Fixed",
+  "zh": "修复"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "16",
+   "li"
+  ],
+  "en": "The Records window no longer pushes the log out of the way as a quest gets longer: it keeps its size and scrolls, following the scene you're in.",
+  "zh": "任务变长时，「纪录」窗口不再把系统日志挤到一边：它会保持大小并随当前场景滚动。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "0",
+   "blocks",
+   "17",
+   "li"
+  ],
+  "en": "An action that also gives an item you can't carry more of is no longer blocked unless it's repeatable: the extra is just left behind.",
+  "zh": "若行动还会产出已到携带上限的物品，除非该行动可重复，否则不再被卡死：多出来的部分直接留在原地。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Added",
+  "zh": "新增"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Bad luck protection. A skill you've never found gets more likely to drop with every attempt at the action, and is certain by three times the attempts you'd expect to need (a 10% drop: by the 30th). Failed chance rolls also build up luck that makes later chance actions likelier, in any scene and in the next loops, until it's paid back; it resets when you start another quest or other challenges. It only helps a build that's good enough: a build that needs perfect rolls still fails most of the time.",
+  "zh": "非酋保护。从未见过的技能，每多做一次对应行动掉率就更高，最迟在预期次数的 3 倍时必定掉落（10% 掉率：第 30 次保底）。概率判定失败也会积攒运气，提高之后所有场景及后续轮回中概率行动的成功率，攒够兑现为止；切换任务或其他挑战时会重置。它只帮得住本来就行得通的配装：需要次次极品判定的套路，照样大概率翻车。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Optional actions: actions that only drop skills (Find the lost sword, Read up on fire magic, Practice mana control) say Optional on their card, with a tip the first time you see one.",
+  "zh": "可选行动：只掉技能、不推剧情的行动（「寻找失落的剑」「研读火魔法」「练习魔力控制」）会在卡片上标出「可选」，首次见到时还会弹出提示。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Click an action in \"Where your energy went\" (after a loop) to filter your inventory and the Craft or merge list for skills that help with it: ones that give a stat it uses or boost one of its tags. Click it again, or the × on the filter, to turn it off.",
+  "zh": "在轮回结束后的「精力去向」里点击某项行动，可筛选背包和「制作或合成」列表，找出对它有帮助的技能：提供它所用属性或强化其标签的技能。再点一次，或点筛选条上的 ×，即可取消。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "A tag filter next to the inventory searches: pick a tag (+searching, +lockpicking...) to see the skills that make those actions faster or more likely to succeed.",
+  "zh": "背包搜索旁新增标签筛选：选一个标签（+搜寻、+开锁……），就能看到让对应行动更快或更易成功的技能。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "5",
+   "h"
+  ],
+  "en": "Changed",
+  "zh": "改动"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Menu → Automation shows much more: each scene's description, and for every action what it needs first (other actions, repeats, items, memories), its type icon, the same info as its card (stats, tags, ends scene...), what it uses up, its success chance and what it drops. Actions that are gone for good (finished, mastered, or replaced by a memory) aren't listed there any more.",
+  "zh": "「菜单 → 自动化」显示的内容丰富多了：每个场景的说明，以及每项行动的前置条件（其他行动、重复次数、物品、记忆）、类型图标、卡片上的信息（属性、标签、是否结束场景……）、消耗品、成功率和掉落。已经永久消失的行动（完成、精通或被记忆替代）不再列在其中。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Action tags (SEARCHING, LABOR, CRAFTING...) stand out on action cards and their hovers: they're bold blue capitals now.",
+  "zh": "行动标签（搜寻、劳作、制作……）在行动卡片和悬停提示里更显眼了：现在是蓝色加粗样式。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "The red (fights, health, warnings) is a little cooler. Training labels are light orange, and the yellows (objectives, blessings, boosted rests, the Goddess's name...) are all one pale yellow. The light blue (times on cards, travel, headings, links) is a calmer grey-blue.",
+  "zh": "红色（战斗、生命、警告）调得更冷了些。训练标签改用浅橙，而各种黄色（目标、祝福、强化休息、女神的名字……）统一成一种淡黄。浅蓝（卡片上的耗时、移动、标题、链接）改成更平和的灰蓝。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "One bright green everywhere: the energy bar, \"+energy\" on cards, the action you're doing, rests and everything else that was green, and mana is a stronger blue, the same on the top bar and on fight cards.",
+  "zh": "亮绿色现在一统天下：精力条、卡片上的「+精力」、正在执行的行动、休息以及所有原本发绿的地方；魔力则改成更饱和的蓝色，顶栏和战斗卡片上保持一致。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "10",
+   "li"
+  ],
+  "en": "The filter dropdowns only offer what's actually in the list: rarities, stats and tags of the skills you can see, narrowed by the other filters (with \"Helps with: Sort the request board\", Stats offers Wisdom and Luck, Tags just +searching). Rare shows up once you have a rare skill.",
+  "zh": "筛选下拉菜单只列出当前列表里真正存在的选项：按其他筛选条件收窄后的可见技能的稀有度、属性与标签（例如选「有助于：整理委托板」时，属性只给智慧和幸运，标签只给 +搜寻）。手里有稀有技能后才会出现「稀有」这一项。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "11",
+   "li"
+  ],
+  "en": "In Craft or merge, skills you haven't found and merges you haven't unlocked (the dotted ones) are hidden while a filter is on, except with Unowned.",
+  "zh": "在「制作或合成」中启用筛选时，未获得的技能与未解锁的合成（虚线那些）会被隐藏，选「未拥有」时除外。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "12",
+   "h"
+  ],
+  "en": "Fixed",
+  "zh": "修复"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "13",
+   "li"
+  ],
+  "en": "A side objective you could no longer complete (like Decaf shift after brewing the coffee) only turned red once you started another action. It fails right away now.",
+  "zh": "已无法完成的支线目标（比如冲完咖啡后的「无咖啡因班次」）以前要等开始另一项行动才会变红，现在会立刻判定失败。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "1",
+   "blocks",
+   "14",
+   "li"
+  ],
+  "en": "Speedrun records show every scene now, not just a few. Each scene is timed when you complete it (or leave it through a branch like the secret passage) and is listed under its own name: before, a scene's time was the moment you entered the next one, so it showed up under the wrong name. Your best times carry over.",
+  "zh": "速通纪录现在会列出每一个场景，不再只挑几个。每个场景在完成时（或经密道之类的分支离开时）单独计时，并记在对应场景名下：此前场景用时记的是进入下一场景的时刻，结果挂到了别人的名下。你已有的最佳纪录会保留。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Fixed",
+  "zh": "修复"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Saves no longer fail when the browser's small save space fills up (on itch.io every browser game shares it, so other games could fill it). Saves now go to a much bigger storage space (IndexedDB), and your current save moves there by itself the first time you load the game.",
+  "zh": "浏览器那点小小的存档空间满了也不再存失败（在 itch.io 上所有网页游戏共用这块空间，别的游戏也能把它塞满）。现在存档改存到宽敞得多的 IndexedDB 里，首次加载游戏时会自动把当前存档搬过去。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "If saving ever fails anyway, the game keeps playing and warns you to export your save, instead of crashing.",
+  "zh": "万一存档还是失败了，游戏也不会崩溃，而是继续运行并提醒你导出存档。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "2",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "A failed save when a run ended (for example on death) could freeze the game until you reloaded. Errors like that can no longer stop the game.",
+  "zh": "一轮结束（例如死亡）时存档失败，可能会把游戏卡死到只能刷新。这类错误现在不会再让游戏停摆。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Added",
+  "zh": "新增"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Tutorial tips: small windows that point at the thing they explain, the first time it matters. They cover the basics of a loop, automation, and especially skills and the Workshop. Basic tips can be skipped on the first one, and Menu → Settings has all tips, advanced only, or none, plus \"Show all tips again\".",
+  "zh": "新手教程提示：在第一次用得上时，弹出指向对应元素的小窗口。内容涵盖轮回基础、自动化，尤其是技能与工坊。第一条基础提示可直接跳过；「菜单 → 设置」里可选全部提示、仅进阶提示或关闭提示，还有「重新显示所有提示」。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Behind the scenes stuff for the future.",
+  "zh": "一些为将来准备的幕后改动。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "3",
+   "h"
+  ],
+  "en": "Changed",
+  "zh": "改动"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Skill id changes to make it more readable on my side: shouldn't affect the players but if you notice any weird behavior or missing skills please let me know.",
+  "zh": "调整了技能 id，方便我自己看代码：理论上不影响玩家，但要是发现什么奇怪行为或技能消失，麻烦告诉我一声。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Gathering gives resources: Collect scrap, Collect wood, Haul logs and Gather sturdy branches now give a Scrap, Driftwood, Log or Sturdy Branch each time, and the gate, campfire, barricade and traps need and use up those resources instead of counting repeats. You can click them any time and they use the resources up as they go (one at the start, the rest along the way), showing what's still missing, like \"Fix the gate mechanism (needs 2 more scrap)\"; if you run out partway, the progress waits for you.",
+  "zh": "采集现在产出资源：「收集废铁」「收集木材」「搬运原木」「采集结实树枝」每次分别给 1 份废铁、浮木、原木或结实树枝；闸门、营火、路障和陷阱改为消耗这些资源，不再靠数重复次数。随时都能点它们，资源会边做边扣（开头先扣一份，其余在过程中逐步消耗），并显示还缺什么，例如「修好闸门机关（还需 2 块废铁）」；半路用光了，进度会原地等你补货。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Crafting fetches its own resources: if the gathering action (Collect scrap...) can be automated, clicking the gate or the campfire gathers what's missing first, then goes back, even when the plan skips the gathering action. Without it, you get \"Can't start Fix the gate mechanism: missing scrap\", and automation pauses when it runs out. New setting: \"Automation skips the crafting actions it can't fully complete\".",
+  "zh": "制作会自己去备料：只要对应的采集行动（「收集废铁」之类）已可自动化，点击闸门或营火时会先补齐缺的材料再回来，哪怕计划里跳过了那项采集。没解锁的话则提示「无法开始『修好闸门机关』：缺少废铁」，材料用尽时自动化也会暂停。新增设置：「自动化跳过无法完全完成的制作行动」。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Resources have a carry limit (3 Scrap, 2 Driftwood, 3 Logs, 3 Sturdy Branches): once you have that many, the action that gathers them locks until you use some, so you don't waste time gathering more than you need.",
+  "zh": "资源有携带上限（废铁 3、浮木 2、原木 3、结实树枝 3）：攒到上限后，对应的采集行动会锁住，直到用掉一些，省得你白费工夫狂采一堆用不上的东西。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "You can drag action cards into a new order before their automation is unlocked, so the plan is lined up for later.",
+  "zh": "自动化还没解锁时也能先拖动行动卡片排好顺序，提前把计划列整齐。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "Recycling is now a right-click on a skill in the Workshop inventory (a spare copy goes first). The \"Selected\" box is gone.",
+  "zh": "回收改为在工坊背包里右键点击技能（优先消耗多余的那份）。原来的「已选中」框已移除。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "3",
+   "blocks",
+   "10",
+   "li"
+  ],
+  "en": "The \"skill drop chances halve\" line in action details moved into a tutorial tip about skill drops.",
+  "zh": "行动详情里的「技能掉率减半」说明挪进了技能掉落相关的教程提示。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "0",
+   "h"
+  ],
+  "en": "Changed",
+  "zh": "改动"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "1",
+   "li"
+  ],
+  "en": "Right-clicking a one-time action now does it up to 99% and stops, so you can finish it later with a click. Repeatable actions still do one repeat.",
+  "zh": "右键一次性行动现在会推进到 99% 停住，之后点一下即可收尾；可重复行动仍是一次只做一轮。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Merges no longer have to be guessed. As soon as you've found every skill a merge needs, it's announced and shows up in Workshop → Craft or merge with its full recipe: one click merges it. The old way (selecting skills and pressing Merge) and the merge hints are gone.",
+  "zh": "合成不用再靠猜了。集齐所需技能后会立刻通知你，并在「工坊 → 制作或合成」里连同完整配方一并亮出：点一下即合成。旧的操作方式（选中技能再按「合成」）和合成提示均已移除。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Rat Problem: \"Look for gear\" and \"Collect the gear\" are now at the top of the Maintenance Gate, so they're harder to miss.",
+  "zh": "「老鼠之患」：『寻找齿轮』和『收集齿轮』现在移到维修闸门列表的最上方，不容易漏掉了。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Automation now only handles actions you've completed in an earlier loop. Your first loop is fully by hand, and anything you complete can be automated from the next loop on.",
+  "zh": "自动化现在只接管你在之前轮回里完成过的行动。第一轮全程手操，之后凡是完成过的行动，从下一轮起都能交给自动化。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Action cards are easier to read: brighter text, cards left out of your automation plan no longer fade, and planned ones get a blue edge instead. The action you're doing now is green.",
+  "zh": "行动卡片更好读了：文字更亮，没排进自动化计划的卡片不再变暗，改为给已排入计划的卡片加一圈蓝边；正在执行的行动则是绿色。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Actions you see for the first time glow with a NEW tag until you move the mouse over them.",
+  "zh": "首次见到的行动会带着「NEW」标签发光，鼠标移上去才消停。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "4",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Clicking or right-clicking an action yourself now switches automation off, so it doesn't take over again right after. Space or the Auto button turns it back on.",
+  "zh": "自己点击或右键行动现在会关掉自动化，免得它紧接着又抢回控制权。按空格或点「自动」按钮即可重新开启。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "0",
+   "p"
+  ],
+  "en": "The first public release.",
+  "zh": "首个公开发布版本。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "1",
+   "h"
+  ],
+  "en": "Added",
+  "zh": "新增"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "2",
+   "li"
+  ],
+  "en": "Four quests: Rat Problem, Front Desk, Entrance Exam and Goblin Season.",
+  "zh": "四个任务：「老鼠之患」「前台」「入学考试」「哥布林季」。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "3",
+   "li"
+  ],
+  "en": "Skills that drop from actions and fights, with crafting and merging in the Workshop.",
+  "zh": "从行动与战斗中掉落的技能，以及在工坊进行的制作与合成。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "4",
+   "li"
+  ],
+  "en": "Training, memories and shortcuts that carry over between loops.",
+  "zh": "可跨轮回保留的训练、记忆与捷径。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "5",
+   "li"
+  ],
+  "en": "Automation plans for every scene, with drag and drop.",
+  "zh": "每个场景的自动化计划，支持拖拽排序。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "6",
+   "li"
+  ],
+  "en": "Side objectives for every quest, and blessings to spend Favor on.",
+  "zh": "每个任务都有支线目标，还有可供消耗恩惠的祝福。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "7",
+   "li"
+  ],
+  "en": "Challenges: enemy and player modifiers, and Overleveled Enemies presets that reward Favor.",
+  "zh": "挑战：敌人与玩家侧的修正，以及能奖励恩惠的「超等级敌人」预设。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "8",
+   "li"
+  ],
+  "en": "The Codex, run history, records and fight predictions.",
+  "zh": "图鉴、轮次记录、纪录与战斗预测。"
+ },
+ {
+  "path": [
+   "extra",
+   "changelog",
+   "5",
+   "blocks",
+   "9",
+   "li"
+  ],
+  "en": "Save export and import, UI scale and other display settings.",
+  "zh": "存档导出与导入、界面缩放及其他显示设置。"
+ }
+]

@@ -1,0 +1,2950 @@
+[
+ {
+  "path": [
+   "ui",
+   "fx.health"
+  ],
+  "en": "+{v} health"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damage"
+  ],
+  "en": "+{v} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageType"
+  ],
+  "en": "attacks deal {type} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.attackSpeed"
+  ],
+  "en": "+{v} attack speed"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.armor"
+  ],
+  "en": "+{v} armor"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.ward"
+  ],
+  "en": "+{v} ward"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.dodge"
+  ],
+  "en": "+{v} dodge"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.crit"
+  ],
+  "en": "+{v} crit chance"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.critMult"
+  ],
+  "en": "+{v} crit damage"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.resist"
+  ],
+  "en": "+{v} {type} resistance"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.weakness"
+  ],
+  "en": "{v} weaker to {type}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageBonus"
+  ],
+  "en": "+{v} {type} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageBonusAll"
+  ],
+  "en": "+{v} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.penetration"
+  ],
+  "en": "ignores {v} {type} resistance"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.armorPen"
+  ],
+  "en": "ignores {v} armor"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.wardPen"
+  ],
+  "en": "ignores {v} ward"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.regen"
+  ],
+  "en": "+{v}/s health regen"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.restBonus"
+  ],
+  "en": "+{v} resting"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.mana"
+  ],
+  "en": "+{v} max mana"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.manaRegen"
+  ],
+  "en": "+{v}/s mana regen"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.stat"
+  ],
+  "en": "+{v} {stat}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.energy"
+  ],
+  "en": "+{v} max energy"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.ability"
+  ],
+  "en": "Ability: {name} ({what})"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.passive"
+  ],
+  "en": "Passive: {name} ({what})"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.tagSpeed"
+  ],
+  "en": "+{v} {tag} speed"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.tagSuccess"
+  ],
+  "en": "+{v} {tag} success"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.slots",
+   "one"
+  ],
+  "en": "+{n} skill slot"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.slots",
+   "other"
+  ],
+  "en": "+{n} skill slots"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.startItems"
+  ],
+  "en": "start each run with {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.statusDuration"
+  ],
+  "en": "{v} {status} duration on you"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.damageVs"
+  ],
+  "en": "+{v} damage vs {tag}"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.foodMax"
+  ],
+  "en": "+{v} food carried (of each)"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.healthPct"
+  ],
+  "en": "+{v} health"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.foodEnergy"
+  ],
+  "en": "+{v} energy from food"
+ },
+ {
+  "path": [
+   "ui",
+   "fx.dropChance"
+  ],
+  "en": "+{v} skill drop chance"
+ },
+ {
+  "path": [
+   "ui",
+   "item.autoHeal"
+  ],
+  "en": "Restores {n} health when below {v} in combat (used up)"
+ },
+ {
+  "path": [
+   "ui",
+   "item.label"
+  ],
+  "en": "Item"
+ },
+ {
+  "path": [
+   "ui",
+   "item.lost"
+  ],
+  "en": "Lost when the run ends."
+ },
+ {
+  "path": [
+   "ui",
+   "item.tier"
+  ],
+  "en": "tier {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "item.inUse"
+  ],
+  "en": "In use. Its bonuses count."
+ },
+ {
+  "path": [
+   "ui",
+   "item.spare"
+  ],
+  "en": "Not in use (another item of the same tier is). Click to use this one instead; the game remembers your pick."
+ },
+ {
+  "path": [
+   "ui",
+   "item.provides"
+  ],
+  "en": "counts as: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "item.fromBlessing"
+  ],
+  "en": "You start every run with this (blessing)."
+ },
+ {
+  "path": [
+   "ui",
+   "item.food"
+  ],
+  "en": "Food: +{n} energy when eaten"
+ },
+ {
+  "path": [
+   "ui",
+   "item.onDeath"
+  ],
+  "en": "saves you once from dying: back to full health"
+ },
+ {
+  "path": [
+   "ui",
+   "inv.empty"
+  ],
+  "en": "Nothing yet. Items are lost when a run ends."
+ },
+ {
+  "path": [
+   "ui",
+   "skills.locked"
+  ],
+  "en": "Skills are locked in during a run."
+ },
+ {
+  "path": [
+   "ui",
+   "equip.clickUnequip"
+  ],
+  "en": "Click to unequip"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.empty"
+  ],
+  "en": "Empty"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.noSkills"
+  ],
+  "en": "No skills yet. Complete (or fail) actions during a run to learn some."
+ },
+ {
+  "path": [
+   "ui",
+   "equip.clickEquip"
+  ],
+  "en": "Click to equip"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.full"
+  ],
+  "en": "All slots are full"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.owned"
+  ],
+  "en": "Owned: {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "equip.dragHint"
+  ],
+  "en": "Drag onto another slot to swap, or onto your skills to unequip."
+ },
+ {
+  "path": [
+   "ui",
+   "lo.defaultName"
+  ],
+  "en": "Loadout {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saved"
+  ],
+  "en": "Saved \"{name}\"."
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equippedMissing"
+  ],
+  "en": "Equipped \"{name}\", but you don't own: {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equipped"
+  ],
+  "en": "Equipped \"{name}\"."
+ },
+ {
+  "path": [
+   "ui",
+   "lo.deleted"
+  ],
+  "en": "Deleted \"{name}\"."
+ },
+ {
+  "path": [
+   "ui",
+   "lo.none"
+  ],
+  "en": "No loadouts yet. Equip skills, name the setup and save it."
+ },
+ {
+  "path": [
+   "ui",
+   "lo.empty"
+  ],
+  "en": "empty"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.owned"
+  ],
+  "en": "{n}/{total} owned"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equip"
+  ],
+  "en": "Equip"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.equip.tip"
+  ],
+  "en": "Equip this loadout"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saveOver"
+  ],
+  "en": "Save over"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saveOver.tip"
+  ],
+  "en": "Replace it with what you have equipped now"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.delete"
+  ],
+  "en": "Delete"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.namePh"
+  ],
+  "en": "Name this setup"
+ },
+ {
+  "path": [
+   "ui",
+   "lo.saveCurrent"
+  ],
+  "en": "Save current"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.noMatch"
+  ],
+  "en": "No skills match the filter."
+ },
+ {
+  "path": [
+   "ui",
+   "filter.shown"
+  ],
+  "en": "{n} of {total} shown"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.nothing"
+  ],
+  "en": "Nothing matches the filter."
+ },
+ {
+  "path": [
+   "ui",
+   "filter.search"
+  ],
+  "en": "Search name, tag or effect"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.search.tip"
+  ],
+  "en": "Matches names, tags (stealth, lockpicking…) and effects (DEX, armor…)"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.allRarities"
+  ],
+  "en": "All rarities"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.allStats"
+  ],
+  "en": "All stats"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.combat"
+  ],
+  "en": "Combat bonuses"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.affordable"
+  ],
+  "en": "Only what I can make"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.clear"
+  ],
+  "en": "Clear"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.unowned"
+  ],
+  "en": "Unowned"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.unowned.tip"
+  ],
+  "en": "Only skills you have 0 copies of, including ones you haven't found or merged yet."
+ },
+ {
+  "path": [
+   "ui",
+   "filter.allTags"
+  ],
+  "en": "All tags"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.tag.tip"
+  ],
+  "en": "Skills that make actions with this tag faster or more likely to succeed (skills that boost all actions count too)"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.helpsWith"
+  ],
+  "en": "Helps with: {action}"
+ },
+ {
+  "path": [
+   "ui",
+   "filter.helpsWith.off"
+  ],
+  "en": "Stop filtering for this action"
+ },
+ {
+  "path": [
+   "ui",
+   "build.nrg"
+  ],
+  "en": "NRG"
+ },
+ {
+  "path": [
+   "ui",
+   "build.hp"
+  ],
+  "en": "HP"
+ },
+ {
+  "path": [
+   "ui",
+   "build.mp"
+  ],
+  "en": "MP"
+ },
+ {
+  "path": [
+   "ui",
+   "build.dmg"
+  ],
+  "en": "DMG"
+ },
+ {
+  "path": [
+   "ui",
+   "build.atk"
+  ],
+  "en": "ATK"
+ },
+ {
+  "path": [
+   "ui",
+   "build.arm"
+  ],
+  "en": "ARM"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recycleDupes"
+  ],
+  "en": "Recycle all duplicates ({n})"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.noDupes"
+  ],
+  "en": "No duplicates to recycle"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recycleDupesTitle"
+  ],
+  "en": "Recycle all duplicates"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recycles"
+  ],
+  "en": "Recycles: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.youGet"
+  ],
+  "en": "You get: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.dupesNote"
+  ],
+  "en": "One copy of each skill is kept (your equipped copy, if any). Merged skills are broken all the way down to motes."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.noDupesTip"
+  ],
+  "en": "You have no extra copies of skills that can be recycled."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.noSkills"
+  ],
+  "en": "No skills yet."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.recyclesInto"
+  ],
+  "en": "Recycles into: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.cantRecycle"
+  ],
+  "en": "Can't be recycled"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.craftFrom"
+  ],
+  "en": "Craft from: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.clickCraft"
+  ],
+  "en": "Click to craft"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.notEnough"
+  ],
+  "en": "Not enough motes"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.unknown"
+  ],
+  "en": "Unknown"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.mergeLine"
+  ],
+  "en": "Merge: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.have"
+  ],
+  "en": "{name} (have {n})"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.clickMerge"
+  ],
+  "en": "Click to merge"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.missing"
+  ],
+  "en": "Missing ingredients"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.discoverRecipes"
+  ],
+  "en": "Discover skills to unlock their recipes."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.motes"
+  ],
+  "en": "Motes"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.bulk"
+  ],
+  "en": "Bulk"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.inventory.hint"
+  ],
+  "en": "(right click to recycle)"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.craftMerge"
+  ],
+  "en": "Craft or merge"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.dupesConfirm",
+   "one"
+  ],
+  "en": "Recycle {n} duplicate skill ({list}) into {into}?\n\nOne copy of each skill is kept."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.dupesConfirm",
+   "other"
+  ],
+  "en": "Recycle {n} duplicate skills ({list}) into {into}?\n\nOne copy of each skill is kept."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.alsoNeeds"
+  ],
+  "en": "Also needs: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.foundIn"
+  ],
+  "en": "Found in: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.foundInMore"
+  ],
+  "en": ", and a quest you haven't started"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.foundInUnstarted"
+  ],
+  "en": "Found in a quest you haven't started."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.notFound"
+  ],
+  "en": "Not found yet"
+ },
+ {
+  "path": [
+   "ui",
+   "ws.unknownMerge"
+  ],
+  "en": "Unknown merge. It shows up once you've found every skill it needs ({n} still missing)."
+ },
+ {
+  "path": [
+   "ui",
+   "ws.rightClickRecycle"
+  ],
+  "en": "Right-click to recycle one copy"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.window"
+  ],
+  "en": "[Quest] {scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.unlock"
+  ],
+  "en": "Clear {list} first."
+ },
+ {
+  "path": [
+   "ui",
+   "quest.locked"
+  ],
+  "en": "Locked"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.cleared"
+  ],
+  "en": "Cleared {n}×"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.notCleared"
+  ],
+  "en": "Not cleared yet"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.best"
+  ],
+  "en": "Best {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.rewardFirst"
+  ],
+  "en": "First clear: {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.selected"
+  ],
+  "en": "Selected"
+ },
+ {
+  "path": [
+   "ui",
+   "quest.select"
+  ],
+  "en": "Select"
+ },
+ {
+  "path": [
+   "ui",
+   "qb.title"
+  ],
+  "en": "Quest board"
+ },
+ {
+  "path": [
+   "ui",
+   "qb.hint"
+  ],
+  "en": "pick the quest for your next run"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.firstClear"
+  ],
+  "en": "first clear"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.newRecord"
+  ],
+  "en": "new record"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.unlockQuest"
+  ],
+  "en": "Quest: {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.unlockPerk"
+  ],
+  "en": "Blessing: {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.firstReward"
+  ],
+  "en": "First clear reward"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.timesCleared"
+  ],
+  "en": "Times cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.unlocked"
+  ],
+  "en": "Unlocked"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.title"
+  ],
+  "en": "[Quest Complete]"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.pick"
+  ],
+  "en": "Choose your next quest"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.objectives"
+  ],
+  "en": "Side objectives completed"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.restart"
+  ],
+  "en": "Restart"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.restartIn"
+  ],
+  "en": "Restart ({n})"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.challenges"
+  ],
+  "en": "Challenges cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.challengesFailed"
+  ],
+  "en": "Challenges not met"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.needs"
+  ],
+  "en": "needs {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "qc.notThrough"
+  ],
+  "en": "not cleared through \"{name}\""
+ },
+ {
+  "path": [
+   "ui",
+   "shop.hint"
+  ],
+  "en": "permanent, bought with"
+ },
+ {
+  "path": [
+   "ui",
+   "shop.refund"
+  ],
+  "en": "Refund all · +{n} {icon}"
+ },
+ {
+  "path": [
+   "ui",
+   "shop.refundHint"
+  ],
+  "en": "Refunds are free: try things out."
+ },
+ {
+  "path": [
+   "ui",
+   "shop.hideMaxed"
+  ],
+  "en": "Hide maxed"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.level"
+  ],
+  "en": "Level {n}/{max}"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.now"
+  ],
+  "en": "Now: {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.nothing"
+  ],
+  "en": "nothing"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.next"
+  ],
+  "en": "Next: {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.maxed"
+  ],
+  "en": "Maxed"
+ },
+ {
+  "path": [
+   "ui",
+   "perk.buy"
+  ],
+  "en": "Buy · {n} {icon}"
+ },
+ {
+  "path": [
+   "ui",
+   "currency.amount"
+  ],
+  "en": "{n} {icon} {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.collapse"
+  ],
+  "en": "{action} was too much. You collapse."
+ },
+ {
+  "path": [
+   "ui",
+   "end.energy"
+  ],
+  "en": "Your strength gives out. Everything fades..."
+ },
+ {
+  "path": [
+   "ui",
+   "end.questComplete"
+  ],
+  "en": "Quest complete: {quest}."
+ },
+ {
+  "path": [
+   "ui",
+   "end.defeated"
+  ],
+  "en": "Defeated by the {foe}."
+ },
+ {
+  "path": [
+   "ui",
+   "end.begin"
+  ],
+  "en": "Begin: {quest}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.beginIn"
+  ],
+  "en": "Begin: {quest} ({n})"
+ },
+ {
+  "path": [
+   "ui",
+   "end.betweenLoops"
+  ],
+  "en": "[Between loops]"
+ },
+ {
+  "path": [
+   "ui",
+   "end.titleCleared"
+  ],
+  "en": "[Quest cleared · Loop {n}]"
+ },
+ {
+  "path": [
+   "ui",
+   "end.titleEnded"
+  ],
+  "en": "[Loop {n} terminated]"
+ },
+ {
+  "path": [
+   "ui",
+   "end.scenesCleared"
+  ],
+  "en": "scenes reached: {n}/{total}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.skillsFound"
+  ],
+  "en": "Skills found: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.noSkills"
+  ],
+  "en": "No skills found this run."
+ },
+ {
+  "path": [
+   "ui",
+   "end.howLost"
+  ],
+  "en": "How you lost to the {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.energyWent"
+  ],
+  "en": "Where your energy went"
+ },
+ {
+  "path": [
+   "ui",
+   "end.show"
+  ],
+  "en": "Show ▾"
+ },
+ {
+  "path": [
+   "ui",
+   "end.hide"
+  ],
+  "en": "Hide ▴"
+ },
+ {
+  "path": [
+   "ui",
+   "end.autoRestart"
+  ],
+  "en": "Auto-start the next run"
+ },
+ {
+  "path": [
+   "ui",
+   "end.giveUp"
+  ],
+  "en": "You lie down and let the loop take you."
+ },
+ {
+  "path": [
+   "ui",
+   "end.newMerges"
+  ],
+  "en": "New merge available: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "end.openMerges"
+  ],
+  "en": "Show in Workshop"
+ },
+ {
+  "path": [
+   "ui",
+   "end.energyWentClick"
+  ],
+  "en": "Where your energy went (click on an action to filter your inventory)"
+ },
+ {
+  "path": [
+   "ui",
+   "report.reached"
+  ],
+  "en": "{quest}: {scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.nothing"
+  ],
+  "en": "Nothing."
+ },
+ {
+  "path": [
+   "ui",
+   "report.hits"
+  ],
+  "en": "{n} hits"
+ },
+ {
+  "path": [
+   "ui",
+   "report.dodged"
+  ],
+  "en": "{n} dodged"
+ },
+ {
+  "path": [
+   "ui",
+   "report.absorbed"
+  ],
+  "en": "{n} absorbed"
+ },
+ {
+  "path": [
+   "ui",
+   "report.youDodged"
+  ],
+  "en": "dodged {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.crits",
+   "one"
+  ],
+  "en": "{n} crit"
+ },
+ {
+  "path": [
+   "ui",
+   "report.crits",
+   "other"
+  ],
+  "en": "{n} crits"
+ },
+ {
+  "path": [
+   "ui",
+   "report.healed"
+  ],
+  "en": "healed {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.shields"
+  ],
+  "en": "shields absorbed {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.stunned"
+  ],
+  "en": "stunned {n}×"
+ },
+ {
+  "path": [
+   "ui",
+   "report.wonAgainst"
+  ],
+  "en": "Won against the {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.lostTo"
+  ],
+  "en": "Lost to the {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.foeLeft"
+  ],
+  "en": "they had {hp} health left"
+ },
+ {
+  "path": [
+   "ui",
+   "report.finishedBy"
+  ],
+  "en": "finished by {source}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.taken"
+  ],
+  "en": "Damage taken · {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.dealt"
+  ],
+  "en": "Damage dealt · {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.youLine"
+  ],
+  "en": "You: {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "report.energy"
+  ],
+  "en": "{n} energy"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.empty"
+  ],
+  "en": "Finished runs will show up here."
+ },
+ {
+  "path": [
+   "ui",
+   "hist.intro"
+  ],
+  "en": "Your last {n} runs. Click one for details."
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.run"
+  ],
+  "en": "Run"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.result"
+  ],
+  "en": "Result"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.reached"
+  ],
+  "en": "Reached"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.time"
+  ],
+  "en": "Time"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.skills"
+  ],
+  "en": "Skills"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.col.when"
+  ],
+  "en": "When"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.cleared"
+  ],
+  "en": "Cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.equipped"
+  ],
+  "en": "Equipped"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.noSkills"
+  ],
+  "en": "No skills equipped."
+ },
+ {
+  "path": [
+   "ui",
+   "hist.noDetails"
+  ],
+  "en": "No details for this run."
+ },
+ {
+  "path": [
+   "ui",
+   "hist.skills"
+  ],
+  "en": "Skills: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.found"
+  ],
+  "en": "Found: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.scenes"
+  ],
+  "en": "Milestones"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.best"
+  ],
+  "en": "best"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.howEnded"
+  ],
+  "en": "How it ended"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.otherFights"
+  ],
+  "en": "Other fights"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.beat"
+  ],
+  "en": "Beat the {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.fought"
+  ],
+  "en": "Fought the {foe}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.fightLine"
+  ],
+  "en": "{time} · took {taken} · dealt {dealt}"
+ },
+ {
+  "path": [
+   "ui",
+   "hist.nothing"
+  ],
+  "en": "Nothing else to show."
+ },
+ {
+  "path": [
+   "ui",
+   "when.now"
+  ],
+  "en": "just now"
+ },
+ {
+  "path": [
+   "ui",
+   "when.min"
+  ],
+  "en": "{n} min ago"
+ },
+ {
+  "path": [
+   "ui",
+   "when.hours"
+  ],
+  "en": "{n} h ago"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.enemies"
+  ],
+  "en": "Enemies"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.skills"
+  ],
+  "en": "Skills"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.recipes"
+  ],
+  "en": "Recipes"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.combat"
+  ],
+  "en": "Damage & statuses"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.rules"
+  ],
+  "en": "Rules"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.noEnemies"
+  ],
+  "en": "You haven't met any enemies yet."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.moreToFind"
+  ],
+  "en": "{n} more to find"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.none"
+  ],
+  "en": "none"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.immune"
+  ],
+  "en": "immune"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.weak"
+  ],
+  "en": "weak +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.attacks"
+  ],
+  "en": "Attacks"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.record"
+  ],
+  "en": "Your record"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.winsLosses"
+  ],
+  "en": "Wins / losses"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.fastest"
+  ],
+  "en": "Fastest win"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.killer"
+  ],
+  "en": "Most often finished by"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.dealtToYou"
+  ],
+  "en": "Damage it has dealt to you"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.allFights"
+  ],
+  "en": "(all fights)"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.failing"
+  ],
+  "en": "failing {action}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.merging"
+  ],
+  "en": "merging {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.twoSkills"
+  ],
+  "en": "some skills"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.found"
+  ],
+  "en": "Found {n} of {total}. Hover a skill to see where it comes from."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.comesFrom"
+  ],
+  "en": "Comes from"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.notFound"
+  ],
+  "en": "Not found yet."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.recipesNote"
+  ],
+  "en": "Any skill you've found can also be crafted from motes in the Workshop. A merge shows up in \"Craft or merge\" once you've found every skill it needs."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.noRecipes"
+  ],
+  "en": "No merges exist yet."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.damageTypes"
+  ],
+  "en": "Damage types"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.ignoresAll"
+  ],
+  "en": "ignores resistances, armor and ward (shields still block it)"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.reducedThen"
+  ],
+  "en": "reduced by {type} resistance, then {flat}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.reducedOnly"
+  ],
+  "en": "reduced by {type} resistance only"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.statuses"
+  ],
+  "en": "Status effects"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.stacks"
+  ],
+  "en": "stacks"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.statusNote"
+  ],
+  "en": "Status effects last seconds of fight time. Effects over time happen once per second; damage over time is reduced by resistance, not by armor or ward. A stun stops the attack bar from filling. Modifiers count once per stack."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.story"
+  ],
+  "en": "Story"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.storyEmpty"
+  ],
+  "en": "Nothing yet."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.storyIntro"
+  ],
+  "en": "Conversations you have seen. Replay any of them."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.replay"
+  ],
+  "en": "Replay"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.completion"
+  ],
+  "en": "Completion"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.plusMotes"
+  ],
+  "en": "+ {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.perSecond"
+  ],
+  "en": "{n}/s"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.manaRegen"
+  ],
+  "en": "{n} (+{regen}/s)"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tab.tips"
+  ],
+  "en": "Tips"
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tipsIntro"
+  ],
+  "en": "Every tutorial tip you've come across, including ones you skipped or had turned off."
+ },
+ {
+  "path": [
+   "ui",
+   "codex.tipsEmpty"
+  ],
+  "en": "No tips yet: they come up as you play."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.runs"
+  ],
+  "en": "Runs"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.runs.1"
+  ],
+  "en": "Each run starts from the first scene with full energy. Working on actions uses energy; at 0 the run ends."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.runs.2"
+  ],
+  "en": "Skills are equipped between runs and locked during a run. Items you pick up are lost when the run ends."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.actions"
+  ],
+  "en": "Actions and stats"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.actions.1"
+  ],
+  "en": "Speed = (1 + {speed} × the action's weighted stats) × every speed bonus. Success = base chance × (1 + {success} per weighted stat point) × every success bonus, up to 100%."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.actions.2"
+  ],
+  "en": "Failing an action resets its progress."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.drops"
+  ],
+  "en": "Drops"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.drops.1"
+  ],
+  "en": "Each time a skill drops, its future drop chance is divided: the second drop is at 1/2 the chance, the third at 1/3, and so on."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.drops.2"
+  ],
+  "en": "Common skills always drop the first time on success."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights"
+  ],
+  "en": "Fights"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.1"
+  ],
+  "en": "Losing a fight ends the run (failure drops still roll). Once a fight has started you can't rest in that scene."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.2"
+  ],
+  "en": "Each full attack bar is a turn. On your turn, the first ability allowed by your tactics is used instead of a basic attack. Cooldowns count your turns."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.3"
+  ],
+  "en": "An enemy's tactics, resistances and damage type are revealed after you fight it {n} times, win or lose."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.4"
+  ],
+  "en": "Every hit: crit → damage bonuses and status effects → dodge → resistance minus penetration → armor (physical) or ward (elemental) minus penetration → on-hit passives → shield → health."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.fights.5"
+  ],
+  "en": "Resistances stack multiplicatively (two 50% sources make 75%). At 100% you, or an enemy, are immune and a hit deals 0. Negative resistance is a weakness."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.predictions"
+  ],
+  "en": "Predictions"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.predictions.1"
+  ],
+  "en": "Fight predictions simulate the fight {n} times with your current health, mana, energy and tactics. Abilities you click by hand aren't predicted."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.resting"
+  ],
+  "en": "Resting"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.resting.1"
+  ],
+  "en": "Rest doubles your regeneration (more at special spots) and stops by itself once health and mana are full."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.objectives"
+  ],
+  "en": "Side objectives"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.objectives.1"
+  ],
+  "en": "Quests can have optional side objectives with extra rewards. Some add new actions to the quest; some are hidden until you complete them."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.objectives.2"
+  ],
+  "en": "Each objective pays out once. Some only count if you also clear the quest in the same run."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.challenges"
+  ],
+  "en": "Challenges"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.challenges.1"
+  ],
+  "en": "On the quest board, pick challenge levels for a quest you have cleared. They make the run harder."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.challenges.2"
+  ],
+  "en": "Clearing a quest with a challenge level pays its Favor the first time, including any lower levels you skipped. Nothing pays twice."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.memories"
+  ],
+  "en": "Memories and kept progress"
+ },
+ {
+  "path": [
+   "ui",
+   "rules.memories.1"
+  ],
+  "en": "Some actions teach you something you remember in every later loop. Knowing it can reveal new actions: shortcuts, secrets, other routes."
+ },
+ {
+  "path": [
+   "ui",
+   "rules.memories.2"
+  ],
+  "en": "Actions marked ⟳ keep their progress between loops. Finish them over several loops; once done, they stay done."
+ },
+ {
+  "path": [
+   "ui",
+   "log.rested"
+  ],
+  "en": "You feel rested."
+ },
+ {
+  "path": [
+   "ui",
+   "log.succeed"
+  ],
+  "en": "You succeed: {action}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.fail"
+  ],
+  "en": "You fail: {action}. You try again."
+ },
+ {
+  "path": [
+   "ui",
+   "log.sceneRecord"
+  ],
+  "en": "New record for {scene}: {time} ({diff})."
+ },
+ {
+  "path": [
+   "ui",
+   "log.actComplete"
+  ],
+  "en": "{done} complete. {next}: {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.newScene"
+  ],
+  "en": "New scene: {scene}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.newSkill"
+  ],
+  "en": "You have acquired a new skill: [{skill}] ({rarity})."
+ },
+ {
+  "path": [
+   "ui",
+   "log.gotSkill"
+  ],
+  "en": "You have acquired the skill: [{skill}] ({rarity})."
+ },
+ {
+  "path": [
+   "ui",
+   "log.runOver"
+  ],
+  "en": "Run {n} is over."
+ },
+ {
+  "path": [
+   "ui",
+   "log.runBegins"
+  ],
+  "en": "Run {n} begins."
+ },
+ {
+  "path": [
+   "ui",
+   "log.defeatFoe"
+  ],
+  "en": "You defeat the {foe}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.tacticsLearned"
+  ],
+  "en": "You've learned how the {foe} fights. Hover the fight to see its tactics."
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeWins"
+  ],
+  "en": "The {foe} beats you."
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeUses"
+  ],
+  "en": "{foe} uses {ability}: {what}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.youDodgeFoe"
+  ],
+  "en": "You dodge the {foe}'s attack."
+ },
+ {
+  "path": [
+   "ui",
+   "log.passive"
+  ],
+  "en": "{name}! {what}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.item"
+  ],
+  "en": "Item obtained: [{item}]."
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemUsed"
+  ],
+  "en": "{item} used: +{n} health."
+ },
+ {
+  "path": [
+   "ui",
+   "log.dotFoe"
+  ],
+  "en": "{foe} takes {hit} from {status}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.dotYou"
+  ],
+  "en": "You take {hit} from {status}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.abilityUsed"
+  ],
+  "en": "You use {ability}: {what}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeDodges"
+  ],
+  "en": "The {foe} dodges your attack."
+ },
+ {
+  "path": [
+   "ui",
+   "log.questClear"
+  ],
+  "en": "Quest complete: {quest}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.questFirstClear"
+  ],
+  "en": "Quest complete: {quest}. {reward} (first clear)."
+ },
+ {
+  "path": [
+   "ui",
+   "log.merge"
+  ],
+  "en": "You merge {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.recycle"
+  ],
+  "en": "You recycle {skill} into {into}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.recycleDupes",
+   "one"
+  ],
+  "en": "You recycle {n} duplicate into {into}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.recycleDupes",
+   "other"
+  ],
+  "en": "You recycle {n} duplicates into {into}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.craft"
+  ],
+  "en": "You craft {skill} from {from}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.autoPaused"
+  ],
+  "en": "Automation paused."
+ },
+ {
+  "path": [
+   "ui",
+   "log.autoOn"
+  ],
+  "en": "Automation on."
+ },
+ {
+  "path": [
+   "ui",
+   "log.filteredEmpty"
+  ],
+  "en": "Nothing to show with these filters."
+ },
+ {
+  "path": [
+   "ui",
+   "log.sysPrefix"
+  ],
+  "en": "[System]"
+ },
+ {
+  "path": [
+   "ui",
+   "log.objectiveDone"
+  ],
+  "en": "Side objective complete: {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.featureUnlocked"
+  ],
+  "en": "New system unlocked: {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.restored"
+  ],
+  "en": "You catch your second wind: {what}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.challengeClear"
+  ],
+  "en": "Challenge cleared: {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.setClear"
+  ],
+  "en": "Challenge preset cleared: {name}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.learned"
+  ],
+  "en": "Memory gained: {name}. You will remember this in every loop."
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemWorse"
+  ],
+  "en": "{item}: you already have something better ({other}), so you leave it."
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemReplaces"
+  ],
+  "en": "{item} replaces {other}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.itemSidegrade"
+  ],
+  "en": "{item} is an alternative to {other}. Click either in your Inventory to choose which one you use."
+ },
+ {
+  "path": [
+   "ui",
+   "log.autoPausedStart"
+  ],
+  "en": "New quest: automation is paused for this run. Check your plan, then press Space (or Auto) to resume."
+ },
+ {
+  "path": [
+   "ui",
+   "log.loadFailed"
+  ],
+  "en": "Your save couldn't be loaded, so a new game was started. The old save was kept: Menu → Settings → Save backups."
+ },
+ {
+  "path": [
+   "ui",
+   "log.runReset"
+  ],
+  "en": "The run in progress couldn't be restored, so you're back between runs. The rest of your progress is fine."
+ },
+ {
+  "path": [
+   "ui",
+   "log.trainLoop"
+  ],
+  "en": "{what} until the end of this loop ({action})."
+ },
+ {
+  "path": [
+   "ui",
+   "log.trainStep"
+  ],
+  "en": "Trained: {action}. {what} {where}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.backTo"
+  ],
+  "en": "Back in {scene}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.drainYou"
+  ],
+  "en": "{status} drains {n} of your {res}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.passiveEnds"
+  ],
+  "en": "{name} wears off."
+ },
+ {
+  "path": [
+   "ui",
+   "log.foePassive"
+  ],
+  "en": "{foe}: {name}! {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "log.foePassiveEnds"
+  ],
+  "en": "{foe}: {name} wears off."
+ },
+ {
+  "path": [
+   "ui",
+   "log.drainFoe"
+  ],
+  "en": "{status} drains {n} {res} from {foe}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.obsolete"
+  ],
+  "en": "You won't need this any more: {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.youHit"
+  ],
+  "en": "You hit the {foe}: {hit}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.foeHits"
+  ],
+  "en": "The {foe} hits you: {hit}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.paused"
+  ],
+  "en": "Paused. Press Space to carry on."
+ },
+ {
+  "path": [
+   "ui",
+   "log.resumed"
+  ],
+  "en": "Resumed."
+ },
+ {
+  "path": [
+   "ui",
+   "log.youAbility"
+  ],
+  "en": "You {ability} the {foe}: {what}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.objectiveFailed"
+  ],
+  "en": "Side objective failed: {name}. {why}"
+ },
+ {
+  "path": [
+   "ui",
+   "log.held"
+  ],
+  "en": "{action}: 99% done. Click it to finish."
+ },
+ {
+  "path": [
+   "ui",
+   "log.newMerge"
+  ],
+  "en": "New merge available: {list}. Find it in Workshop → Craft or merge."
+ },
+ {
+  "path": [
+   "ui",
+   "log.needsMore"
+  ],
+  "en": "{action}: out of materials, needs {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.gathering"
+  ],
+  "en": "{action}: out of {item}, doing {gather} first."
+ },
+ {
+  "path": [
+   "ui",
+   "log.cantStart"
+  ],
+  "en": "Can't start {action}: missing {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.ate"
+  ],
+  "en": "Ate {item}: +{n} energy."
+ },
+ {
+  "path": [
+   "ui",
+   "log.foodBreak"
+  ],
+  "en": "Out of {item}: {gather} first."
+ },
+ {
+  "path": [
+   "ui",
+   "log.topUp"
+  ],
+  "en": "Topping up on food before {action}."
+ },
+ {
+  "path": [
+   "ui",
+   "log.gameError"
+  ],
+  "en": "Something went wrong ({msg}). The game keeps going, but please report this."
+ },
+ {
+  "path": [
+   "ui",
+   "log.penalty"
+  ],
+  "en": "Daily quest failed. Moving you to the penalty zone. (Trip {n})"
+ },
+ {
+  "path": [
+   "ui",
+   "log.penaltyBack"
+  ],
+  "en": "Penalty complete. Returning you to where you were."
+ },
+ {
+  "path": [
+   "ui",
+   "log.deadlineStopped"
+  ],
+  "en": "Midnight. The daily quest can no longer be completed today."
+ },
+ {
+  "path": [
+   "ui",
+   "log.savedFromDeath"
+  ],
+  "en": "{item} kicks in just before you drop: back to full health."
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.system"
+  ],
+  "en": "System"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.combat"
+  ],
+  "en": "Combat"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.drops"
+  ],
+  "en": "Drops"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.lore"
+  ],
+  "en": "Lore"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.warning"
+  ],
+  "en": "Warnings"
+ },
+ {
+  "path": [
+   "ui",
+   "logCat.all"
+  ],
+  "en": "All"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.actComplete"
+  ],
+  "en": "{act} complete"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.newSkill"
+  ],
+  "en": "New skill"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.gotSkill"
+  ],
+  "en": "Skill acquired"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.item"
+  ],
+  "en": "Item obtained"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.blessing"
+  ],
+  "en": "Blessing"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.blessingLevel"
+  ],
+  "en": "{name} → level {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.objective"
+  ],
+  "en": "Side objective complete"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.memory"
+  ],
+  "en": "New memory"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.loadFailed"
+  ],
+  "en": "Save problem"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.loadFailedText"
+  ],
+  "en": "Your save could not be loaded. A backup was kept in Menu → Settings."
+ },
+ {
+  "path": [
+   "ui",
+   "toast.trained"
+  ],
+  "en": "Training milestone"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.close"
+  ],
+  "en": "Close"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.updated"
+  ],
+  "en": "Updated to version {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.updatedText"
+  ],
+  "en": "See what's new in Menu → Changelog."
+ },
+ {
+  "path": [
+   "ui",
+   "toast.newMerge"
+  ],
+  "en": "New merge available"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.penalty"
+  ],
+  "en": "Penalty zone"
+ },
+ {
+  "path": [
+   "ui",
+   "toast.penaltyBody"
+  ],
+  "en": "You missed the deadline: trip {n}."
+ },
+ {
+  "path": [
+   "ui",
+   "toast.savedFromDeath"
+  ],
+  "en": "Saved from death"
+ },
+ {
+  "path": [
+   "ui",
+   "part.heals"
+  ],
+  "en": "heals {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.shield"
+  ],
+  "en": "{n} shield"
+ },
+ {
+  "path": [
+   "ui",
+   "part.youDodge"
+  ],
+  "en": "you dodge"
+ },
+ {
+  "path": [
+   "ui",
+   "part.scaling"
+  ],
+  "en": " + {k}×{stat}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.plusHealth"
+  ],
+  "en": "+{n} health"
+ },
+ {
+  "path": [
+   "ui",
+   "part.healingOverTime"
+  ],
+  "en": "healing {v}/s for {s}s"
+ },
+ {
+  "path": [
+   "ui",
+   "part.blocked"
+  ],
+  "en": "blocked {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.hitBack"
+  ],
+  "en": "{hit} back"
+ },
+ {
+  "path": [
+   "ui",
+   "part.statusOnTarget"
+  ],
+  "en": "{status} on target"
+ },
+ {
+  "path": [
+   "ui",
+   "part.statusImmune"
+  ],
+  "en": "{status} (immune)"
+ },
+ {
+  "path": [
+   "ui",
+   "part.plusMana"
+  ],
+  "en": "+{n} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "part.plusEnergy"
+  ],
+  "en": "+{n} energy"
+ },
+ {
+  "path": [
+   "ui",
+   "part.passiveHit"
+  ],
+  "en": "{hit}"
+ },
+ {
+  "path": [
+   "ui",
+   "part.statusOnYou"
+  ],
+  "en": "{status} on you"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.dodged"
+  ],
+  "en": "dodged"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.immune"
+  ],
+  "en": "no effect (immune to {type})"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.damage"
+  ],
+  "en": "{n} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.typedDamage"
+  ],
+  "en": "{n} {type} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.crit"
+  ],
+  "en": " (crit!)"
+ },
+ {
+  "path": [
+   "ui",
+   "hit.absorbed"
+  ],
+  "en": " ({n} absorbed)"
+ },
+ {
+  "path": [
+   "ui",
+   "unit.you"
+  ],
+  "en": "You"
+ },
+ {
+  "path": [
+   "ui",
+   "unit.perSec"
+  ],
+  "en": "{v}/s"
+ },
+ {
+  "path": [
+   "ui",
+   "list.sep"
+  ],
+  "en": ", "
+ },
+ {
+  "path": [
+   "ui",
+   "list.times"
+  ],
+  "en": "{n}× {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "list.and"
+  ],
+  "en": " and "
+ },
+ {
+  "path": [
+   "ui",
+   "list.or"
+  ],
+  "en": " or "
+ }
+]

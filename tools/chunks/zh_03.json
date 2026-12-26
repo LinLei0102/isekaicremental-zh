@@ -1,0 +1,3630 @@
+[
+ {
+  "path": [
+   "ui",
+   "act.label"
+  ],
+  "en": "Act {n}",
+  "zh": "第 {n} 幕"
+ },
+ {
+  "path": [
+   "ui",
+   "act.titled"
+  ],
+  "en": "{act}: {name}",
+  "zh": "{act}：{name}"
+ },
+ {
+  "path": [
+   "ui",
+   "time.secs"
+  ],
+  "en": "{s}s",
+  "zh": "{s}秒"
+ },
+ {
+  "path": [
+   "ui",
+   "time.minSecs"
+  ],
+  "en": "{m}m {s}s",
+  "zh": "{m}分 {s}秒"
+ },
+ {
+  "path": [
+   "ui",
+   "time.left"
+  ],
+  "en": "{time} left",
+  "zh": "剩余 {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.pb"
+  ],
+  "en": "PB {time}",
+  "zh": "最佳 {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.scene"
+  ],
+  "en": "Scene",
+  "zh": "场景"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.time"
+  ],
+  "en": "Time",
+  "zh": "用时"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.best"
+  ],
+  "en": "Best",
+  "zh": "最佳"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.diff"
+  ],
+  "en": "Diff",
+  "zh": "差值"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.act"
+  ],
+  "en": "{act} · {name}",
+  "zh": "{act} · {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.new"
+  ],
+  "en": "new",
+  "zh": "新"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.total"
+  ],
+  "en": "Total",
+  "zh": "总计"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.actEnd"
+  ],
+  "en": "End of {act}",
+  "zh": "{act} 结束"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.milestone"
+  ],
+  "en": "Milestone",
+  "zh": "里程碑"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.quests"
+  ],
+  "en": "Clear {list} first.",
+  "zh": "先通关 {list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.questsFrom"
+  ],
+  "en": "Clear {n} of: {list}.",
+  "zh": "需通关其中 {n} 项：{list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.questsCount",
+   "one"
+  ],
+  "en": "Clear {n} quest.",
+  "zh": "通关 {n} 个任务。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.questsCount",
+   "other"
+  ],
+  "en": "Clear {n} quests.",
+  "zh": "通关 {n} 个任务。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.objectives"
+  ],
+  "en": "Complete {list}.",
+  "zh": "需完成 {list}。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.objectivesCount",
+   "one"
+  ],
+  "en": "Complete {n} side objective.",
+  "zh": "完成 {n} 个支线目标。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.objectivesCount",
+   "other"
+  ],
+  "en": "Complete {n} side objectives.",
+  "zh": "完成 {n} 个支线目标。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.feature"
+  ],
+  "en": "Unlock {name} first.",
+  "zh": "需先解锁{name}。"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.favor"
+  ],
+  "en": "Earn {n} {icon} in total ({have}/{n}).",
+  "zh": "累计获得 {n} {icon}（{have}/{n}）。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.title"
+  ],
+  "en": "Side objectives",
+  "zh": "支线目标"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.hidden"
+  ],
+  "en": "(hidden objective)",
+  "zh": "（隐藏目标）"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.needsClear"
+  ],
+  "en": "Must also clear the quest in the same run.",
+  "zh": "还需在同一轮中通关该任务。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.label"
+  ],
+  "en": "Side objective",
+  "zh": "支线目标"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.reward"
+  ],
+  "en": "Reward: {what}",
+  "zh": "奖励：{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.doneNow"
+  ],
+  "en": "Completed this run.",
+  "zh": "本轮已完成。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.doneBefore"
+  ],
+  "en": "Already completed.",
+  "zh": "已完成。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.notDone"
+  ],
+  "en": "Not completed yet.",
+  "zh": "尚未完成。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.time"
+  ],
+  "en": "Took longer than {time}.",
+  "zh": "耗时超过 {time}。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.rest"
+  ],
+  "en": "You rested.",
+  "zh": "你休息了。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.restAt"
+  ],
+  "en": "You rested at {scene}.",
+  "zh": "你在{scene}休息了。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.action"
+  ],
+  "en": "You did \"{action}\".",
+  "zh": "你执行了「{action}」。"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.failedRun"
+  ],
+  "en": "Failed this run: {why}",
+  "zh": "本轮失败：{why}"
+ },
+ {
+  "path": [
+   "ui",
+   "dlg.skip"
+  ],
+  "en": "Skip",
+  "zh": "跳过"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.energy"
+  ],
+  "en": "+{n} energy",
+  "zh": "+{n} 精力"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.health"
+  ],
+  "en": "+{n} health",
+  "zh": "+{n} 生命"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.mana"
+  ],
+  "en": "+{n} mana",
+  "zh": "+{n} 魔力"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.full.energy"
+  ],
+  "en": "all energy",
+  "zh": "全部精力"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.full.health"
+  ],
+  "en": "all health",
+  "zh": "全部生命"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.full.mana"
+  ],
+  "en": "all mana",
+  "zh": "全部魔力"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.tip"
+  ],
+  "en": "Restores {what} on success.",
+  "zh": "成功后恢复{what}。"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.lessEnergy"
+  ],
+  "en": "−{v} max energy",
+  "zh": "−{v} 精力上限"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.lessHealth"
+  ],
+  "en": "−{v} max health",
+  "zh": "−{v} 生命上限"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.tankyEnemies"
+  ],
+  "en": "enemies +{v} health, armor, ward and resistances",
+  "zh": "敌人生命、护甲、结界与抗性 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.powerfulEnemies"
+  ],
+  "en": "enemies +{v} damage",
+  "zh": "敌人伤害 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.speedyEnemies"
+  ],
+  "en": "enemies +{v} attack speed",
+  "zh": "敌人攻击速度 +{v}"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.title"
+  ],
+  "en": "Challenges",
+  "zh": "挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.needsClear"
+  ],
+  "en": "Clear this quest normally first.",
+  "zh": "需先正常通关该任务。"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.label"
+  ],
+  "en": "Challenge",
+  "zh": "挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.tip"
+  ],
+  "en": "Pick a level before starting. Clearing the quest with it pays its Favor once (lower levels you skipped too).",
+  "zh": "开始前挑选等级。带着挑战通关该任务可一次性领取对应恩惠（跳过的低等级也会一并给付）。"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.off"
+  ],
+  "en": "Off",
+  "zh": "关闭"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.cleared"
+  ],
+  "en": "cleared",
+  "zh": "已通关"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.preset"
+  ],
+  "en": "Challenge preset",
+  "zh": "挑战预设"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.presetNeeds"
+  ],
+  "en": "Needs: {list}",
+  "zh": "需求：{list}"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.presetReward"
+  ],
+  "en": "Reward (once): {what}",
+  "zh": "奖励（一次性）：{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.presetClick"
+  ],
+  "en": "Click to set these levels; click again to turn all challenges off.",
+  "zh": "点击设定这些等级；再次点击则关闭所有挑战。"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.needsObjective"
+  ],
+  "en": "through \"{name}\"",
+  "zh": "完成至「{name}」"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.activeChip"
+  ],
+  "en": "Challenges ({n})",
+  "zh": "挑战（{n}）"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.activeTitle"
+  ],
+  "en": "Active challenges",
+  "zh": "已启用的挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.title"
+  ],
+  "en": "[Begin quest]",
+  "zh": "[开始任务]"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.cancel"
+  ],
+  "en": "Cancel",
+  "zh": "取消"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.go"
+  ],
+  "en": "Begin",
+  "zh": "开始"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.challenges"
+  ],
+  "en": "Challenges",
+  "zh": "挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.none"
+  ],
+  "en": "None",
+  "zh": "无"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.presets"
+  ],
+  "en": "Presets you meet",
+  "zh": "已满足的预设"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.start"
+  ],
+  "en": "You start with",
+  "zh": "初始携带"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.skills"
+  ],
+  "en": "Skills equipped",
+  "zh": "已装备技能"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.autoPaused"
+  ],
+  "en": "Automation starts paused, so you can check your plan first. Press Space or Auto to resume.",
+  "zh": "自动化默认暂停，方便先确认计划。按空格或点击「自动」即可继续。"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.settingsNote"
+  ],
+  "en": "You can disable this confirmation in the settings.",
+  "zh": "可在设置中关闭此确认提示。"
+ },
+ {
+  "path": [
+   "ui",
+   "train.forever"
+  ],
+  "en": "for good",
+  "zh": "永久生效"
+ },
+ {
+  "path": [
+   "ui",
+   "train.thisQuest"
+  ],
+  "en": "in every loop of this quest",
+  "zh": "在本任务的每次轮回中"
+ },
+ {
+  "path": [
+   "ui",
+   "train.loopSource"
+  ],
+  "en": "{action} (this loop)",
+  "zh": "{action}（本次轮回）"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagMastered"
+  ],
+  "en": "⬆ Mastered",
+  "zh": "⬆ 已精通"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagTotal"
+  ],
+  "en": "Training {n}/{max}",
+  "zh": "训练 {n}/{max}"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagInLoop"
+  ],
+  "en": "{n}/{max} this loop",
+  "zh": "本次轮回 {n}/{max}"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagLoop"
+  ],
+  "en": "{what} this loop",
+  "zh": "本次轮回{what}"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagLoopGot"
+  ],
+  "en": "{what} this loop ✓",
+  "zh": "本次轮回{what} ✓"
+ },
+ {
+  "path": [
+   "ui",
+   "train.title"
+  ],
+  "en": "Training",
+  "zh": "训练"
+ },
+ {
+  "path": [
+   "ui",
+   "train.loopTip"
+  ],
+  "en": "First completion each loop: {what} until the loop ends.",
+  "zh": "每次轮回首次完成：{what}，持续至本次轮回结束。"
+ },
+ {
+  "path": [
+   "ui",
+   "train.loopDone"
+  ],
+  "en": "No more bonus per loop: it became permanent.",
+  "zh": "不再按轮回发放奖励：已转为永久生效。"
+ },
+ {
+  "path": [
+   "ui",
+   "train.stepTotal"
+  ],
+  "en": "{n}/{max} completions (all loops)",
+  "zh": "{n}/{max} 次完成（全部轮回）"
+ },
+ {
+  "path": [
+   "ui",
+   "train.stepInLoop"
+  ],
+  "en": "{n}/{max} completions in one loop",
+  "zh": "单次轮回完成 {n}/{max} 次"
+ },
+ {
+  "path": [
+   "ui",
+   "train.scopeForever"
+  ],
+  "en": "Earned bonuses count in every quest.",
+  "zh": "获得的加成对所有任务生效。"
+ },
+ {
+  "path": [
+   "ui",
+   "train.scopeQuest"
+  ],
+  "en": "Earned bonuses count in every loop of this quest.",
+  "zh": "获得的加成在本任务的每次轮回中生效。"
+ },
+ {
+  "path": [
+   "ui",
+   "train.mastered"
+  ],
+  "en": "mastered",
+  "zh": "已精通"
+ },
+ {
+  "path": [
+   "ui",
+   "train.masteredTag"
+  ],
+  "en": "⬆ Mastered: its bonuses are yours",
+  "zh": "⬆ 已精通：加成永久归你所有"
+ },
+ {
+  "path": [
+   "ui",
+   "train.scopeVisit"
+  ],
+  "en": "Earned bonuses count in this quest until you play a different quest or change its challenges; then they reset.",
+  "zh": "获得的加成在当前任务中生效，直到你切换任务或更改其挑战；之后重置。"
+ },
+ {
+  "path": [
+   "ui",
+   "train.thisVisit"
+  ],
+  "en": "in this quest until you play another one or change challenges",
+  "zh": "在当前任务中生效，直到切换任务或更改挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "travel.go"
+  ],
+  "en": "Go to {scene}",
+  "zh": "前往{scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "travel.back"
+  ],
+  "en": "Back to {scene}",
+  "zh": "返回{scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "travel.explore"
+  ],
+  "en": "Explore: {scene}",
+  "zh": "探索：{scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "map.legend"
+  ],
+  "en": "▸ here · ✓ visited this loop · ??? not found yet",
+  "zh": "▸ 当前位置 · ✓ 本次轮回已到访 · ??? 尚未发现"
+ },
+ {
+  "path": [
+   "ui",
+   "map.progress"
+  ],
+  "en": "{act} · {n}/{total} scenes",
+  "zh": "{act} · {n}/{total} 个场景"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.allTime"
+  ],
+  "en": "All time",
+  "zh": "全部进度"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.allTimeNote"
+  ],
+  "en": "Everything in the game so far. The overall percentage is the average of the categories.",
+  "zh": "游戏至今的全部内容。总完成度取各分类的平均值。"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.notStarted"
+  ],
+  "en": "Not started yet. Play it once to see what's in it.",
+  "zh": "尚未开始。玩一次就能看到里面的内容。"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cleared",
+   "one"
+  ],
+  "en": "Cleared once · best {time}",
+  "zh": "通关 1 次 · 最佳 {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cleared",
+   "other"
+  ],
+  "en": "Cleared {n} times · best {time}",
+  "zh": "通关 {n} 次 · 最佳 {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.notCleared"
+  ],
+  "en": "Not cleared yet.",
+  "zh": "尚未通关。"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.cleared"
+  ],
+  "en": "Cleared",
+  "zh": "已通关"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.quests"
+  ],
+  "en": "Quests cleared",
+  "zh": "已通关任务"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.scenes"
+  ],
+  "en": "Scenes found",
+  "zh": "已发现场景"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.actions"
+  ],
+  "en": "Actions done",
+  "zh": "已执行行动"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.skills"
+  ],
+  "en": "Skills",
+  "zh": "技能"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.merges"
+  ],
+  "en": "Merges discovered",
+  "zh": "已发现合成"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.items"
+  ],
+  "en": "Items found",
+  "zh": "已获得物品"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.memories"
+  ],
+  "en": "Memories",
+  "zh": "记忆"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.enemies"
+  ],
+  "en": "Enemies defeated",
+  "zh": "已击败敌人"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.training"
+  ],
+  "en": "Training mastered",
+  "zh": "已精通训练"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.objectives"
+  ],
+  "en": "Side objectives",
+  "zh": "支线目标"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.challenges"
+  ],
+  "en": "Challenges",
+  "zh": "挑战"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.blessings"
+  ],
+  "en": "Blessing levels",
+  "zh": "祝福等级"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.story"
+  ],
+  "en": "Conversations seen",
+  "zh": "已看过对话"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.button"
+  ],
+  "en": "Dev",
+  "zh": "开发"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.title"
+  ],
+  "en": "[Dev tools]",
+  "zh": "[开发工具]"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.quest"
+  ],
+  "en": "Quest",
+  "zh": "任务"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.start"
+  ],
+  "en": "Start",
+  "zh": "开始"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.scene"
+  ],
+  "en": "Scene",
+  "zh": "场景"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.go"
+  ],
+  "en": "Go",
+  "zh": "前往"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.skill"
+  ],
+  "en": "Skill",
+  "zh": "技能"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.item"
+  ],
+  "en": "Item",
+  "zh": "物品"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.give"
+  ],
+  "en": "Give",
+  "zh": "给予"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.finish"
+  ],
+  "en": "Finish action",
+  "zh": "完成行动"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.clear"
+  ],
+  "en": "Clear quest",
+  "zh": "通关任务"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.fill"
+  ],
+  "en": "Refill",
+  "zh": "回满"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.god"
+  ],
+  "en": "God mode",
+  "zh": "无敌模式"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.favor"
+  ],
+  "en": "+{n} Favor",
+  "zh": "+{n} 恩惠"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.memories"
+  ],
+  "en": "Learn all memories",
+  "zh": "学会全部记忆"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.unlock"
+  ],
+  "en": "Unlock everything",
+  "zh": "解锁全部内容"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.speed"
+  ],
+  "en": "Speed",
+  "zh": "速度"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.check"
+  ],
+  "en": "Content check: {n} warnings",
+  "zh": "内容检查：{n} 条警告"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.recheck"
+  ],
+  "en": "Run again",
+  "zh": "重新检查"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.recipe"
+  ],
+  "en": "recipes",
+  "zh": "配方"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.note"
+  ],
+  "en": "Runs changed here are dev runs and don't set records. ` toggles this panel. devMode(false) in the console turns dev mode off.",
+  "zh": "在此改动的轮次属于开发轮次，不会计入纪录。按 ` 可开关此面板；在控制台输入 devMode(false) 可关闭开发模式。"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.ok"
+  ],
+  "en": "Content check: no problems found.",
+  "zh": "内容检查：未发现问题。"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.found"
+  ],
+  "en": "Content check: {n} warnings",
+  "zh": "内容检查：{n} 条警告"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.dupScene"
+  ],
+  "en": "scene id \"{id}\" is used twice",
+  "zh": "场景 id「{id}」被重复使用"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.dupAction"
+  ],
+  "en": "action id \"{id}\" is used twice",
+  "zh": "行动 id「{id}」被重复使用"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownSkill"
+  ],
+  "en": "unknown skill \"{id}\"",
+  "zh": "未知技能「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownQuest"
+  ],
+  "en": "unknown quest \"{id}\"",
+  "zh": "未知任务「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownObjective"
+  ],
+  "en": "unknown side objective \"{id}\"",
+  "zh": "未知支线目标「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownFeature"
+  ],
+  "en": "unknown feature \"{id}\"",
+  "zh": "未知功能「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownScene"
+  ],
+  "en": "unknown scene \"{id}\"",
+  "zh": "未知场景「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownAction"
+  ],
+  "en": "unknown action \"{id}\"",
+  "zh": "未知行动「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownItem"
+  ],
+  "en": "unknown item or provides tag \"{id}\"",
+  "zh": "未知物品或提供标签「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownMemory"
+  ],
+  "en": "unknown memory \"{id}\"",
+  "zh": "未知记忆「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownStat"
+  ],
+  "en": "unknown stat \"{id}\"",
+  "zh": "未知属性「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownTag"
+  ],
+  "en": "unknown tag \"{id}\" (add it to TAG_NAMES)",
+  "zh": "未知标签「{id}」（请将其加入 TAG_NAMES）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownAct"
+  ],
+  "en": "unknown act \"{id}\"",
+  "zh": "未知幕「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownModifier"
+  ],
+  "en": "unknown challenge modifier \"{id}\"",
+  "zh": "未知挑战修正「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownDialogue"
+  ],
+  "en": "unknown dialogue \"{id}\"",
+  "zh": "未知对话「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownSpeaker"
+  ],
+  "en": "unknown speaker \"{id}\"",
+  "zh": "未知说话人「{id}」"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.completeNotHere"
+  ],
+  "en": "completeAny lists \"{id}\", which isn't an action in this scene",
+  "zh": "completeAny 列出了「{id}」，但它不是本场景中的行动"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.weights"
+  ],
+  "en": "stat weights add up to {n}, not 1",
+  "zh": "属性权重之和为 {n}，而非 1"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.noEnemy"
+  ],
+  "en": "fight without an enemy",
+  "zh": "战斗未配置敌人"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.noDuration"
+  ],
+  "en": "no duration",
+  "zh": "缺少持续时间"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.persistentEnds"
+  ],
+  "en": "persistent action in completeAny (it would count as done in every later loop)",
+  "zh": "completeAny 中包含持续性行动（会在之后每次轮回都被算作已完成）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.actUnused"
+  ],
+  "en": "act isn't in any quest",
+  "zh": "该幕未出现在任何任务中"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.nextOutside"
+  ],
+  "en": "leads to \"{id}\", which isn't part of this quest",
+  "zh": "指向「{id}」，但它不属于本任务"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.deadEnd"
+  ],
+  "en": "dead end: no completeAny, goto, exit or clearsQuest leads on",
+  "zh": "死路：没有 completeAny、goto、exit 或 clearsQuest 可继续推进"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unreachable"
+  ],
+  "en": "scene can't be reached from the start of the quest",
+  "zh": "从任务起点无法到达该场景"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.noClear"
+  ],
+  "en": "quest can never be cleared (no route reaches the end)",
+  "zh": "该任务永远无法通关（没有路线能到达终点）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.skillNoSource"
+  ],
+  "en": "nothing gives this skill (no drop, recipe or reward)",
+  "zh": "没有任何途径能获得此技能（无掉落、配方或奖励）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.itemNoSource"
+  ],
+  "en": "nothing gives this item (no drop or blessing)",
+  "zh": "没有任何途径能获得此物品（无掉落或祝福）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.memoryNoSource"
+  ],
+  "en": "no action teaches this memory",
+  "zh": "没有任何行动能教会此记忆"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.mergeTooBig"
+  ],
+  "en": "recipe needs {n} skills, more than MERGE_MAX ({max})",
+  "zh": "配方需要 {n} 个技能，超过 MERGE_MAX（{max}）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.sim"
+  ],
+  "en": "Simulator",
+  "zh": "模拟器"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.autoAll"
+  ],
+  "en": "Unlock all automation",
+  "zh": "解锁全部自动化"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.autoAll.tip"
+  ],
+  "en": "Every action counts as done in an earlier loop, so everything can be automated right away (this loop too)",
+  "zh": "所有行动都视为已在更早的轮回中完成，因此可立即自动化全部内容（本轮也一样）"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.creditUnknownId"
+  ],
+  "en": "data/credits.js: icon credit for \"{id}\", which isn't a skill or item",
+  "zh": "data/credits.js：为「{id}」标注了图标作者，但它既不是技能也不是物品"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.creditUnknownAuthor"
+  ],
+  "en": "data/credits.js: \"{id}\" is credited to \"{author}\", who isn't in ICON_AUTHORS",
+  "zh": "data/credits.js：「{id}」的图标作者标为「{author}」，但此人不在 ICON_AUTHORS 中"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.lowHealth"
+  ],
+  "en": "when its health drops below {v}",
+  "zh": "当其生命低于 {v} 时"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.lowMana"
+  ],
+  "en": "when its mana drops below {v}",
+  "zh": "当其魔力低于 {v} 时"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onHit"
+  ],
+  "en": "{v} chance when hit",
+  "zh": "受击时有 {v} 概率"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onHit.always"
+  ],
+  "en": "when hit",
+  "zh": "受击时"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onAttack"
+  ],
+  "en": "{v} chance when it hits you",
+  "zh": "命中你时有 {v} 几率"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onAttack.always"
+  ],
+  "en": "when it hits you",
+  "zh": "命中你时"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.everySecond"
+  ],
+  "en": "{v} chance every second",
+  "zh": "每秒有 {v} 概率"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.everySecond.always"
+  ],
+  "en": "every second",
+  "zh": "每秒"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.title"
+  ],
+  "en": "Balance simulator",
+  "zh": "平衡性模拟器"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.quest"
+  ],
+  "en": "Quest",
+  "zh": "任务"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.start"
+  ],
+  "en": "Starting point",
+  "zh": "起始状态"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.startCurrent"
+  ],
+  "en": "Your current save",
+  "zh": "当前存档"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.startFresh"
+  ],
+  "en": "A new game",
+  "zh": "新游戏"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.startKept"
+  ],
+  "en": "Kept from the last campaign",
+  "zh": "沿用上一轮演练的结局"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.extraSkills"
+  ],
+  "en": "Plus these skills (ids)",
+  "zh": "额外加上这些技能（id）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.playthroughs"
+  ],
+  "en": "Playthroughs",
+  "zh": "演练次数"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.maxRuns"
+  ],
+  "en": "Max runs each",
+  "zh": "每次最多轮次"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.ranks"
+  ],
+  "en": "Build ranks (1 = best, -1 = worst)",
+  "zh": "配装排名（1 = 最佳，-1 = 最差）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.drops"
+  ],
+  "en": "Skill drops",
+  "zh": "技能掉落"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.memories"
+  ],
+  "en": "Memories and one-time progress",
+  "zh": "记忆与一次性进度"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.training"
+  ],
+  "en": "Training",
+  "zh": "训练"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.merge"
+  ],
+  "en": "Merge when possible",
+  "zh": "可合成时自动合成"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rate"
+  ],
+  "en": "Rate builds",
+  "zh": "评估配装"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.campaign"
+  ],
+  "en": "Run campaign",
+  "zh": "运行演练"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.stop"
+  ],
+  "en": "Stop",
+  "zh": "停止"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.copy"
+  ],
+  "en": "Copy report",
+  "zh": "复制报告"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.copied"
+  ],
+  "en": "Copied.",
+  "zh": "已复制。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.help"
+  ],
+  "en": "Rate builds: every build you could make from the skills you own at the starting point, rated in seconds of run time saved compared to no skills (non-combat: worked out from the quest's actions; combat: every fight simulated from full health, fight time + resting to heal + a penalty for losing). Run campaign: plays the quest until it's cleared, run after run, equipping the build at each rank among the skills owned before every run. Uses an automatic plan (every action, resting before fights). Your real save isn't touched.",
+  "zh": "评估配装：用起始状态拥有的技能组成所有可能的配装，以相较空技能所节省的轮次耗时（秒）评分（非战斗：按任务行动推算；战斗：从满生命开始模拟每场战斗，计入战斗耗时、休息回血与落败惩罚）。运行演练：一轮接一轮地游玩任务直至通关，每轮开始前在已拥有的技能中按各排名装配对应配装。使用自动计划（执行所有行动、战前休息）。不会改动你的真实存档。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.working"
+  ],
+  "en": "Working…",
+  "zh": "运算中…"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.progress"
+  ],
+  "en": "Playthroughs done: {done}/{total}",
+  "zh": "已完成演练：{done}/{total}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.stopped"
+  ],
+  "en": "Stopped.",
+  "zh": "已停止。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.stuck"
+  ],
+  "en": "Stuck in {scene} (nothing left to do).",
+  "zh": "卡在{scene}（无事可做）。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.tooLong"
+  ],
+  "en": "Stopped: the run took too long.",
+  "zh": "已停止：本轮耗时过长。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rankBest"
+  ],
+  "en": "{n}. best",
+  "zh": "{n}. 最佳"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rankWorst"
+  ],
+  "en": "{n}. worst",
+  "zh": "{n}. 最差"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.noSkills"
+  ],
+  "en": "(no skills)",
+  "zh": "（无技能）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.build"
+  ],
+  "en": "Build",
+  "zh": "配装"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.nonCombat"
+  ],
+  "en": "Non-combat (s)",
+  "zh": "非战斗（秒）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.combat"
+  ],
+  "en": "Combat (s)",
+  "zh": "战斗（秒）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.total"
+  ],
+  "en": "Total (s)",
+  "zh": "总计（秒）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.ratingFor"
+  ],
+  "en": "Build ratings: {quest}",
+  "zh": "配装评分：{quest}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.ratingHelp"
+  ],
+  "en": "{n} builds of {slots} skills rated. Fights: {fights}. Numbers are seconds of run time saved compared to having no skills equipped.",
+  "zh": "已评估 {n} 套配装，每套 {slots} 个技能。战斗：{fights} 场。数值为相较不装备任何技能所节省的轮次耗时（秒）。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.soloTitle"
+  ],
+  "en": "Each skill on its own",
+  "zh": "单个技能效果"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.bestTitle"
+  ],
+  "en": "Best builds",
+  "zh": "最佳配装"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.worstTitle"
+  ],
+  "en": "Worst builds",
+  "zh": "最差配装"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.winRates"
+  ],
+  "en": "Win rates per fight",
+  "zh": "各场战斗胜率"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.campaignFor"
+  ],
+  "en": "Campaign: {quest}",
+  "zh": "演练：{quest}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.switches"
+  ],
+  "en": "switches",
+  "zh": "换装次数"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rank"
+  ],
+  "en": "Build",
+  "zh": "配装"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.clears"
+  ],
+  "en": "Cleared",
+  "zh": "已通关"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.avgMin"
+  ],
+  "en": "Avg min",
+  "zh": "平均分钟"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.range"
+  ],
+  "en": "Range",
+  "zh": "区间"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.avgTries"
+  ],
+  "en": "Avg tries",
+  "zh": "平均尝试"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.playthrough"
+  ],
+  "en": "Playthrough {n}:",
+  "zh": "第 {n} 次演练："
+ },
+ {
+  "path": [
+   "ui",
+   "sim.clearedIn"
+  ],
+  "en": "cleared in {min} min, {n} tries",
+  "zh": "{min} 分钟通关，尝试 {n} 次"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.notCleared"
+  ],
+  "en": "not cleared in {n} tries",
+  "zh": "尝试 {n} 次仍未通关"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.runLine"
+  ],
+  "en": "Run {n}: {min} min, {scenes} scenes · {reason}",
+  "zh": "第 {n} 轮：{min} 分钟，{scenes} 个场景 · {reason}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.cleared"
+  ],
+  "en": "cleared",
+  "zh": "已通关"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.keepHelp"
+  ],
+  "en": "The end state of the first playthrough is kept: pick \"Kept from the last campaign\" as the starting point to test the next quest after this one.",
+  "zh": "首次演练的结束状态会被保留：选择「沿用上一轮演练的结局」作为起始状态，即可测试本任务之后的下一关。"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.on"
+  ],
+  "en": "on",
+  "zh": "开"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.off"
+  ],
+  "en": "off",
+  "zh": "关"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.txtSummary"
+  ],
+  "en": "{c}/{n} cleared, avg {avg} min ({lo}-{hi}), avg {tries} tries",
+  "zh": "{c}/{n} 通关，平均 {avg} 分钟（{lo}-{hi}），平均尝试 {tries} 次"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.txtValue"
+  ],
+  "en": "{v}s ({nc} non-combat + {cb} combat)",
+  "zh": "{v} 秒（非战斗 {nc} + 战斗 {cb}）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rating"
+  ],
+  "en": "Rating builds… {n} done",
+  "zh": "评估配装中… 已完成 {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.progressRun"
+  ],
+  "en": "{rank}: playthrough {p}/{np}, run {r} (max {nr})",
+  "zh": "{rank}：第 {p}/{np} 次演练，第 {r} 轮（上限 {nr}）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.error"
+  ],
+  "en": "Something went wrong: {msg} (details in the console, F12)",
+  "zh": "出了点问题：{msg}（详情见控制台，按 F12）"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.noBuilds"
+  ],
+  "en": "No skills to rate: the starting point has no skills (add some in \"Plus these skills\").",
+  "zh": "没有可评估的技能：起始状态没有任何技能（可在「额外加上这些技能」中添加）。"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.help"
+  ],
+  "en": "The plan of every scene you've been to, for the actions you've completed at least once: automation only handles those, from the loop after you first complete them. Drag a row (or use the arrows) to change the order. Changes apply from the next time you reach that scene.",
+  "zh": "你到访过的每个场景中，所有至少完成过一次的行动的自动化计划：自动化只处理这些行动，且从首次完成后的下一次轮回开始生效。拖动条目（或使用箭头）可调整顺序，改动在你下次到达该场景时生效。"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.none"
+  ],
+  "en": "Nothing to automate yet: complete an action once, and from the next loop on automation can do it for you.",
+  "zh": "暂无可自动化的内容：先完成一次行动，从下一次轮回起自动化就能替你处理。"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.drops"
+  ],
+  "en": "drops {list}",
+  "zh": "掉落 {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.uses"
+  ],
+  "en": "uses {list}",
+  "zh": "消耗 {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.needs"
+  ],
+  "en": "Needs:",
+  "zh": "需求："
+ },
+ {
+  "path": [
+   "ui",
+   "cl.version"
+  ],
+  "en": "Version {v}",
+  "zh": "版本 {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "cl.unreleased"
+  ],
+  "en": "unreleased",
+  "zh": "未发布"
+ },
+ {
+  "path": [
+   "ui",
+   "cl.empty"
+  ],
+  "en": "No changes listed yet.",
+  "zh": "暂无更新记录。"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.count"
+  ],
+  "en": "{n} of {total}",
+  "zh": "{n}/{total}"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.next"
+  ],
+  "en": "Next",
+  "zh": "下一条"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.gotIt"
+  ],
+  "en": "Got it",
+  "zh": "知道了"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.off"
+  ],
+  "en": "Turn off tips",
+  "zh": "关闭提示"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.skipBasic"
+  ],
+  "en": "Skip basic tips",
+  "zh": "跳过基础提示"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.offLog"
+  ],
+  "en": "Tutorial tips are off. You can turn them back on in Menu → Settings, and read the ones you've come across in Menu → Codex → Tips.",
+  "zh": "新手提示已关闭。可在「菜单 → 设置」中重新开启，并在「菜单 → 图鉴 → 提示」中查看已遇到过的提示。"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.resetDone"
+  ],
+  "en": "All tips will show again.",
+  "zh": "所有提示将重新显示。"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.skipBasicTip"
+  ],
+  "en": "You can safely click this if you've played other loop incrementals before.",
+  "zh": "如果你玩过其他轮回类增量游戏，放心点这个。"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.offTip"
+  ],
+  "en": "This game has mechanics that don't appear in other loop incrementals. You can turn tips back on in Settings, or read every tip you've come across in Menu → Codex → Tips.",
+  "zh": "本游戏有些机制是其他轮回类增量游戏里没有的。可在设置中重新开启提示，或在「菜单 → 图鉴 → 提示」中查看所有遇到过的提示。"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.levelBasic"
+  ],
+  "en": "basic",
+  "zh": "基础"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.levelAdvanced"
+  ],
+  "en": "advanced",
+  "zh": "进阶"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.title"
+  ],
+  "en": "{title}: {level}",
+  "zh": "{title}：{level}"
+ },
+ {
+  "path": [
+   "ui",
+   "food.auto"
+  ],
+  "en": "Auto",
+  "zh": "自动"
+ },
+ {
+  "path": [
+   "ui",
+   "food.autoTip"
+  ],
+  "en": "Keeps at least one {item} on you (you can carry {n}). When you have none, whatever you're doing pauses while this runs once, then carries on. It works while resting too, but not during a fight (unless you can rest in it). Food is eaten by itself as soon as none of its energy would be wasted.",
+  "zh": "身上始终至少留 1 个{item}（最多可携带 {n} 个）。没有时，无论正在做什么都会先暂停，执行一次此行动再继续。休息时同样生效，但战斗中不触发（除非战斗中可以休息）。只要不会浪费精力，食物就会自动吃掉。"
+ },
+ {
+  "path": [
+   "ui",
+   "topup.label"
+  ],
+  "en": "Top up",
+  "zh": "补货"
+ },
+ {
+  "path": [
+   "ui",
+   "topup.tip"
+  ],
+  "en": "Before this ends the scene, it stops at 99% and gathers every food here you can automate until you can't carry more, then finishes. Once per loop.",
+  "zh": "在即将结束本场景前，会停在 99%，把这里所有可自动化的食物采到装不下为止，再收尾。每次轮回限一次。"
+ },
+ {
+  "path": [
+   "ui",
+   "save.fullTitle"
+  ],
+  "en": "Not saved: storage full",
+  "zh": "未保存：存储空间已满"
+ },
+ {
+  "path": [
+   "ui",
+   "save.fullHelp"
+  ],
+  "en": "Your browser's storage for this site is full, so the game can't save. On itch.io every browser game shares the same storage, so other games' saves count too. To keep your progress: Menu → Settings → Export save. Then free up space (clear the site data for itch.zone in your browser's settings, which also clears other itch.io games' saves) and import it back, or play in another browser.",
+  "zh": "浏览器为本站点分配的存储空间已满，游戏无法保存。在 itch.io 上，所有网页游戏共用同一份存储空间，其他游戏的存档也会占用。要保住进度：请前往「菜单 → 设置 → 导出存档」，然后清理空间（在浏览器设置中清除 itch.zone 的站点数据，这也会一并清除其他 itch.io 游戏的存档）再导入回来，或换一个浏览器游玩。"
+ },
+ {
+  "path": [
+   "ui",
+   "save.fullLog"
+  ],
+  "en": "Couldn't save: your browser's storage is full. Export your save in Menu → Settings to keep your progress.",
+  "zh": "保存失败：浏览器存储空间已满。请在「菜单 → 设置」中导出存档以保住进度。"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.daily"
+  ],
+  "en": "Daily quest",
+  "zh": "每日任务"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.penaltyZone"
+  ],
+  "en": "Penalty zone",
+  "zh": "惩罚区"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.inPenalty"
+  ],
+  "en": "Trip {n}. Survive it to go back. The deadline clock is stopped here.",
+  "zh": "第 {n} 趟。撑过去就能返回。此处的期限倒计时已暂停。"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.complete"
+  ],
+  "en": "Daily quest complete.",
+  "zh": "每日任务完成。"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.penaltyIn"
+  ],
+  "en": "Penalty in {time}",
+  "zh": "{time} 后进入惩罚区"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.nextTrip"
+  ],
+  "en": "next: trip {n}, {foes}",
+  "zh": "下一趟：第 {n} 趟，{foes}"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.foe"
+  ],
+  "en": "{name} ×{m}",
+  "zh": "{name} ×{m}"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.icons"
+  ],
+  "en": "Icons",
+  "zh": "图标"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.iconsLine"
+  ],
+  "en": "Skill and item icons from {site}, licensed under {license}, resized to fit the game.",
+  "zh": "技能与物品图标来自 {site}，采用 {license} 授权，并已调整尺寸以适配游戏。"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.madeBy"
+  ],
+  "en": "Icons made by {author}",
+  "zh": "图标作者：{author}"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.none"
+  ],
+  "en": "No icons from other artists are in use.",
+  "zh": "未使用其他创作者的图标。"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.party"
+  ],
+  "en": "Party member",
+  "zh": "队伍成员"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.scene"
+  ],
+  "en": "Aura",
+  "zh": "光环"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.partyFoot"
+  ],
+  "en": "Until the loop ends.",
+  "zh": "持续至本次轮回结束。"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.sceneFoot"
+  ],
+  "en": "On every action here, while you're in this scene.",
+  "zh": "身处本场景时，在此执行的每次行动均生效。"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.drain"
+  ],
+  "en": "+{n} energy used per second",
+  "zh": "每秒额外消耗 {n} 精力"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.hpDrain"
+  ],
+  "en": "-{n} health per second",
+  "zh": "每秒损失 {n} 生命"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.manaDrain"
+  ],
+  "en": "-{n} mana per second",
+  "zh": "每秒损失 {n} 魔力"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "thick_skin",
+   "name"
+  ],
+  "en": "Thick Skin",
+  "zh": "厚皮"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "thick_skin",
+   "desc"
+  ],
+  "en": "Bites don't go as deep anymore.",
+  "zh": "咬下来没那么疼了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "thick_skin",
+   "icon"
+  ],
+  "en": "images/skills/thick_skin.png",
+  "zh": "images/skills/thick_skin.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_stomach",
+   "name"
+  ],
+  "en": "Strong Stomach",
+  "zh": "铁胃"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_stomach",
+   "desc"
+  ],
+  "en": "You've eaten worse. Probably.",
+  "zh": "你吃过更糟的。大概吧。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_stomach",
+   "icon"
+  ],
+  "en": "images/skills/strong_stomach.png",
+  "zh": "images/skills/strong_stomach.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_starter",
+   "name"
+  ],
+  "en": "Fire Starter",
+  "zh": "点火高手"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_starter",
+   "desc"
+  ],
+  "en": "You can get a campfire going on the first try. Usually.",
+  "zh": "点篝火一次就能成。通常。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_starter",
+   "icon"
+  ],
+  "en": "images/skills/fire_starter.png",
+  "zh": "images/skills/fire_starter.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "exterminator",
+   "name"
+  ],
+  "en": "Exterminator",
+  "zh": "灭虫达人"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "exterminator",
+   "desc"
+  ],
+  "en": "You cleared out a whole sewer by hand. Vermin everywhere have heard about you.",
+  "zh": "你徒手清空了一整条下水道。各地的虫害都听过你的名号。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "exterminator",
+   "icon"
+  ],
+  "en": "images/skills/exterminator.png",
+  "zh": "images/skills/exterminator.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "name"
+  ],
+  "en": "Pest Control",
+  "zh": "除害"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "desc"
+  ],
+  "en": "You know how to deal with vermin.",
+  "zh": "你知道该怎么收拾害虫。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "icon"
+  ],
+  "en": "images/skills/pest_control.png",
+  "zh": "images/skills/pest_control.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "ability",
+   "name"
+  ],
+  "en": "Stomp",
+  "zh": "踩踏"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_back",
+   "name"
+  ],
+  "en": "Strong Back",
+  "zh": "壮硕脊背"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_back",
+   "desc"
+  ],
+  "en": "You can carry more things.",
+  "zh": "你能多背点东西。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_back",
+   "icon"
+  ],
+  "en": "images/skills/strong_back.png",
+  "zh": "images/skills/strong_back.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_walker",
+   "name"
+  ],
+  "en": "Sewer Walker",
+  "zh": "涉污行者"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_walker",
+   "desc"
+  ],
+  "en": "Knee-deep sludge doesn't slow you as much anymore.",
+  "zh": "没过膝盖的污泥再也拖不慢你多少了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_walker",
+   "icon"
+  ],
+  "en": "images/skills/sewer_walker.png",
+  "zh": "images/skills/sewer_walker.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "tinkerer",
+   "name"
+  ],
+  "en": "Tinkerer",
+  "zh": "巧手工匠"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "tinkerer",
+   "desc"
+  ],
+  "en": "Crafting and building seems a little easier.",
+  "zh": "制作和搭建似乎轻松了一点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "tinkerer",
+   "icon"
+  ],
+  "en": "images/skills/tinkerer.png",
+  "zh": "images/skills/tinkerer.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sharp_eyes",
+   "name"
+  ],
+  "en": "Sharp Eyes",
+  "zh": "锐眼"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sharp_eyes",
+   "desc"
+  ],
+  "en": "You notice more things faster.",
+  "zh": "你更快注意到更多东西。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sharp_eyes",
+   "icon"
+  ],
+  "en": "images/skills/sharp_eyes.png",
+  "zh": "images/skills/sharp_eyes.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_born",
+   "name"
+  ],
+  "en": "Sewer-Born",
+  "zh": "下水道之子"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_born",
+   "desc"
+  ],
+  "en": "Bitten, poisoned and soaked in sludge until the sewer stopped treating you as a guest.",
+  "zh": "被咬、中毒、泡在污泥里，直到下水道不再把你当客人。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_born",
+   "icon"
+  ],
+  "en": "images/skills/sewer_born.png",
+  "zh": "images/skills/sewer_born.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gatherer",
+   "name"
+  ],
+  "en": "Gatherer",
+  "zh": "采集高手"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gatherer",
+   "desc"
+  ],
+  "en": "You somehow find exactly what you need a little easier.",
+  "zh": "你总能莫名其妙地更容易找到正好需要的东西。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gatherer",
+   "icon"
+  ],
+  "en": "images/skills/gatherer.png",
+  "zh": "images/skills/gatherer.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "smooth_talker",
+   "name"
+  ],
+  "en": "Smooth Talker",
+  "zh": "巧舌如簧"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "smooth_talker",
+   "desc"
+  ],
+  "en": "You find it easier to convince or charm people.",
+  "zh": "说服或讨好别人变得更容易了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "smooth_talker",
+   "icon"
+  ],
+  "en": "images/skills/smooth_talker.png",
+  "zh": "images/skills/smooth_talker.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_luck",
+   "name"
+  ],
+  "en": "Minor Luck",
+  "zh": "微末幸运"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_luck",
+   "desc"
+  ],
+  "en": "You feel a little luckier.",
+  "zh": "你觉得自己稍微走运了点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_luck",
+   "icon"
+  ],
+  "en": "images/skills/minor_luck.png",
+  "zh": "images/skills/minor_luck.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_charisma",
+   "name"
+  ],
+  "en": "Minor Charisma",
+  "zh": "微末魅力"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_charisma",
+   "desc"
+  ],
+  "en": "You feel a little more charismatic.",
+  "zh": "你觉得自己稍微更有魅力了点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_charisma",
+   "icon"
+  ],
+  "en": "images/skills/minor_charisma.png",
+  "zh": "images/skills/minor_charisma.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_wisdom",
+   "name"
+  ],
+  "en": "Minor Wisdom",
+  "zh": "微末智慧"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_wisdom",
+   "desc"
+  ],
+  "en": "You feel a little more observant.",
+  "zh": "你觉得自己观察力稍微敏锐了点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_wisdom",
+   "icon"
+  ],
+  "en": "images/skills/minor_wisdom.png",
+  "zh": "images/skills/minor_wisdom.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_intelligence",
+   "name"
+  ],
+  "en": "Minor Intelligence",
+  "zh": "微末智力"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_intelligence",
+   "desc"
+  ],
+  "en": "You feel a little smarter.",
+  "zh": "你觉得自己稍微聪明了点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_intelligence",
+   "icon"
+  ],
+  "en": "images/skills/minor_intelligence.png",
+  "zh": "images/skills/minor_intelligence.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_dexterity",
+   "name"
+  ],
+  "en": "Minor Dexterity",
+  "zh": "微末敏捷"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_dexterity",
+   "desc"
+  ],
+  "en": "You feel a little nimbler.",
+  "zh": "你觉得自己身手稍微灵活了点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_dexterity",
+   "icon"
+  ],
+  "en": "images/skills/minor_dexterity.png",
+  "zh": "images/skills/minor_dexterity.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "name"
+  ],
+  "en": "Mana Barrier",
+  "zh": "魔力屏障"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "desc"
+  ],
+  "en": "A thin layer of magic that catches a hit or two.",
+  "zh": "一层薄薄的魔力，能挡下一两下攻击。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "icon"
+  ],
+  "en": "images/skills/mana_barrier.png",
+  "zh": "images/skills/mana_barrier.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "ability",
+   "name"
+  ],
+  "en": "Mana Barrier",
+  "zh": "魔力屏障"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "name"
+  ],
+  "en": "Nasty Cut",
+  "zh": "恶毒割伤"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "desc"
+  ],
+  "en": "A cut that keeps bleeding.",
+  "zh": "一道止不住血的伤口。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "icon"
+  ],
+  "en": "images/skills/nasty_cut.png",
+  "zh": "images/skills/nasty_cut.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "ability",
+   "name"
+  ],
+  "en": "Nasty Cut",
+  "zh": "恶毒割伤"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "name"
+  ],
+  "en": "Cold Touch",
+  "zh": "寒冰触碰"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "desc"
+  ],
+  "en": "A chill that slows the enemy down a little.",
+  "zh": "一阵寒意，让敌人动作稍慢。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "icon"
+  ],
+  "en": "images/skills/cold_touch.png",
+  "zh": "images/skills/cold_touch.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "ability",
+   "name"
+  ],
+  "en": "Cold Touch",
+  "zh": "寒冰触碰"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "name"
+  ],
+  "en": "Ember",
+  "zh": "余烬"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "desc"
+  ],
+  "en": "A small flicker of fire. It can singe.",
+  "zh": "一小簇火苗，够烫焦点东西。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "icon"
+  ],
+  "en": "images/skills/ember.png",
+  "zh": "images/skills/ember.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "ability",
+   "name"
+  ],
+  "en": "Ember",
+  "zh": "余烬"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "focused",
+   "name"
+  ],
+  "en": "Focused",
+  "zh": "专注"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "focused",
+   "desc"
+  ],
+  "en": "You can keep your mind on magic a little longer.",
+  "zh": "你能把心神集中在魔法上更久一点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "focused",
+   "icon"
+  ],
+  "en": "images/skills/focused.png",
+  "zh": "images/skills/focused.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "big_bones",
+   "name"
+  ],
+  "en": "Big Bones",
+  "zh": "大骨架"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "big_bones",
+   "desc"
+  ],
+  "en": "There's more of you to hurt.",
+  "zh": "身上可挨打的肉多了点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "big_bones",
+   "icon"
+  ],
+  "en": "images/skills/big_bones.png",
+  "zh": "images/skills/big_bones.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "quick_hands",
+   "name"
+  ],
+  "en": "Quick Hands",
+  "zh": "快手"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "quick_hands",
+   "desc"
+  ],
+  "en": "You swing a bit faster than most.",
+  "zh": "你挥动兵器比大多数人快一点。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "quick_hands",
+   "icon"
+  ],
+  "en": "images/skills/quick_hands.png",
+  "zh": "images/skills/quick_hands.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "magic_resistant",
+   "name"
+  ],
+  "en": "Magic Resistant",
+  "zh": "抗魔体质"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "magic_resistant",
+   "desc"
+  ],
+  "en": "Spells sting a little less.",
+  "zh": "法术打在身上没那么刺痛了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "magic_resistant",
+   "icon"
+  ],
+  "en": "images/skills/magic_resistant.png",
+  "zh": "images/skills/magic_resistant.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "workaholic",
+   "name"
+  ],
+  "en": "Workaholic",
+  "zh": "工作狂"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "workaholic",
+   "desc"
+  ],
+  "en": "You don't know when to stop.",
+  "zh": "你压根不知道什么叫收工。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "workaholic",
+   "icon"
+  ],
+  "en": "images/skills/workaholic.png",
+  "zh": "images/skills/workaholic.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "second_wind",
+   "name"
+  ],
+  "en": "Second Wind",
+  "zh": "回气"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "second_wind",
+   "desc"
+  ],
+  "en": "You can keep going a little longer.",
+  "zh": "你还能再撑一会儿。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "second_wind",
+   "icon"
+  ],
+  "en": "images/skills/second_wind.png",
+  "zh": "images/skills/second_wind.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "busy_bee",
+   "name"
+  ],
+  "en": "Busy Bee",
+  "zh": "忙碌小蜜蜂"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "busy_bee",
+   "desc"
+  ],
+  "en": "You keep moving and get things done a bit faster.",
+  "zh": "手脚不停，办事也快了些。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "busy_bee",
+   "icon"
+  ],
+  "en": "images/skills/busy_bee.png",
+  "zh": "images/skills/busy_bee.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "handy",
+   "name"
+  ],
+  "en": "Handy",
+  "zh": "手巧"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "handy",
+   "desc"
+  ],
+  "en": "You can fix a wobbly table.",
+  "zh": "摇摇晃晃的桌子你也能修好。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "handy",
+   "icon"
+  ],
+  "en": "images/skills/handy.png",
+  "zh": "images/skills/handy.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "light_feet",
+   "name"
+  ],
+  "en": "Light Feet",
+  "zh": "轻步"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "light_feet",
+   "desc"
+  ],
+  "en": "You walk quietly when you remember to.",
+  "zh": "想起来的时候，你走路会轻手轻脚。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "light_feet",
+   "icon"
+  ],
+  "en": "images/skills/light_feet.png",
+  "zh": "images/skills/light_feet.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gambler",
+   "name"
+  ],
+  "en": "Gambler",
+  "zh": "赌徒"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gambler",
+   "desc"
+  ],
+  "en": "You win sometimes. You remember those times.",
+  "zh": "你偶尔会赢，而且只记得那些时候。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gambler",
+   "icon"
+  ],
+  "en": "images/skills/gambler.png",
+  "zh": "images/skills/gambler.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "street_smart",
+   "name"
+  ],
+  "en": "Street Smart",
+  "zh": "街头老手"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "street_smart",
+   "desc"
+  ],
+  "en": "You can usually tell when someone's trying to rip you off.",
+  "zh": "别人想宰你的时候，你大多看得出来。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "street_smart",
+   "icon"
+  ],
+  "en": "images/skills/street_smart.png",
+  "zh": "images/skills/street_smart.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "studious",
+   "name"
+  ],
+  "en": "Studious",
+  "zh": "用功"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "studious",
+   "desc"
+  ],
+  "en": "You paid attention in class.",
+  "zh": "你上课有认真听讲。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "studious",
+   "icon"
+  ],
+  "en": "images/skills/studious.png",
+  "zh": "images/skills/studious.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "village_defender",
+   "name"
+  ],
+  "en": "Village Defender",
+  "zh": "村庄守护者"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "village_defender",
+   "desc"
+  ],
+  "en": "You held the gate through a whole goblin raid. The village has already started telling the story wrong.",
+  "zh": "哥布林来袭时，你守住了村门。村里已经把这事传得走样了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "village_defender",
+   "icon"
+  ],
+  "en": "images/skills/village_defender.png",
+  "zh": "images/skills/village_defender.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "prodigy",
+   "name"
+  ],
+  "en": "Prodigy",
+  "zh": "天才"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "prodigy",
+   "desc"
+  ],
+  "en": "Top of your class on day one. The academy is still arguing about how.",
+  "zh": "入学第一天就考了全班第一。学院至今还在争论这到底是怎么做到的。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "prodigy",
+   "icon"
+  ],
+  "en": "images/skills/prodigy.png",
+  "zh": "images/skills/prodigy.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "customer_service_smile",
+   "name"
+  ],
+  "en": "Customer Service Smile",
+  "zh": "客服式微笑"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "customer_service_smile",
+   "desc"
+  ],
+  "en": "A smile that has survived complaints, brawls and S-rank adventurers. Nothing can crack it now.",
+  "zh": "这抹微笑扛过投诉、斗殴和 S 级冒险者，如今已无人能让它破功。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "customer_service_smile",
+   "icon"
+  ],
+  "en": "images/skills/customer_service_smile.png",
+  "zh": "images/skills/customer_service_smile.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "trapper",
+   "name"
+  ],
+  "en": "Trapper",
+  "zh": "陷阱师"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "trapper",
+   "desc"
+  ],
+  "en": "Branches, rope and patience. Things that walk into your traps stay there.",
+  "zh": "树枝、绳索，再加耐心。踏进你陷阱的东西就别想走了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "trapper",
+   "icon"
+  ],
+  "en": "images/skills/trapper.png",
+  "zh": "images/skills/trapper.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "name"
+  ],
+  "en": "Fire Blast",
+  "zh": "烈焰爆裂"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "desc"
+  ],
+  "en": "The tiny flame grew up. The library has banned you.",
+  "zh": "当年那簇小火苗长大了。图书馆已经把你拉黑。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "icon"
+  ],
+  "en": "images/skills/fire_blast.png",
+  "zh": "images/skills/fire_blast.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "ability",
+   "name"
+  ],
+  "en": "Fire Blast",
+  "zh": "烈焰爆裂"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "silver_tongue",
+   "name"
+  ],
+  "en": "Silver Tongue",
+  "zh": "三寸不烂之舌"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "silver_tongue",
+   "desc"
+  ],
+  "en": "You can talk your way into, out of and around almost anything.",
+  "zh": "几乎任何场面，你都能靠一张嘴混进去、脱身或绕开。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "silver_tongue",
+   "icon"
+  ],
+  "en": "images/skills/silver_tongue.png",
+  "zh": "images/skills/silver_tongue.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "jack_of_all_trades",
+   "name"
+  ],
+  "en": "Jack of All Trades",
+  "zh": "万金油"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "jack_of_all_trades",
+   "desc"
+  ],
+  "en": "Defender, prodigy, receptionist. You can step into any role now, and the story barely notices the swap.",
+  "zh": "守护者、天才、前台接待。如今什么角色你都能顶上，剧情甚至懒得提换人这回事。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "jack_of_all_trades",
+   "icon"
+  ],
+  "en": "images/skills/jack_of_all_trades.png",
+  "zh": "images/skills/jack_of_all_trades.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "lab_rat",
+   "name"
+  ],
+  "en": "Lab Rat",
+  "zh": "实验鼠"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "lab_rat",
+   "desc"
+  ],
+  "en": "You've seen what's inside a rat. In detail. You know exactly where it hurts.",
+  "zh": "你看过老鼠肚子里长什么样，还是细致入微的那种。哪儿一戳就疼，你门儿清。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "lab_rat",
+   "icon"
+  ],
+  "en": "images/skills/lab_rat.png",
+  "zh": "images/skills/lab_rat.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "push_up_pro",
+   "name"
+  ],
+  "en": "Push-up Pro",
+  "zh": "俯卧撑高手"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "push_up_pro",
+   "desc"
+  ],
+  "en": "One hundred a day, every day. Your arms have stopped complaining.",
+  "zh": "每天一百个，一天不落。你的胳膊已经懒得抱怨了。"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "push_up_pro",
+   "icon"
+  ],
+  "en": "images/skills/push_up_pro.png",
+  "zh": "images/skills/push_up_pro.png"
+ }
+]

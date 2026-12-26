@@ -1,0 +1,14 @@
+# 原版全量镜像与基线（保留在本地供跟版对拍，不入库）
+orig/
+
+# 项目记忆与临时产物
+.workbuddy/
+__pycache__/
+node_modules/
+tools/_replay/
+tools/shot_*.png
+tools/verify_report.json
+tools/consistency_report.json
+tools/merge_errors.json
+tools/missing_audit.json
+*.log

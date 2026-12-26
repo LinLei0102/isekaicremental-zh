@@ -1,0 +1,3211 @@
+[
+ {
+  "path": [
+   "ui",
+   "act.label"
+  ],
+  "en": "Act {n}"
+ },
+ {
+  "path": [
+   "ui",
+   "act.titled"
+  ],
+  "en": "{act}: {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "time.secs"
+  ],
+  "en": "{s}s"
+ },
+ {
+  "path": [
+   "ui",
+   "time.minSecs"
+  ],
+  "en": "{m}m {s}s"
+ },
+ {
+  "path": [
+   "ui",
+   "time.left"
+  ],
+  "en": "{time} left"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.pb"
+  ],
+  "en": "PB {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.scene"
+  ],
+  "en": "Scene"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.time"
+  ],
+  "en": "Time"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.best"
+  ],
+  "en": "Best"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.diff"
+  ],
+  "en": "Diff"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.act"
+  ],
+  "en": "{act} · {name}"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.new"
+  ],
+  "en": "new"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.total"
+  ],
+  "en": "Total"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.actEnd"
+  ],
+  "en": "End of {act}"
+ },
+ {
+  "path": [
+   "ui",
+   "rec.milestone"
+  ],
+  "en": "Milestone"
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.quests"
+  ],
+  "en": "Clear {list} first."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.questsFrom"
+  ],
+  "en": "Clear {n} of: {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.questsCount",
+   "one"
+  ],
+  "en": "Clear {n} quest."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.questsCount",
+   "other"
+  ],
+  "en": "Clear {n} quests."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.objectives"
+  ],
+  "en": "Complete {list}."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.objectivesCount",
+   "one"
+  ],
+  "en": "Complete {n} side objective."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.objectivesCount",
+   "other"
+  ],
+  "en": "Complete {n} side objectives."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.feature"
+  ],
+  "en": "Unlock {name} first."
+ },
+ {
+  "path": [
+   "ui",
+   "unlock.favor"
+  ],
+  "en": "Earn {n} {icon} in total ({have}/{n})."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.title"
+  ],
+  "en": "Side objectives"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.hidden"
+  ],
+  "en": "(hidden objective)"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.needsClear"
+  ],
+  "en": "Must also clear the quest in the same run."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.label"
+  ],
+  "en": "Side objective"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.reward"
+  ],
+  "en": "Reward: {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "obj.doneNow"
+  ],
+  "en": "Completed this run."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.doneBefore"
+  ],
+  "en": "Already completed."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.notDone"
+  ],
+  "en": "Not completed yet."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.time"
+  ],
+  "en": "Took longer than {time}."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.rest"
+  ],
+  "en": "You rested."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.restAt"
+  ],
+  "en": "You rested at {scene}."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.fail.action"
+  ],
+  "en": "You did \"{action}\"."
+ },
+ {
+  "path": [
+   "ui",
+   "obj.failedRun"
+  ],
+  "en": "Failed this run: {why}"
+ },
+ {
+  "path": [
+   "ui",
+   "dlg.skip"
+  ],
+  "en": "Skip"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.energy"
+  ],
+  "en": "+{n} energy"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.health"
+  ],
+  "en": "+{n} health"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.mana"
+  ],
+  "en": "+{n} mana"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.full.energy"
+  ],
+  "en": "all energy"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.full.health"
+  ],
+  "en": "all health"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.full.mana"
+  ],
+  "en": "all mana"
+ },
+ {
+  "path": [
+   "ui",
+   "restore.tip"
+  ],
+  "en": "Restores {what} on success."
+ },
+ {
+  "path": [
+   "ui",
+   "mod.lessEnergy"
+  ],
+  "en": "−{v} max energy"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.lessHealth"
+  ],
+  "en": "−{v} max health"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.tankyEnemies"
+  ],
+  "en": "enemies +{v} health, armor, ward and resistances"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.powerfulEnemies"
+  ],
+  "en": "enemies +{v} damage"
+ },
+ {
+  "path": [
+   "ui",
+   "mod.speedyEnemies"
+  ],
+  "en": "enemies +{v} attack speed"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.title"
+  ],
+  "en": "Challenges"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.needsClear"
+  ],
+  "en": "Clear this quest normally first."
+ },
+ {
+  "path": [
+   "ui",
+   "chal.label"
+  ],
+  "en": "Challenge"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.tip"
+  ],
+  "en": "Pick a level before starting. Clearing the quest with it pays its Favor once (lower levels you skipped too)."
+ },
+ {
+  "path": [
+   "ui",
+   "chal.off"
+  ],
+  "en": "Off"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.cleared"
+  ],
+  "en": "cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.preset"
+  ],
+  "en": "Challenge preset"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.presetNeeds"
+  ],
+  "en": "Needs: {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.presetReward"
+  ],
+  "en": "Reward (once): {what}"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.presetClick"
+  ],
+  "en": "Click to set these levels; click again to turn all challenges off."
+ },
+ {
+  "path": [
+   "ui",
+   "chal.needsObjective"
+  ],
+  "en": "through \"{name}\""
+ },
+ {
+  "path": [
+   "ui",
+   "chal.activeChip"
+  ],
+  "en": "Challenges ({n})"
+ },
+ {
+  "path": [
+   "ui",
+   "chal.activeTitle"
+  ],
+  "en": "Active challenges"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.title"
+  ],
+  "en": "[Begin quest]"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.cancel"
+  ],
+  "en": "Cancel"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.go"
+  ],
+  "en": "Begin"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.challenges"
+  ],
+  "en": "Challenges"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.none"
+  ],
+  "en": "None"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.presets"
+  ],
+  "en": "Presets you meet"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.start"
+  ],
+  "en": "You start with"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.skills"
+  ],
+  "en": "Skills equipped"
+ },
+ {
+  "path": [
+   "ui",
+   "sc.autoPaused"
+  ],
+  "en": "Automation starts paused, so you can check your plan first. Press Space or Auto to resume."
+ },
+ {
+  "path": [
+   "ui",
+   "sc.settingsNote"
+  ],
+  "en": "You can disable this confirmation in the settings."
+ },
+ {
+  "path": [
+   "ui",
+   "train.forever"
+  ],
+  "en": "for good"
+ },
+ {
+  "path": [
+   "ui",
+   "train.thisQuest"
+  ],
+  "en": "in every loop of this quest"
+ },
+ {
+  "path": [
+   "ui",
+   "train.loopSource"
+  ],
+  "en": "{action} (this loop)"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagMastered"
+  ],
+  "en": "⬆ Mastered"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagTotal"
+  ],
+  "en": "Training {n}/{max}"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagInLoop"
+  ],
+  "en": "{n}/{max} this loop"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagLoop"
+  ],
+  "en": "{what} this loop"
+ },
+ {
+  "path": [
+   "ui",
+   "train.tagLoopGot"
+  ],
+  "en": "{what} this loop ✓"
+ },
+ {
+  "path": [
+   "ui",
+   "train.title"
+  ],
+  "en": "Training"
+ },
+ {
+  "path": [
+   "ui",
+   "train.loopTip"
+  ],
+  "en": "First completion each loop: {what} until the loop ends."
+ },
+ {
+  "path": [
+   "ui",
+   "train.loopDone"
+  ],
+  "en": "No more bonus per loop: it became permanent."
+ },
+ {
+  "path": [
+   "ui",
+   "train.stepTotal"
+  ],
+  "en": "{n}/{max} completions (all loops)"
+ },
+ {
+  "path": [
+   "ui",
+   "train.stepInLoop"
+  ],
+  "en": "{n}/{max} completions in one loop"
+ },
+ {
+  "path": [
+   "ui",
+   "train.scopeForever"
+  ],
+  "en": "Earned bonuses count in every quest."
+ },
+ {
+  "path": [
+   "ui",
+   "train.scopeQuest"
+  ],
+  "en": "Earned bonuses count in every loop of this quest."
+ },
+ {
+  "path": [
+   "ui",
+   "train.mastered"
+  ],
+  "en": "mastered"
+ },
+ {
+  "path": [
+   "ui",
+   "train.masteredTag"
+  ],
+  "en": "⬆ Mastered: its bonuses are yours"
+ },
+ {
+  "path": [
+   "ui",
+   "train.scopeVisit"
+  ],
+  "en": "Earned bonuses count in this quest until you play a different quest or change its challenges; then they reset."
+ },
+ {
+  "path": [
+   "ui",
+   "train.thisVisit"
+  ],
+  "en": "in this quest until you play another one or change challenges"
+ },
+ {
+  "path": [
+   "ui",
+   "travel.go"
+  ],
+  "en": "Go to {scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "travel.back"
+  ],
+  "en": "Back to {scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "travel.explore"
+  ],
+  "en": "Explore: {scene}"
+ },
+ {
+  "path": [
+   "ui",
+   "map.legend"
+  ],
+  "en": "▸ here · ✓ visited this loop · ??? not found yet"
+ },
+ {
+  "path": [
+   "ui",
+   "map.progress"
+  ],
+  "en": "{act} · {n}/{total} scenes"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.allTime"
+  ],
+  "en": "All time"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.allTimeNote"
+  ],
+  "en": "Everything in the game so far. The overall percentage is the average of the categories."
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.notStarted"
+  ],
+  "en": "Not started yet. Play it once to see what's in it."
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cleared",
+   "one"
+  ],
+  "en": "Cleared once · best {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cleared",
+   "other"
+  ],
+  "en": "Cleared {n} times · best {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.notCleared"
+  ],
+  "en": "Not cleared yet."
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.cleared"
+  ],
+  "en": "Cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.quests"
+  ],
+  "en": "Quests cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.scenes"
+  ],
+  "en": "Scenes found"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.actions"
+  ],
+  "en": "Actions done"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.skills"
+  ],
+  "en": "Skills"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.merges"
+  ],
+  "en": "Merges discovered"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.items"
+  ],
+  "en": "Items found"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.memories"
+  ],
+  "en": "Memories"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.enemies"
+  ],
+  "en": "Enemies defeated"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.training"
+  ],
+  "en": "Training mastered"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.objectives"
+  ],
+  "en": "Side objectives"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.challenges"
+  ],
+  "en": "Challenges"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.blessings"
+  ],
+  "en": "Blessing levels"
+ },
+ {
+  "path": [
+   "ui",
+   "cmp.cat.story"
+  ],
+  "en": "Conversations seen"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.button"
+  ],
+  "en": "Dev"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.title"
+  ],
+  "en": "[Dev tools]"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.quest"
+  ],
+  "en": "Quest"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.start"
+  ],
+  "en": "Start"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.scene"
+  ],
+  "en": "Scene"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.go"
+  ],
+  "en": "Go"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.skill"
+  ],
+  "en": "Skill"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.item"
+  ],
+  "en": "Item"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.give"
+  ],
+  "en": "Give"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.finish"
+  ],
+  "en": "Finish action"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.clear"
+  ],
+  "en": "Clear quest"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.fill"
+  ],
+  "en": "Refill"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.god"
+  ],
+  "en": "God mode"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.favor"
+  ],
+  "en": "+{n} Favor"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.memories"
+  ],
+  "en": "Learn all memories"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.unlock"
+  ],
+  "en": "Unlock everything"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.speed"
+  ],
+  "en": "Speed"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.check"
+  ],
+  "en": "Content check: {n} warnings"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.recheck"
+  ],
+  "en": "Run again"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.recipe"
+  ],
+  "en": "recipes"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.note"
+  ],
+  "en": "Runs changed here are dev runs and don't set records. ` toggles this panel. devMode(false) in the console turns dev mode off."
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.ok"
+  ],
+  "en": "Content check: no problems found."
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.found"
+  ],
+  "en": "Content check: {n} warnings"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.dupScene"
+  ],
+  "en": "scene id \"{id}\" is used twice"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.dupAction"
+  ],
+  "en": "action id \"{id}\" is used twice"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownSkill"
+  ],
+  "en": "unknown skill \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownQuest"
+  ],
+  "en": "unknown quest \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownObjective"
+  ],
+  "en": "unknown side objective \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownFeature"
+  ],
+  "en": "unknown feature \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownScene"
+  ],
+  "en": "unknown scene \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownAction"
+  ],
+  "en": "unknown action \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownItem"
+  ],
+  "en": "unknown item or provides tag \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownMemory"
+  ],
+  "en": "unknown memory \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownStat"
+  ],
+  "en": "unknown stat \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownTag"
+  ],
+  "en": "unknown tag \"{id}\" (add it to TAG_NAMES)"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownAct"
+  ],
+  "en": "unknown act \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownModifier"
+  ],
+  "en": "unknown challenge modifier \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownDialogue"
+  ],
+  "en": "unknown dialogue \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unknownSpeaker"
+  ],
+  "en": "unknown speaker \"{id}\""
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.completeNotHere"
+  ],
+  "en": "completeAny lists \"{id}\", which isn't an action in this scene"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.weights"
+  ],
+  "en": "stat weights add up to {n}, not 1"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.noEnemy"
+  ],
+  "en": "fight without an enemy"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.noDuration"
+  ],
+  "en": "no duration"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.persistentEnds"
+  ],
+  "en": "persistent action in completeAny (it would count as done in every later loop)"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.actUnused"
+  ],
+  "en": "act isn't in any quest"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.nextOutside"
+  ],
+  "en": "leads to \"{id}\", which isn't part of this quest"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.deadEnd"
+  ],
+  "en": "dead end: no completeAny, goto, exit or clearsQuest leads on"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.unreachable"
+  ],
+  "en": "scene can't be reached from the start of the quest"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.noClear"
+  ],
+  "en": "quest can never be cleared (no route reaches the end)"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.skillNoSource"
+  ],
+  "en": "nothing gives this skill (no drop, recipe or reward)"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.itemNoSource"
+  ],
+  "en": "nothing gives this item (no drop or blessing)"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.memoryNoSource"
+  ],
+  "en": "no action teaches this memory"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.mergeTooBig"
+  ],
+  "en": "recipe needs {n} skills, more than MERGE_MAX ({max})"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.sim"
+  ],
+  "en": "Simulator"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.autoAll"
+  ],
+  "en": "Unlock all automation"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.autoAll.tip"
+  ],
+  "en": "Every action counts as done in an earlier loop, so everything can be automated right away (this loop too)"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.creditUnknownId"
+  ],
+  "en": "data/credits.js: icon credit for \"{id}\", which isn't a skill or item"
+ },
+ {
+  "path": [
+   "ui",
+   "dev.chk.creditUnknownAuthor"
+  ],
+  "en": "data/credits.js: \"{id}\" is credited to \"{author}\", who isn't in ICON_AUTHORS"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.lowHealth"
+  ],
+  "en": "when its health drops below {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.lowMana"
+  ],
+  "en": "when its mana drops below {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onHit"
+  ],
+  "en": "{v} chance when hit"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onHit.always"
+  ],
+  "en": "when hit"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onAttack"
+  ],
+  "en": "{v} chance when it hits you"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.onAttack.always"
+  ],
+  "en": "when it hits you"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.everySecond"
+  ],
+  "en": "{v} chance every second"
+ },
+ {
+  "path": [
+   "ui",
+   "efoe.everySecond.always"
+  ],
+  "en": "every second"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.title"
+  ],
+  "en": "Balance simulator"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.quest"
+  ],
+  "en": "Quest"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.start"
+  ],
+  "en": "Starting point"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.startCurrent"
+  ],
+  "en": "Your current save"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.startFresh"
+  ],
+  "en": "A new game"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.startKept"
+  ],
+  "en": "Kept from the last campaign"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.extraSkills"
+  ],
+  "en": "Plus these skills (ids)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.playthroughs"
+  ],
+  "en": "Playthroughs"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.maxRuns"
+  ],
+  "en": "Max runs each"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.ranks"
+  ],
+  "en": "Build ranks (1 = best, -1 = worst)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.drops"
+  ],
+  "en": "Skill drops"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.memories"
+  ],
+  "en": "Memories and one-time progress"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.training"
+  ],
+  "en": "Training"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.merge"
+  ],
+  "en": "Merge when possible"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rate"
+  ],
+  "en": "Rate builds"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.campaign"
+  ],
+  "en": "Run campaign"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.stop"
+  ],
+  "en": "Stop"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.copy"
+  ],
+  "en": "Copy report"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.copied"
+  ],
+  "en": "Copied."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.help"
+  ],
+  "en": "Rate builds: every build you could make from the skills you own at the starting point, rated in seconds of run time saved compared to no skills (non-combat: worked out from the quest's actions; combat: every fight simulated from full health, fight time + resting to heal + a penalty for losing). Run campaign: plays the quest until it's cleared, run after run, equipping the build at each rank among the skills owned before every run. Uses an automatic plan (every action, resting before fights). Your real save isn't touched."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.working"
+  ],
+  "en": "Working…"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.progress"
+  ],
+  "en": "Playthroughs done: {done}/{total}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.stopped"
+  ],
+  "en": "Stopped."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.stuck"
+  ],
+  "en": "Stuck in {scene} (nothing left to do)."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.tooLong"
+  ],
+  "en": "Stopped: the run took too long."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rankBest"
+  ],
+  "en": "{n}. best"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rankWorst"
+  ],
+  "en": "{n}. worst"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.noSkills"
+  ],
+  "en": "(no skills)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.build"
+  ],
+  "en": "Build"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.nonCombat"
+  ],
+  "en": "Non-combat (s)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.combat"
+  ],
+  "en": "Combat (s)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.total"
+  ],
+  "en": "Total (s)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.ratingFor"
+  ],
+  "en": "Build ratings: {quest}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.ratingHelp"
+  ],
+  "en": "{n} builds of {slots} skills rated. Fights: {fights}. Numbers are seconds of run time saved compared to having no skills equipped."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.soloTitle"
+  ],
+  "en": "Each skill on its own"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.bestTitle"
+  ],
+  "en": "Best builds"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.worstTitle"
+  ],
+  "en": "Worst builds"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.winRates"
+  ],
+  "en": "Win rates per fight"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.campaignFor"
+  ],
+  "en": "Campaign: {quest}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.switches"
+  ],
+  "en": "switches"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rank"
+  ],
+  "en": "Build"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.clears"
+  ],
+  "en": "Cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.avgMin"
+  ],
+  "en": "Avg min"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.range"
+  ],
+  "en": "Range"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.avgTries"
+  ],
+  "en": "Avg tries"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.playthrough"
+  ],
+  "en": "Playthrough {n}:"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.clearedIn"
+  ],
+  "en": "cleared in {min} min, {n} tries"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.notCleared"
+  ],
+  "en": "not cleared in {n} tries"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.runLine"
+  ],
+  "en": "Run {n}: {min} min, {scenes} scenes · {reason}"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.cleared"
+  ],
+  "en": "cleared"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.keepHelp"
+  ],
+  "en": "The end state of the first playthrough is kept: pick \"Kept from the last campaign\" as the starting point to test the next quest after this one."
+ },
+ {
+  "path": [
+   "ui",
+   "sim.on"
+  ],
+  "en": "on"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.off"
+  ],
+  "en": "off"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.txtSummary"
+  ],
+  "en": "{c}/{n} cleared, avg {avg} min ({lo}-{hi}), avg {tries} tries"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.txtValue"
+  ],
+  "en": "{v}s ({nc} non-combat + {cb} combat)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.rating"
+  ],
+  "en": "Rating builds… {n} done"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.progressRun"
+  ],
+  "en": "{rank}: playthrough {p}/{np}, run {r} (max {nr})"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.error"
+  ],
+  "en": "Something went wrong: {msg} (details in the console, F12)"
+ },
+ {
+  "path": [
+   "ui",
+   "sim.noBuilds"
+  ],
+  "en": "No skills to rate: the starting point has no skills (add some in \"Plus these skills\")."
+ },
+ {
+  "path": [
+   "ui",
+   "plans.help"
+  ],
+  "en": "The plan of every scene you've been to, for the actions you've completed at least once: automation only handles those, from the loop after you first complete them. Drag a row (or use the arrows) to change the order. Changes apply from the next time you reach that scene."
+ },
+ {
+  "path": [
+   "ui",
+   "plans.none"
+  ],
+  "en": "Nothing to automate yet: complete an action once, and from the next loop on automation can do it for you."
+ },
+ {
+  "path": [
+   "ui",
+   "plans.drops"
+  ],
+  "en": "drops {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.uses"
+  ],
+  "en": "uses {list}"
+ },
+ {
+  "path": [
+   "ui",
+   "plans.needs"
+  ],
+  "en": "Needs:"
+ },
+ {
+  "path": [
+   "ui",
+   "cl.version"
+  ],
+  "en": "Version {v}"
+ },
+ {
+  "path": [
+   "ui",
+   "cl.unreleased"
+  ],
+  "en": "unreleased"
+ },
+ {
+  "path": [
+   "ui",
+   "cl.empty"
+  ],
+  "en": "No changes listed yet."
+ },
+ {
+  "path": [
+   "ui",
+   "tips.count"
+  ],
+  "en": "{n} of {total}"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.next"
+  ],
+  "en": "Next"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.gotIt"
+  ],
+  "en": "Got it"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.off"
+  ],
+  "en": "Turn off tips"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.skipBasic"
+  ],
+  "en": "Skip basic tips"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.offLog"
+  ],
+  "en": "Tutorial tips are off. You can turn them back on in Menu → Settings, and read the ones you've come across in Menu → Codex → Tips."
+ },
+ {
+  "path": [
+   "ui",
+   "tips.resetDone"
+  ],
+  "en": "All tips will show again."
+ },
+ {
+  "path": [
+   "ui",
+   "tips.skipBasicTip"
+  ],
+  "en": "You can safely click this if you've played other loop incrementals before."
+ },
+ {
+  "path": [
+   "ui",
+   "tips.offTip"
+  ],
+  "en": "This game has mechanics that don't appear in other loop incrementals. You can turn tips back on in Settings, or read every tip you've come across in Menu → Codex → Tips."
+ },
+ {
+  "path": [
+   "ui",
+   "tips.levelBasic"
+  ],
+  "en": "basic"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.levelAdvanced"
+  ],
+  "en": "advanced"
+ },
+ {
+  "path": [
+   "ui",
+   "tips.title"
+  ],
+  "en": "{title}: {level}"
+ },
+ {
+  "path": [
+   "ui",
+   "food.auto"
+  ],
+  "en": "Auto"
+ },
+ {
+  "path": [
+   "ui",
+   "food.autoTip"
+  ],
+  "en": "Keeps at least one {item} on you (you can carry {n}). When you have none, whatever you're doing pauses while this runs once, then carries on. It works while resting too, but not during a fight (unless you can rest in it). Food is eaten by itself as soon as none of its energy would be wasted."
+ },
+ {
+  "path": [
+   "ui",
+   "topup.label"
+  ],
+  "en": "Top up"
+ },
+ {
+  "path": [
+   "ui",
+   "topup.tip"
+  ],
+  "en": "Before this ends the scene, it stops at 99% and gathers every food here you can automate until you can't carry more, then finishes. Once per loop."
+ },
+ {
+  "path": [
+   "ui",
+   "save.fullTitle"
+  ],
+  "en": "Not saved: storage full"
+ },
+ {
+  "path": [
+   "ui",
+   "save.fullHelp"
+  ],
+  "en": "Your browser's storage for this site is full, so the game can't save. On itch.io every browser game shares the same storage, so other games' saves count too. To keep your progress: Menu → Settings → Export save. Then free up space (clear the site data for itch.zone in your browser's settings, which also clears other itch.io games' saves) and import it back, or play in another browser."
+ },
+ {
+  "path": [
+   "ui",
+   "save.fullLog"
+  ],
+  "en": "Couldn't save: your browser's storage is full. Export your save in Menu → Settings to keep your progress."
+ },
+ {
+  "path": [
+   "ui",
+   "sys.daily"
+  ],
+  "en": "Daily quest"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.penaltyZone"
+  ],
+  "en": "Penalty zone"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.inPenalty"
+  ],
+  "en": "Trip {n}. Survive it to go back. The deadline clock is stopped here."
+ },
+ {
+  "path": [
+   "ui",
+   "sys.complete"
+  ],
+  "en": "Daily quest complete."
+ },
+ {
+  "path": [
+   "ui",
+   "sys.penaltyIn"
+  ],
+  "en": "Penalty in {time}"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.nextTrip"
+  ],
+  "en": "next: trip {n}, {foes}"
+ },
+ {
+  "path": [
+   "ui",
+   "sys.foe"
+  ],
+  "en": "{name} ×{m}"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.icons"
+  ],
+  "en": "Icons"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.iconsLine"
+  ],
+  "en": "Skill and item icons from {site}, licensed under {license}, resized to fit the game."
+ },
+ {
+  "path": [
+   "ui",
+   "credits.madeBy"
+  ],
+  "en": "Icons made by {author}"
+ },
+ {
+  "path": [
+   "ui",
+   "credits.none"
+  ],
+  "en": "No icons from other artists are in use."
+ },
+ {
+  "path": [
+   "ui",
+   "aura.party"
+  ],
+  "en": "Party member"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.scene"
+  ],
+  "en": "Aura"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.partyFoot"
+  ],
+  "en": "Until the loop ends."
+ },
+ {
+  "path": [
+   "ui",
+   "aura.sceneFoot"
+  ],
+  "en": "On every action here, while you're in this scene."
+ },
+ {
+  "path": [
+   "ui",
+   "aura.drain"
+  ],
+  "en": "+{n} energy used per second"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.hpDrain"
+  ],
+  "en": "-{n} health per second"
+ },
+ {
+  "path": [
+   "ui",
+   "aura.manaDrain"
+  ],
+  "en": "-{n} mana per second"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "thick_skin",
+   "name"
+  ],
+  "en": "Thick Skin"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "thick_skin",
+   "desc"
+  ],
+  "en": "Bites don't go as deep anymore."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "thick_skin",
+   "icon"
+  ],
+  "en": "images/skills/thick_skin.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_stomach",
+   "name"
+  ],
+  "en": "Strong Stomach"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_stomach",
+   "desc"
+  ],
+  "en": "You've eaten worse. Probably."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_stomach",
+   "icon"
+  ],
+  "en": "images/skills/strong_stomach.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_starter",
+   "name"
+  ],
+  "en": "Fire Starter"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_starter",
+   "desc"
+  ],
+  "en": "You can get a campfire going on the first try. Usually."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_starter",
+   "icon"
+  ],
+  "en": "images/skills/fire_starter.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "exterminator",
+   "name"
+  ],
+  "en": "Exterminator"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "exterminator",
+   "desc"
+  ],
+  "en": "You cleared out a whole sewer by hand. Vermin everywhere have heard about you."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "exterminator",
+   "icon"
+  ],
+  "en": "images/skills/exterminator.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "name"
+  ],
+  "en": "Pest Control"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "desc"
+  ],
+  "en": "You know how to deal with vermin."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "icon"
+  ],
+  "en": "images/skills/pest_control.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "pest_control",
+   "ability",
+   "name"
+  ],
+  "en": "Stomp"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_back",
+   "name"
+  ],
+  "en": "Strong Back"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_back",
+   "desc"
+  ],
+  "en": "You can carry more things."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "strong_back",
+   "icon"
+  ],
+  "en": "images/skills/strong_back.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_walker",
+   "name"
+  ],
+  "en": "Sewer Walker"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_walker",
+   "desc"
+  ],
+  "en": "Knee-deep sludge doesn't slow you as much anymore."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_walker",
+   "icon"
+  ],
+  "en": "images/skills/sewer_walker.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "tinkerer",
+   "name"
+  ],
+  "en": "Tinkerer"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "tinkerer",
+   "desc"
+  ],
+  "en": "Crafting and building seems a little easier."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "tinkerer",
+   "icon"
+  ],
+  "en": "images/skills/tinkerer.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sharp_eyes",
+   "name"
+  ],
+  "en": "Sharp Eyes"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sharp_eyes",
+   "desc"
+  ],
+  "en": "You notice more things faster."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sharp_eyes",
+   "icon"
+  ],
+  "en": "images/skills/sharp_eyes.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_born",
+   "name"
+  ],
+  "en": "Sewer-Born"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_born",
+   "desc"
+  ],
+  "en": "Bitten, poisoned and soaked in sludge until the sewer stopped treating you as a guest."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "sewer_born",
+   "icon"
+  ],
+  "en": "images/skills/sewer_born.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gatherer",
+   "name"
+  ],
+  "en": "Gatherer"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gatherer",
+   "desc"
+  ],
+  "en": "You somehow find exactly what you need a little easier."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gatherer",
+   "icon"
+  ],
+  "en": "images/skills/gatherer.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "smooth_talker",
+   "name"
+  ],
+  "en": "Smooth Talker"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "smooth_talker",
+   "desc"
+  ],
+  "en": "You find it easier to convince or charm people."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "smooth_talker",
+   "icon"
+  ],
+  "en": "images/skills/smooth_talker.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_luck",
+   "name"
+  ],
+  "en": "Minor Luck"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_luck",
+   "desc"
+  ],
+  "en": "You feel a little luckier."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_luck",
+   "icon"
+  ],
+  "en": "images/skills/minor_luck.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_charisma",
+   "name"
+  ],
+  "en": "Minor Charisma"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_charisma",
+   "desc"
+  ],
+  "en": "You feel a little more charismatic."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_charisma",
+   "icon"
+  ],
+  "en": "images/skills/minor_charisma.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_wisdom",
+   "name"
+  ],
+  "en": "Minor Wisdom"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_wisdom",
+   "desc"
+  ],
+  "en": "You feel a little more observant."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_wisdom",
+   "icon"
+  ],
+  "en": "images/skills/minor_wisdom.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_intelligence",
+   "name"
+  ],
+  "en": "Minor Intelligence"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_intelligence",
+   "desc"
+  ],
+  "en": "You feel a little smarter."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_intelligence",
+   "icon"
+  ],
+  "en": "images/skills/minor_intelligence.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_dexterity",
+   "name"
+  ],
+  "en": "Minor Dexterity"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_dexterity",
+   "desc"
+  ],
+  "en": "You feel a little nimbler."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "minor_dexterity",
+   "icon"
+  ],
+  "en": "images/skills/minor_dexterity.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "name"
+  ],
+  "en": "Mana Barrier"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "desc"
+  ],
+  "en": "A thin layer of magic that catches a hit or two."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "icon"
+  ],
+  "en": "images/skills/mana_barrier.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "mana_barrier",
+   "ability",
+   "name"
+  ],
+  "en": "Mana Barrier"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "name"
+  ],
+  "en": "Nasty Cut"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "desc"
+  ],
+  "en": "A cut that keeps bleeding."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "icon"
+  ],
+  "en": "images/skills/nasty_cut.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "nasty_cut",
+   "ability",
+   "name"
+  ],
+  "en": "Nasty Cut"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "name"
+  ],
+  "en": "Cold Touch"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "desc"
+  ],
+  "en": "A chill that slows the enemy down a little."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "icon"
+  ],
+  "en": "images/skills/cold_touch.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "cold_touch",
+   "ability",
+   "name"
+  ],
+  "en": "Cold Touch"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "name"
+  ],
+  "en": "Ember"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "desc"
+  ],
+  "en": "A small flicker of fire. It can singe."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "icon"
+  ],
+  "en": "images/skills/ember.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "ember",
+   "ability",
+   "name"
+  ],
+  "en": "Ember"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "focused",
+   "name"
+  ],
+  "en": "Focused"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "focused",
+   "desc"
+  ],
+  "en": "You can keep your mind on magic a little longer."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "focused",
+   "icon"
+  ],
+  "en": "images/skills/focused.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "big_bones",
+   "name"
+  ],
+  "en": "Big Bones"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "big_bones",
+   "desc"
+  ],
+  "en": "There's more of you to hurt."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "big_bones",
+   "icon"
+  ],
+  "en": "images/skills/big_bones.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "quick_hands",
+   "name"
+  ],
+  "en": "Quick Hands"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "quick_hands",
+   "desc"
+  ],
+  "en": "You swing a bit faster than most."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "quick_hands",
+   "icon"
+  ],
+  "en": "images/skills/quick_hands.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "magic_resistant",
+   "name"
+  ],
+  "en": "Magic Resistant"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "magic_resistant",
+   "desc"
+  ],
+  "en": "Spells sting a little less."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "magic_resistant",
+   "icon"
+  ],
+  "en": "images/skills/magic_resistant.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "workaholic",
+   "name"
+  ],
+  "en": "Workaholic"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "workaholic",
+   "desc"
+  ],
+  "en": "You don't know when to stop."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "workaholic",
+   "icon"
+  ],
+  "en": "images/skills/workaholic.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "second_wind",
+   "name"
+  ],
+  "en": "Second Wind"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "second_wind",
+   "desc"
+  ],
+  "en": "You can keep going a little longer."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "second_wind",
+   "icon"
+  ],
+  "en": "images/skills/second_wind.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "busy_bee",
+   "name"
+  ],
+  "en": "Busy Bee"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "busy_bee",
+   "desc"
+  ],
+  "en": "You keep moving and get things done a bit faster."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "busy_bee",
+   "icon"
+  ],
+  "en": "images/skills/busy_bee.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "handy",
+   "name"
+  ],
+  "en": "Handy"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "handy",
+   "desc"
+  ],
+  "en": "You can fix a wobbly table."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "handy",
+   "icon"
+  ],
+  "en": "images/skills/handy.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "light_feet",
+   "name"
+  ],
+  "en": "Light Feet"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "light_feet",
+   "desc"
+  ],
+  "en": "You walk quietly when you remember to."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "light_feet",
+   "icon"
+  ],
+  "en": "images/skills/light_feet.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gambler",
+   "name"
+  ],
+  "en": "Gambler"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gambler",
+   "desc"
+  ],
+  "en": "You win sometimes. You remember those times."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "gambler",
+   "icon"
+  ],
+  "en": "images/skills/gambler.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "street_smart",
+   "name"
+  ],
+  "en": "Street Smart"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "street_smart",
+   "desc"
+  ],
+  "en": "You can usually tell when someone's trying to rip you off."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "street_smart",
+   "icon"
+  ],
+  "en": "images/skills/street_smart.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "studious",
+   "name"
+  ],
+  "en": "Studious"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "studious",
+   "desc"
+  ],
+  "en": "You paid attention in class."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "studious",
+   "icon"
+  ],
+  "en": "images/skills/studious.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "village_defender",
+   "name"
+  ],
+  "en": "Village Defender"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "village_defender",
+   "desc"
+  ],
+  "en": "You held the gate through a whole goblin raid. The village has already started telling the story wrong."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "village_defender",
+   "icon"
+  ],
+  "en": "images/skills/village_defender.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "prodigy",
+   "name"
+  ],
+  "en": "Prodigy"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "prodigy",
+   "desc"
+  ],
+  "en": "Top of your class on day one. The academy is still arguing about how."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "prodigy",
+   "icon"
+  ],
+  "en": "images/skills/prodigy.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "customer_service_smile",
+   "name"
+  ],
+  "en": "Customer Service Smile"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "customer_service_smile",
+   "desc"
+  ],
+  "en": "A smile that has survived complaints, brawls and S-rank adventurers. Nothing can crack it now."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "customer_service_smile",
+   "icon"
+  ],
+  "en": "images/skills/customer_service_smile.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "trapper",
+   "name"
+  ],
+  "en": "Trapper"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "trapper",
+   "desc"
+  ],
+  "en": "Branches, rope and patience. Things that walk into your traps stay there."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "trapper",
+   "icon"
+  ],
+  "en": "images/skills/trapper.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "name"
+  ],
+  "en": "Fire Blast"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "desc"
+  ],
+  "en": "The tiny flame grew up. The library has banned you."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "icon"
+  ],
+  "en": "images/skills/fire_blast.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "fire_blast",
+   "ability",
+   "name"
+  ],
+  "en": "Fire Blast"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "silver_tongue",
+   "name"
+  ],
+  "en": "Silver Tongue"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "silver_tongue",
+   "desc"
+  ],
+  "en": "You can talk your way into, out of and around almost anything."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "silver_tongue",
+   "icon"
+  ],
+  "en": "images/skills/silver_tongue.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "jack_of_all_trades",
+   "name"
+  ],
+  "en": "Jack of All Trades"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "jack_of_all_trades",
+   "desc"
+  ],
+  "en": "Defender, prodigy, receptionist. You can step into any role now, and the story barely notices the swap."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "jack_of_all_trades",
+   "icon"
+  ],
+  "en": "images/skills/jack_of_all_trades.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "lab_rat",
+   "name"
+  ],
+  "en": "Lab Rat"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "lab_rat",
+   "desc"
+  ],
+  "en": "You've seen what's inside a rat. In detail. You know exactly where it hurts."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "lab_rat",
+   "icon"
+  ],
+  "en": "images/skills/lab_rat.png"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "push_up_pro",
+   "name"
+  ],
+  "en": "Push-up Pro"
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "push_up_pro",
+   "desc"
+  ],
+  "en": "One hundred a day, every day. Your arms have stopped complaining."
+ },
+ {
+  "path": [
+   "content",
+   "skills",
+   "push_up_pro",
+   "icon"
+  ],
+  "en": "images/skills/push_up_pro.png"
+ }
+]
