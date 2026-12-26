@@ -1,5 +1,6 @@
 # 异世界增量物语（Isekaicremental）简体中文汉化版
 
+> **在线试玩（GitHub Pages）**：<https://linlei0102.github.io/isekaicremental-zh/>
 > 原作名称：**Isekaicremental**（v0.2.0）
 > 上游页面：<https://html-classic.itch.zone/html/21705617/index.html?v=1797852429>
 > 原作作者与许可：见游戏内「菜单 → 致谢（Credits）」；图标来自 [game-icons.net](https://game-icons.net)，采用 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) 许可，具体作者署名见 `data/credits.js` 与游戏内致谢页。
@@ -17,6 +18,7 @@
 - 汉化基于：上游 itch.io 页面 `https://html-classic.itch.zone/html/21705617/index.html?v=1797852429`，版本 `0.2.0`（原版无公开 git 仓库，以 2026-12-26 全量镜像为基线）
 - 采用路线：**I 内置 i18n 键值翻译**（游戏原生 `js/i18n.js` + `lang/en.js` + `data-i18n` + `content` 按 ID 覆盖），辅以最小补丁把 `TIPS` / `CHANGELOG`、敌人类型与 CSS 伪元素文案纳入语言切换机制
 - 中文版入口：`game/index.html`（离线双击即可运行，无需服务器；`lang/zh.js` 共 3,859 条，含开场对话分支、敌人/战斗技能名、敌人类型与光环名全量补译）
+- 本仓库：<https://github.com/LinLei0102/isekaicremental-zh>（GitHub Pages 从 `main` 分支根目录部署）
 - 原版备份：`orig/`（148 个文件，MD5 清单见 `orig/_manifest.json`）
 - 术语表：`docs/术语表.md`；方案：`docs/汉化方案.md`；验收报告：`docs/验收报告.md`
 
